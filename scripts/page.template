@@ -53,6 +53,7 @@ nav .cta{background:transparent;border:1px solid #bbb9df;color:#fff;padding:6px 
 <select id="part" aria-label="部分"><option>全部分组</option></select>
 <select id="state" aria-label="状态"><option>全部状态</option><option>可认领</option><option>待开放</option><option>已认领</option><option>已验收</option></select>
 <select id="category" aria-label="类型"><option>全部类型</option><option>大数值证书</option><option>外部文献</option><option>无直接输入</option><option>球面编码</option></select><button id="reset">重置</button></div>
+<p>点击编号阅读任务卡，点击「可认领」进入对应 Issue。请先核对最新留言及未合并 PR，再登记认领范围、模型精确版本和思考强度。</p>
 <p id="counter" aria-live="polite"></p><div class="list"><table><thead><tr><th>编号</th><th>数学目标与依赖</th><th>范围</th><th>类别</th><th>认领与核验</th></tr></thead><tbody id="rows"></tbody></table></div></section>
 <section id="people"><div class="head"><h2>贡献人员</h2><a href="#road">返回路线图 ↑</a></div>
 <div class="list"><table><thead><tr><th>贡献者</th><th>已验收任务</th><th>Lean行数</th></tr></thead><tbody id="authors"></tbody></table></div>

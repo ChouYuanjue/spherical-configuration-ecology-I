@@ -49,7 +49,7 @@ def render(db,order,verify):
     files=['lean-toolchain','lake-manifest.json','SphereSpace.lean','SphereStatements.lean','SphereAssembly.lean','SphereFinite.lean','SphereAudit.lean','SphereTasks/Common.lean']+[str(f.relative_to(ROOT).as_posix()) for f in SOURCES]
     hashes={f:digest(read(ROOT/f)) for f in files}
     rev=digest(json.dumps(hashes,sort_keys=True))
-    registry=['# 本地认领登记表','','本表列出已关联的 Issue。认领以该 Issue 第一条仍然有效且范围不重叠的留言为准。这里的“已有”限于当前题面的直接证明或条件证明。每个节点单独记录实际复核和合并结果。','','|编号|题目|状态|Issue 与认领记录|PR 与核验记录|','|---|---|---|---|---|']
+    registry=['# 认领登记表','','本表列出已关联的 Issue。认领以该 Issue 第一条仍然有效且范围不重叠的留言为准。这里的“已有”限于当前题面的直接证明或条件证明。每个节点单独记录实际复核和合并结果。','','|编号|题目|状态|Issue 与认领记录|PR 与核验记录|','|---|---|---|---|---|']
     nums=['# 大数值证书任务','','共 '+str(len(NUM))+' 项，'+str(sum(db[k]['main'] for k in NUM))+' 项进入主线。点击编号查看完整实数命题、条件、使用者和独立核验命令。所列脚本按原论文的分组执行，可能一并核验其他任务。这里没有把脚本运行结果或旧的局部 Lean 计算当作本任务的证明。','','M636 至 M638 另用[公开源码与定理定位]('+EXT_ROOT+'info/THEOREM_MAP.md)，固定提交 `25f2fa53119273458cfbb3c4230904bffdd61e53`。已核对上游题面并编译条件转接，尚未重放上游整套证明。其余程序路径以 [cert](../论文全文/cert/) 为基准。要求见 [验收办法](09-交付与验收.md)。表中的“待重放”指这一版题面的逐项核对状态。','','|任务|用途|分组|原附件与范围|本版外部复核|','|---|---|---|---|---|']
     dirs={j:[f'# {j}　{title}','',guide,'','[总表](../06-八部分任务与组合.md) · [认领登记](../认领登记.md) · [验收办法](../09-交付与验收.md)','','|任务|数学结论|直接输入|范围|类别|交付|','|---|---|---|---|---|---|'] for j,(title,guide) in PARTS.items()}
     for k,i in db.items():
@@ -63,7 +63,7 @@ def render(db,order,verify):
             state={'M451':'已复算有限盒，解析推导待证','M869':'已独立复算全部 256 项'}.get(k,'待重放')
             i['numeric']=dict(group=groups,reference=files_,scope=limits,external=state)
             nums.append(f"|{link(k,'任务卡/')} {role(i)}|{name}|`{groups or '外部工程'}`|{files_}<br>{limits}|{state}|")
-        registry.append(f'|<a id="{issue(k)}"></a>{link(k,"任务卡/")}|{name}|{status(k)}|{"不另认领" if k in ACCEPTED else ("[原 Issue]("+issue_urls[k]+")" if k in issue_urls else "待开放")}|{"[证明]("+i["proof"]+")" if k in ACCEPTED else "待登记"}|')
+        registry.append(f'|<a id="{issue(k)}"></a>{link(k,"任务卡/")}|{name}|{status(k)}|{"不另认领" if k in ACCEPTED else ("[认领 Issue]("+issue_urls[k]+")" if k in issue_urls else "待开放")}|{"[证明]("+i["proof"]+")" if k in ACCEPTED else "待登记"}|')
         dirs[j].append(f'|{link(k)}|{name}|{refs(i["inputs"])}|{role(i)}|{i["tag"]}|{status(k)}|')
         src=path(i['module'])
         a=[f'# {k}　{name}','',f'**{i["tag"]}**　{role(i)}　{status(k)}　[同部分任务](部分{j}.md)　[登记位置](../认领登记.md#{issue(k)})','',

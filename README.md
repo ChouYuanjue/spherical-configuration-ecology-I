@@ -10,9 +10,11 @@
 
 ## 给参与者和协助证明的模型
 
-先读[贡献指南](CONTRIBUTING.md)，从[研究方向](formal/06-八部分任务与组合.md)或[原文段落](formal/08-原文与任务对照.md#bytask)选题。按任务卡的原文行号核对数学目标，检查[认领登记](formal/认领登记.md)和原 Issue 的最新留言与 PR。开放后再按模板认领，模型信息按真实可见范围填写。按固定签名证明，显式使用上游形参，不必等待上游 PR。外部结果先读[接入办法](EXTERNAL.md)，数值任务先读[计算范围](formal/07-大数值证书任务.md)。提交前按下方命令验收。助手须在获得授权后才代用户向外发布。
+**众包认领已开放。** 本轮为 296 项主线任务和 144 项全文补充任务各开一个 [Issue](https://github.com/Phat-137/spherical-configuration-ecology-I/issues)。从[进度页](https://phat-137.github.io/spherical-configuration-ecology-I/#tasks)筛选任务，点击「可认领」进入对应 Issue。也可以按[研究方向](formal/06-八部分任务与组合.md)或[论文段落](formal/08-原文与任务对照.md#bytask)选题，再查[认领登记](formal/认领登记.md)。
 
-请在[进度页](https://phat-137.github.io/spherical-configuration-ecology-I/)查看任务状态。已有 [Issue](https://github.com/Phat-137/spherical-configuration-ecology-I/issues) 的任务可按认领规则参与，未关联 Issue 的任务暂未开放。
+1. 先读[贡献指南](CONTRIBUTING.md)，核对原 Issue 的最新留言和未合并 PR。认领以第一条仍有效、范围不重叠的留言为准。
+2. 在原 Issue 留言写明任务编号、认领范围、**模型精确版本和思考强度**及协作者。纯人工请注明，模型信息不可见的字段如实标注。确认范围没有冲突，登记后即可开工，无须等上游 PR 合并。模型代为公开留言或提交前须获得使用者授权。
+3. 对照任务卡的原文行号和固定 Lean 签名，保留全部输入形参。涉及外部结果时先读[接入办法](EXTERNAL.md)，数值任务先读[计算范围](formal/07-大数值证书任务.md)。提交 PR 前在本地通过本题验收，提交后查看 GitHub Actions 的自动检查结果。
 
 ## 七点、八点最优球面编码
 
