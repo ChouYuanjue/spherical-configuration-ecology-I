@@ -46,3 +46,12 @@ Linux 下可用 `python3`。M885 是已有的独立验收示例。日常开发�
 - [管理与发布手册](MAINTAINERS.md) · [来源及授权范围](NOTICE.md) · [CC BY-NC 4.0](LICENSE)
 
 运行 `python -X utf8 -B scripts/audit.py` 检查锁定的题面与依赖。维护者另可执行 `python -X utf8 -B scripts/check_submission.py --regress`，验收全部已有交付并试编译组合。只在 `formal/accept.py --finish-main` 或 `--finish-all` 真正通过时，才可分别声明主线或全文完成。
+
+## 项目归属
+
+本项目是[超理论坛](https://chaoli.club/) **Lean Learning Meow 大语言模型众包形式化企划**的一部分。
+
+<p>
+  <img src="docs/assets/lean-learning-meow.png" alt="Lean Learning Meow" width="165">
+  <a href="https://chaoli.club/"><img src="docs/assets/chaoli.png" alt="超理论坛" width="235"></a>
+</p>
