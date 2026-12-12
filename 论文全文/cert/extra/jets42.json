@@ -1,0 +1,68 @@
+[
+  {
+    "d": 2,
+    "kernel_variables": 2,
+    "center_variables": 5,
+    "equalities": 24,
+    "value_equalities": 10,
+    "derivative_equalities": 14,
+    "rank": 5,
+    "augmented_rank": 6,
+    "linear_consistent": false
+  },
+  {
+    "d": 3,
+    "kernel_variables": 4,
+    "center_variables": 7,
+    "equalities": 24,
+    "value_equalities": 10,
+    "derivative_equalities": 14,
+    "rank": 8,
+    "augmented_rank": 9,
+    "linear_consistent": false
+  },
+  {
+    "d": 4,
+    "kernel_variables": 10,
+    "center_variables": 9,
+    "equalities": 24,
+    "value_equalities": 10,
+    "derivative_equalities": 14,
+    "rank": 14,
+    "augmented_rank": 15,
+    "linear_consistent": false
+  },
+  {
+    "d": 5,
+    "kernel_variables": 20,
+    "center_variables": 11,
+    "equalities": 24,
+    "value_equalities": 10,
+    "derivative_equalities": 14,
+    "rank": 21,
+    "augmented_rank": 21,
+    "linear_consistent": true
+  },
+  {
+    "d": 6,
+    "kernel_variables": 35,
+    "center_variables": 13,
+    "equalities": 24,
+    "value_equalities": 10,
+    "derivative_equalities": 14,
+    "rank": 21,
+    "augmented_rank": 21,
+    "linear_consistent": true
+  },
+  {
+    "d": 8,
+    "kernel_variables": 84,
+    "center_variables": 17,
+    "equalities": 24,
+    "value_equalities": 10,
+    "derivative_equalities": 14,
+    "rank": 21,
+    "augmented_rank": 21,
+    "linear_consistent": true
+  }
+]

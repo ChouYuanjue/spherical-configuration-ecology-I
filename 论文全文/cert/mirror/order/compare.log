@@ -1,0 +1,27 @@
+PASS 4 0 nodes 24731 depth 24
+PASS 5 0 nodes 14431 depth 24
+PASS 6 0 nodes 10241 depth 24
+PASS 7 0 nodes 8799 depth 24
+PASS 8 0 nodes 8571 depth 24
+PASS 9 0 nodes 7803 depth 24
+PASS 10 0 nodes 6133 depth 24
+PASS 11 0 nodes 5671 depth 21
+PASS 12 0 nodes 5277 depth 22
+PASS 13 0 nodes 5041 depth 22
+PASS 14 0 nodes 4733 depth 22
+PASS 15 0 nodes 4565 depth 22
+PASS 16 0 nodes 4401 depth 22
+PASS 17 0 nodes 4279 depth 22
+PASS 18 0 nodes 4235 depth 22
+PASS 19 0 nodes 4219 depth 22
+PASS 20 0 nodes 4287 depth 23
+PASS 21 0 nodes 4393 depth 23
+PASS 22 0 nodes 4483 depth 23
+PASS 23 0 nodes 4551 depth 24
+PASS 24 1 nodes 6791 depth 25
+PASS 24 0 nodes 4103 depth 28
+PASS 40 1 nodes 6793 depth 27
+PASS 40 0 nodes 3755 depth 30
+PASS 80 1 nodes 5473 depth 29
+PASS 80 0 nodes 2651 depth 32
+PASS

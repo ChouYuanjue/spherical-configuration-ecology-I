@@ -1,0 +1,62 @@
+[
+  {
+    "file": "farkas5_20.json",
+    "mode": "original",
+    "d": 5,
+    "rank": 8,
+    "constraints": 2,
+    "positive": 2,
+    "negative_value_display": -0.0253687634218092,
+    "verified": true
+  },
+  {
+    "file": "farkas6_20.json",
+    "mode": "original",
+    "d": 6,
+    "rank": 25,
+    "constraints": 18,
+    "positive": 17,
+    "negative_value_display": -0.0007431465654029648,
+    "verified": true
+  },
+  {
+    "file": "farkas_interval5_20.json",
+    "mode": "interval",
+    "d": 5,
+    "rank": 10,
+    "constraints": 4,
+    "positive": 4,
+    "negative_value_display": -0.06106043046225355,
+    "verified": true
+  },
+  {
+    "file": "farkas_interval6_20.json",
+    "mode": "interval",
+    "d": 6,
+    "rank": 31,
+    "constraints": 23,
+    "positive": 22,
+    "negative_value_display": -0.0003301504007635048,
+    "verified": true
+  },
+  {
+    "file": "farkas_spectral5_20.json",
+    "mode": "spectral",
+    "d": 5,
+    "rank": 9,
+    "constraints": 3,
+    "positive": 3,
+    "negative_value_display": -0.035978065787197866,
+    "verified": true
+  },
+  {
+    "file": "farkas_spectral6_20.json",
+    "mode": "spectral",
+    "d": 6,
+    "rank": 28,
+    "constraints": 20,
+    "positive": 20,
+    "negative_value_display": -0.0005735091564089137,
+    "verified": true
+  }
+]

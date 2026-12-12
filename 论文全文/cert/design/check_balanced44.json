@@ -1,0 +1,8 @@
+{
+  "Hadamard_vertex_permutations": 24,
+  "row_distance_triangle_checks": 1728,
+  "binary_sign_checks": 48,
+  "Heron_identity": "EXACT",
+  "Heron_equality_family": "EXACT",
+  "Mstar_q03": "16787/2500"
+}

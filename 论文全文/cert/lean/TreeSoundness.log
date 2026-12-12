@@ -1,0 +1,6 @@
+'TreeSoundness.contracted_box_cover' depends on axioms: [propext]
+'TreeSoundness.replay_sound' depends on axioms: [propext]
+'TreeSoundness.contractSplit_covers' depends on axioms: [propext]
+'TreeSoundness.closed_cover' does not depend on any axioms
+'TreeSoundness.closed_union' does not depend on any axioms
+'TreeSoundness.contracted_closed_cover' does not depend on any axioms

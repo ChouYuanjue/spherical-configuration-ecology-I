@@ -1,0 +1,4 @@
+# Preserve archived proof inputs and exact submitted hashes on every platform.
+* -text
+*.png binary
+*.zip binary

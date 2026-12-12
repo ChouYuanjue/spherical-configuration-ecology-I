@@ -1,0 +1,19 @@
+PASS moment 4 nodes=415 leaves=208 depth=15
+PASS moment 5 nodes=565 leaves=283 depth=16
+PASS moment 6 nodes=663 leaves=332 depth=18
+PASS moment 7 nodes=865 leaves=433 depth=19
+PASS moment 8 nodes=1105 leaves=553 depth=20
+PASS moment 9 nodes=1441 leaves=721 depth=21
+PASS moment 10 nodes=1929 leaves=965 depth=22
+PASS moment 11 nodes=2405 leaves=1203 depth=23
+PASS moment 12 nodes=3021 leaves=1511 depth=24
+PASS moment 13 nodes=3859 leaves=1930 depth=25
+PASS moment 14 nodes=4581 leaves=2291 depth=25
+PASS moment 15 nodes=5229 leaves=2615 depth=26
+PASS moment 16 nodes=5877 leaves=2939 depth=27
+PASS moment 17 nodes=6343 leaves=3172 depth=27
+PASS moment 18 nodes=6639 leaves=3320 depth=28
+PASS moment 19 nodes=6781 leaves=3391 depth=28
+PASS tail local Hessian leaves=60
+PASS tail tangent inequality nodes=695 leaves=348 depth=17
+PASS: all finite moments 4..19 and tail n>=20

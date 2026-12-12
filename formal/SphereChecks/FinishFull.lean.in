@@ -1,0 +1,894 @@
+import SphereTasks.Composition
+import SphereProofs.M101
+import SphereProofs.M102
+import SphereProofs.M103
+import SphereProofs.M104
+import SphereProofs.M105
+import SphereProofs.M106
+import SphereProofs.M107
+import SphereProofs.M108
+import SphereProofs.M109
+import SphereProofs.M110
+import SphereProofs.M121
+import SphereProofs.M122
+import SphereProofs.M124
+import SphereProofs.M125
+import SphereProofs.M126
+import SphereProofs.M127
+import SphereProofs.M128
+import SphereProofs.M129
+import SphereProofs.M130
+import SphereProofs.M144
+import SphereProofs.M145
+import SphereProofs.M146
+import SphereProofs.M170
+import SphereProofs.M178
+import SphereProofs.M171
+import SphereProofs.M172
+import SphereProofs.M173
+import SphereProofs.M174
+import SphereProofs.M175
+import SphereProofs.M176
+import SphereProofs.M150
+import SphereProofs.M151
+import SphereProofs.M152
+import SphereProofs.M153
+import SphereProofs.M179
+import SphereProofs.M180
+import SphereProofs.M181
+import SphereProofs.M182
+import SphereProofs.M183
+import SphereProofs.M184
+import SphereProofs.M185
+import SphereProofs.M190
+import SphereProofs.M191
+import SphereProofs.M192
+import SphereProofs.M160
+import SphereProofs.M161
+import SphereProofs.M162
+import SphereProofs.M163
+import SphereProofs.M164
+import SphereProofs.M165
+import SphereProofs.M166
+import SphereProofs.M167
+import SphereProofs.M168
+import SphereProofs.M149
+import SphereProofs.M154
+import SphereProofs.M155
+import SphereProofs.M156
+import SphereProofs.M157
+import SphereProofs.M158
+import SphereProofs.M200
+import SphereProofs.M201
+import SphereProofs.M202
+import SphereProofs.M203
+import SphereProofs.M204
+import SphereProofs.M205
+import SphereProofs.M206
+import SphereProofs.M207
+import SphereProofs.M208
+import SphereProofs.M209
+import SphereProofs.M210
+import SphereProofs.M211
+import SphereProofs.M212
+import SphereProofs.M301
+import SphereProofs.M302
+import SphereProofs.M303
+import SphereProofs.M304
+import SphereProofs.M305
+import SphereProofs.M306
+import SphereProofs.M307
+import SphereProofs.M308
+import SphereProofs.M309
+import SphereProofs.M310
+import SphereProofs.M320
+import SphereProofs.M321
+import SphereProofs.M322
+import SphereProofs.M323
+import SphereProofs.M324
+import SphereProofs.M325
+import SphereProofs.M326
+import SphereProofs.M327
+import SphereProofs.M328
+import SphereProofs.M329
+import SphereProofs.M330
+import SphereProofs.M331
+import SphereProofs.M332
+import SphereProofs.M333
+import SphereProofs.M334
+import SphereProofs.M335
+import SphereProofs.M336
+import SphereProofs.M337
+import SphereProofs.M338
+import SphereProofs.M339
+import SphereProofs.M340
+import SphereProofs.M341
+import SphereProofs.M342
+import SphereProofs.M343
+import SphereProofs.M344
+import SphereProofs.M345
+import SphereProofs.M346
+import SphereProofs.M347
+import SphereProofs.M348
+import SphereProofs.M350
+import SphereProofs.M351
+import SphereProofs.M352
+import SphereProofs.M353
+import SphereProofs.M354
+import SphereProofs.M355
+import SphereProofs.M356
+import SphereProofs.M401
+import SphereProofs.M402
+import SphereProofs.M405
+import SphereProofs.M406
+import SphereProofs.M407
+import SphereProofs.M408
+import SphereProofs.M409
+import SphereProofs.M410
+import SphereProofs.M411
+import SphereProofs.M412
+import SphereProofs.M413
+import SphereProofs.M414
+import SphereProofs.M415
+import SphereProofs.M416
+import SphereProofs.M417
+import SphereProofs.M418
+import SphereProofs.M419
+import SphereProofs.M420
+import SphereProofs.M421
+import SphereProofs.M422
+import SphereProofs.M423
+import SphereProofs.M426
+import SphereProofs.M427
+import SphereProofs.M428
+import SphereProofs.M429
+import SphereProofs.M430
+import SphereProofs.M431
+import SphereProofs.M432
+import SphereProofs.M433
+import SphereProofs.M434
+import SphereProofs.M435
+import SphereProofs.M436
+import SphereProofs.M437
+import SphereProofs.M438
+import SphereProofs.M439
+import SphereProofs.M440
+import SphereProofs.M441
+import SphereProofs.M442
+import SphereProofs.M443
+import SphereProofs.M444
+import SphereProofs.M445
+import SphereProofs.M446
+import SphereProofs.M447
+import SphereProofs.M448
+import SphereProofs.M449
+import SphereProofs.M450
+import SphereProofs.M451
+import SphereProofs.M452
+import SphereProofs.M453
+import SphereProofs.M454
+import SphereProofs.M455
+import SphereProofs.M456
+import SphereProofs.M457
+import SphereProofs.M458
+import SphereProofs.M461
+import SphereProofs.M462
+import SphereProofs.M463
+import SphereProofs.M464
+import SphereProofs.M465
+import SphereProofs.M466
+import SphereProofs.M501
+import SphereProofs.M502
+import SphereProofs.M503
+import SphereProofs.M504
+import SphereProofs.M505
+import SphereProofs.M507
+import SphereProofs.M508
+import SphereProofs.M509
+import SphereProofs.M510
+import SphereProofs.M511
+import SphereProofs.M512
+import SphereProofs.M513
+import SphereProofs.M514
+import SphereProofs.M517
+import SphereProofs.M520
+import SphereProofs.M521
+import SphereProofs.M522
+import SphereProofs.M523
+import SphereProofs.M524
+import SphereProofs.M525
+import SphereProofs.M526
+import SphereProofs.M527
+import SphereProofs.M529
+import SphereProofs.M530
+import SphereProofs.M531
+import SphereProofs.M532
+import SphereProofs.M533
+import SphereProofs.M534
+import SphereProofs.M535
+import SphereProofs.M536
+import SphereProofs.M537
+import SphereProofs.M538
+import SphereProofs.M539
+import SphereProofs.M540
+import SphereProofs.M541
+import SphereProofs.M542
+import SphereProofs.M543
+import SphereProofs.M544
+import SphereProofs.M550
+import SphereProofs.M551
+import SphereProofs.M552
+import SphereProofs.M553
+import SphereProofs.M554
+import SphereProofs.M555
+import SphereProofs.M566
+import SphereProofs.M567
+import SphereProofs.M569
+import SphereProofs.M570
+import SphereProofs.M571
+import SphereProofs.M572
+import SphereProofs.M573
+import SphereProofs.M574
+import SphereProofs.M575
+import SphereProofs.M576
+import SphereProofs.M577
+import SphereProofs.M578
+import SphereProofs.M580
+import SphereProofs.M581
+import SphereProofs.M582
+import SphereProofs.M583
+import SphereProofs.M584
+import SphereProofs.M589
+import SphereProofs.M601
+import SphereProofs.M603
+import SphereProofs.M604
+import SphereProofs.M605
+import SphereProofs.M606
+import SphereProofs.M607
+import SphereProofs.M610
+import SphereProofs.M611
+import SphereProofs.M612
+import SphereProofs.M613
+import SphereProofs.M614
+import SphereProofs.M615
+import SphereProofs.M616
+import SphereProofs.M617
+import SphereProofs.M618
+import SphereProofs.M619
+import SphereProofs.M621
+import SphereProofs.M622
+import SphereProofs.M623
+import SphereProofs.M624
+import SphereProofs.M625
+import SphereProofs.M626
+import SphereProofs.M701
+import SphereProofs.M702
+import SphereProofs.M703
+import SphereProofs.M704
+import SphereProofs.M705
+import SphereProofs.M706
+import SphereProofs.M707
+import SphereProofs.M708
+import SphereProofs.M709
+import SphereProofs.M710
+import SphereProofs.M711
+import SphereProofs.M712
+import SphereProofs.M713
+import SphereProofs.M714
+import SphereProofs.M715
+import SphereProofs.M716
+import SphereProofs.M717
+import SphereProofs.M719
+import SphereProofs.M720
+import SphereProofs.M721
+import SphereProofs.M722
+import SphereProofs.M723
+import SphereProofs.M724
+import SphereProofs.M725
+import SphereProofs.M727
+import SphereProofs.M728
+import SphereProofs.M729
+import SphereProofs.M730
+import SphereProofs.M731
+import SphereProofs.M732
+import SphereProofs.M733
+import SphereProofs.M734
+import SphereProofs.M735
+import SphereProofs.M736
+import SphereProofs.M123
+import SphereProofs.M131
+import SphereProofs.M132
+import SphereProofs.M133
+import SphereProofs.M134
+import SphereProofs.M135
+import SphereProofs.M136
+import SphereProofs.M137
+import SphereProofs.M138
+import SphereProofs.M139
+import SphereProofs.M140
+import SphereProofs.M141
+import SphereProofs.M142
+import SphereProofs.M143
+import SphereProofs.M147
+import SphereProofs.M148
+import SphereProofs.M111
+import SphereProofs.M112
+import SphereProofs.M213
+import SphereProofs.M214
+import SphereProofs.M215
+import SphereProofs.M216
+import SphereProofs.M217
+import SphereProofs.M218
+import SphereProofs.M219
+import SphereProofs.M220
+import SphereProofs.M221
+import SphereProofs.M222
+import SphereProofs.M223
+import SphereProofs.M224
+import SphereProofs.M225
+import SphereProofs.M226
+import SphereProofs.M227
+import SphereProofs.M228
+import SphereProofs.M311
+import SphereProofs.M312
+import SphereProofs.M313
+import SphereProofs.M314
+import SphereProofs.M315
+import SphereProofs.M316
+import SphereProofs.M317
+import SphereProofs.M318
+import SphereProofs.M319
+import SphereProofs.M349
+import SphereProofs.M403
+import SphereProofs.M404
+import SphereProofs.M424
+import SphereProofs.M425
+import SphereProofs.M459
+import SphereProofs.M460
+import SphereProofs.M506
+import SphereProofs.M515
+import SphereProofs.M516
+import SphereProofs.M528
+import SphereProofs.M545
+import SphereProofs.M546
+import SphereProofs.M547
+import SphereProofs.M548
+import SphereProofs.M549
+import SphereProofs.M556
+import SphereProofs.M558
+import SphereProofs.M559
+import SphereProofs.M560
+import SphereProofs.M561
+import SphereProofs.M562
+import SphereProofs.M563
+import SphereProofs.M564
+import SphereProofs.M565
+import SphereProofs.M579
+import SphereProofs.M592
+import SphereProofs.M593
+import SphereProofs.M594
+import SphereProofs.M595
+import SphereProofs.M602
+import SphereProofs.M609
+import SphereProofs.M628
+import SphereProofs.M629
+import SphereProofs.M630
+import SphereProofs.M631
+import SphereProofs.M632
+import SphereProofs.M633
+import SphereProofs.M634
+import SphereProofs.M635
+import SphereProofs.M636
+import SphereProofs.M637
+import SphereProofs.M638
+import SphereProofs.M801
+import SphereProofs.M802
+import SphereProofs.M803
+import SphereProofs.M804
+import SphereProofs.M805
+import SphereProofs.M806
+import SphereProofs.M807
+import SphereProofs.M808
+import SphereProofs.M809
+import SphereProofs.M811
+import SphereProofs.M812
+import SphereProofs.M813
+import SphereProofs.M814
+import SphereProofs.M815
+import SphereProofs.M816
+import SphereProofs.M817
+import SphereProofs.M818
+import SphereProofs.M819
+import SphereProofs.M820
+import SphereProofs.M821
+import SphereProofs.M822
+import SphereProofs.M823
+import SphereProofs.M824
+import SphereProofs.M825
+import SphereProofs.M826
+import SphereProofs.M827
+import SphereProofs.M828
+import SphereProofs.M851
+import SphereProofs.M852
+import SphereProofs.M853
+import SphereProofs.M854
+import SphereProofs.M855
+import SphereProofs.M856
+import SphereProofs.M857
+import SphereProofs.M858
+import SphereProofs.M859
+import SphereProofs.M860
+import SphereProofs.M861
+import SphereProofs.M862
+import SphereProofs.M863
+import SphereProofs.M864
+import SphereProofs.M865
+import SphereProofs.M866
+import SphereProofs.M867
+import SphereProofs.M868
+import SphereProofs.M869
+import SphereProofs.M870
+import SphereProofs.M871
+import SphereProofs.M872
+import SphereProofs.M873
+import SphereProofs.M874
+import SphereProofs.M875
+import SphereProofs.M876
+import SphereProofs.M881
+import SphereProofs.M882
+import SphereProofs.M883
+import SphereProofs.M829
+import SphereProofs.M830
+
+namespace Sphere.Delivered
+open Sphere.Tasks MeasureTheory
+set_option maxHeartbeats 4000000
+set_option maxRecDepth 4096
+theorem inputs : Core where
+  m101 := @Sphere.Proofs.verifiedM101
+  m102 := @Sphere.Proofs.verifiedM102
+  m103 := @Sphere.Proofs.verifiedM103
+  m104 := @Sphere.Proofs.verifiedM104
+  m105 := @Sphere.Proofs.verifiedM105
+  m106 := @Sphere.Proofs.verifiedM106
+  m107 := @Sphere.Proofs.verifiedM107
+  m108 := @Sphere.Proofs.verifiedM108
+  m109 := @Sphere.Proofs.verifiedM109
+  m110 := @Sphere.Proofs.verifiedM110
+  m121 := @Sphere.Proofs.verifiedM121
+  m122 := @Sphere.Proofs.verifiedM122
+  m124 := @Sphere.Proofs.verifiedM124
+  m125 := @Sphere.Proofs.verifiedM125
+  m126 := @Sphere.Proofs.verifiedM126
+  m127 := @Sphere.Proofs.verifiedM127
+  m128 := @Sphere.Proofs.verifiedM128
+  m129 := @Sphere.Proofs.verifiedM129
+  m130 := @Sphere.Proofs.verifiedM130
+  m144 := @Sphere.Proofs.verifiedM144
+  m145 := @Sphere.Proofs.verifiedM145
+  m146 := @Sphere.Proofs.verifiedM146
+  m170 := @Sphere.Proofs.verifiedM170
+  m178 := @Sphere.Proofs.verifiedM178
+  m171 := @Sphere.Proofs.verifiedM171
+  m172 := @Sphere.Proofs.verifiedM172
+  m173 := @Sphere.Proofs.verifiedM173
+  m174 := @Sphere.Proofs.verifiedM174
+  m175 := @Sphere.Proofs.verifiedM175
+  m176 := @Sphere.Proofs.verifiedM176
+  m150 := @Sphere.Proofs.verifiedM150
+  m151 := @Sphere.Proofs.verifiedM151
+  m152 := @Sphere.Proofs.verifiedM152
+  m153 := @Sphere.Proofs.verifiedM153
+  m179 := @Sphere.Proofs.verifiedM179
+  m180 := @Sphere.Proofs.verifiedM180
+  m181 := @Sphere.Proofs.verifiedM181
+  m182 := @Sphere.Proofs.verifiedM182
+  m183 := @Sphere.Proofs.verifiedM183
+  m184 := @Sphere.Proofs.verifiedM184
+  m185 := @Sphere.Proofs.verifiedM185
+  m190 := @Sphere.Proofs.verifiedM190
+  m191 := @Sphere.Proofs.verifiedM191
+  m192 := @Sphere.Proofs.verifiedM192
+  m160 := @Sphere.Proofs.verifiedM160
+  m161 := @Sphere.Proofs.verifiedM161
+  m162 := @Sphere.Proofs.verifiedM162
+  m163 := @Sphere.Proofs.verifiedM163
+  m164 := @Sphere.Proofs.verifiedM164
+  m165 := @Sphere.Proofs.verifiedM165
+  m166 := @Sphere.Proofs.verifiedM166
+  m167 := @Sphere.Proofs.verifiedM167
+  m168 := @Sphere.Proofs.verifiedM168
+  m149 := @Sphere.Proofs.verifiedM149
+  m154 := @Sphere.Proofs.verifiedM154
+  m155 := @Sphere.Proofs.verifiedM155
+  m156 := @Sphere.Proofs.verifiedM156
+  m157 := @Sphere.Proofs.verifiedM157
+  m158 := @Sphere.Proofs.verifiedM158
+  m200 := @Sphere.Proofs.verifiedM200
+  m201 := @Sphere.Proofs.verifiedM201
+  m202 := @Sphere.Proofs.verifiedM202
+  m203 := @Sphere.Proofs.verifiedM203
+  m204 := @Sphere.Proofs.verifiedM204
+  m205 := @Sphere.Proofs.verifiedM205
+  m206 := @Sphere.Proofs.verifiedM206
+  m207 := @Sphere.Proofs.verifiedM207
+  m208 := @Sphere.Proofs.verifiedM208
+  m209 := @Sphere.Proofs.verifiedM209
+  m210 := @Sphere.Proofs.verifiedM210
+  m211 := @Sphere.Proofs.verifiedM211
+  m212 := @Sphere.Proofs.verifiedM212
+  m301 := @Sphere.Proofs.verifiedM301
+  m302 := @Sphere.Proofs.verifiedM302
+  m303 := @Sphere.Proofs.verifiedM303
+  m304 := @Sphere.Proofs.verifiedM304
+  m305 := @Sphere.Proofs.verifiedM305
+  m306 := @Sphere.Proofs.verifiedM306
+  m307 := @Sphere.Proofs.verifiedM307
+  m308 := @Sphere.Proofs.verifiedM308
+  m309 := @Sphere.Proofs.verifiedM309
+  m310 := @Sphere.Proofs.verifiedM310
+  m320 := @Sphere.Proofs.verifiedM320
+  m321 := @Sphere.Proofs.verifiedM321
+  m322 := @Sphere.Proofs.verifiedM322
+  m323 := @Sphere.Proofs.verifiedM323
+  m324 := @Sphere.Proofs.verifiedM324
+  m325 := @Sphere.Proofs.verifiedM325
+  m326 := @Sphere.Proofs.verifiedM326
+  m327 := @Sphere.Proofs.verifiedM327
+  m328 := @Sphere.Proofs.verifiedM328
+  m329 := @Sphere.Proofs.verifiedM329
+  m330 := @Sphere.Proofs.verifiedM330
+  m331 := @Sphere.Proofs.verifiedM331
+  m332 := @Sphere.Proofs.verifiedM332
+  m333 := @Sphere.Proofs.verifiedM333
+  m334 := @Sphere.Proofs.verifiedM334
+  m335 := @Sphere.Proofs.verifiedM335
+  m336 := @Sphere.Proofs.verifiedM336
+  m337 := @Sphere.Proofs.verifiedM337
+  m338 := @Sphere.Proofs.verifiedM338
+  m339 := @Sphere.Proofs.verifiedM339
+  m340 := @Sphere.Proofs.verifiedM340
+  m341 := @Sphere.Proofs.verifiedM341
+  m342 := @Sphere.Proofs.verifiedM342
+  m343 := @Sphere.Proofs.verifiedM343
+  m344 := @Sphere.Proofs.verifiedM344
+  m345 := @Sphere.Proofs.verifiedM345
+  m346 := @Sphere.Proofs.verifiedM346
+  m347 := @Sphere.Proofs.verifiedM347
+  m348 := @Sphere.Proofs.verifiedM348
+  m350 := @Sphere.Proofs.verifiedM350
+  m351 := @Sphere.Proofs.verifiedM351
+  m352 := @Sphere.Proofs.verifiedM352
+  m353 := @Sphere.Proofs.verifiedM353
+  m354 := @Sphere.Proofs.verifiedM354
+  m355 := @Sphere.Proofs.verifiedM355
+  m356 := @Sphere.Proofs.verifiedM356
+  m401 := @Sphere.Proofs.verifiedM401
+  m402 := @Sphere.Proofs.verifiedM402
+  m405 := @Sphere.Proofs.verifiedM405
+  m406 := @Sphere.Proofs.verifiedM406
+  m407 := @Sphere.Proofs.verifiedM407
+  m408 := @Sphere.Proofs.verifiedM408
+  m409 := @Sphere.Proofs.verifiedM409
+  m410 := @Sphere.Proofs.verifiedM410
+  m411 := @Sphere.Proofs.verifiedM411
+  m412 := @Sphere.Proofs.verifiedM412
+  m413 := @Sphere.Proofs.verifiedM413
+  m414 := @Sphere.Proofs.verifiedM414
+  m415 := @Sphere.Proofs.verifiedM415
+  m416 := @Sphere.Proofs.verifiedM416
+  m417 := @Sphere.Proofs.verifiedM417
+  m418 := @Sphere.Proofs.verifiedM418
+  m419 := @Sphere.Proofs.verifiedM419
+  m420 := @Sphere.Proofs.verifiedM420
+  m421 := @Sphere.Proofs.verifiedM421
+  m422 := @Sphere.Proofs.verifiedM422
+  m423 := @Sphere.Proofs.verifiedM423
+  m426 := @Sphere.Proofs.verifiedM426
+  m427 := @Sphere.Proofs.verifiedM427
+  m428 := @Sphere.Proofs.verifiedM428
+  m429 := @Sphere.Proofs.verifiedM429
+  m430 := @Sphere.Proofs.verifiedM430
+  m431 := @Sphere.Proofs.verifiedM431
+  m432 := @Sphere.Proofs.verifiedM432
+  m433 := @Sphere.Proofs.verifiedM433
+  m434 := @Sphere.Proofs.verifiedM434
+  m435 := @Sphere.Proofs.verifiedM435
+  m436 := @Sphere.Proofs.verifiedM436
+  m437 := @Sphere.Proofs.verifiedM437
+  m438 := @Sphere.Proofs.verifiedM438
+  m439 := @Sphere.Proofs.verifiedM439
+  m440 := @Sphere.Proofs.verifiedM440
+  m441 := @Sphere.Proofs.verifiedM441
+  m442 := @Sphere.Proofs.verifiedM442
+  m443 := @Sphere.Proofs.verifiedM443
+  m444 := @Sphere.Proofs.verifiedM444
+  m445 := @Sphere.Proofs.verifiedM445
+  m446 := @Sphere.Proofs.verifiedM446
+  m447 := @Sphere.Proofs.verifiedM447
+  m448 := @Sphere.Proofs.verifiedM448
+  m449 := @Sphere.Proofs.verifiedM449
+  m450 := @Sphere.Proofs.verifiedM450
+  m451 := @Sphere.Proofs.verifiedM451
+  m452 := @Sphere.Proofs.verifiedM452
+  m453 := @Sphere.Proofs.verifiedM453
+  m454 := @Sphere.Proofs.verifiedM454
+  m455 := @Sphere.Proofs.verifiedM455
+  m456 := @Sphere.Proofs.verifiedM456
+  m457 := @Sphere.Proofs.verifiedM457
+  m458 := @Sphere.Proofs.verifiedM458
+  m461 := @Sphere.Proofs.verifiedM461
+  m462 := @Sphere.Proofs.verifiedM462
+  m463 := @Sphere.Proofs.verifiedM463
+  m464 := @Sphere.Proofs.verifiedM464
+  m465 := @Sphere.Proofs.verifiedM465
+  m466 := @Sphere.Proofs.verifiedM466
+  m501 := @Sphere.Proofs.verifiedM501
+  m502 := @Sphere.Proofs.verifiedM502
+  m503 := @Sphere.Proofs.verifiedM503
+  m504 := @Sphere.Proofs.verifiedM504
+  m505 := @Sphere.Proofs.verifiedM505
+  m507 := @Sphere.Proofs.verifiedM507
+  m508 := @Sphere.Proofs.verifiedM508
+  m509 := @Sphere.Proofs.verifiedM509
+  m510 := @Sphere.Proofs.verifiedM510
+  m511 := @Sphere.Proofs.verifiedM511
+  m512 := @Sphere.Proofs.verifiedM512
+  m513 := @Sphere.Proofs.verifiedM513
+  m514 := @Sphere.Proofs.verifiedM514
+  m517 := @Sphere.Proofs.verifiedM517
+  m520 := @Sphere.Proofs.verifiedM520
+  m521 := @Sphere.Proofs.verifiedM521
+  m522 := @Sphere.Proofs.verifiedM522
+  m523 := @Sphere.Proofs.verifiedM523
+  m524 := @Sphere.Proofs.verifiedM524
+  m525 := @Sphere.Proofs.verifiedM525
+  m526 := @Sphere.Proofs.verifiedM526
+  m527 := @Sphere.Proofs.verifiedM527
+  m529 := @Sphere.Proofs.verifiedM529
+  m530 := @Sphere.Proofs.verifiedM530
+  m531 := @Sphere.Proofs.verifiedM531
+  m532 := @Sphere.Proofs.verifiedM532
+  m533 := @Sphere.Proofs.verifiedM533
+  m534 := @Sphere.Proofs.verifiedM534
+  m535 := @Sphere.Proofs.verifiedM535
+  m536 := @Sphere.Proofs.verifiedM536
+  m537 := @Sphere.Proofs.verifiedM537
+  m538 := @Sphere.Proofs.verifiedM538
+  m539 := @Sphere.Proofs.verifiedM539
+  m540 := @Sphere.Proofs.verifiedM540
+  m541 := @Sphere.Proofs.verifiedM541
+  m542 := @Sphere.Proofs.verifiedM542
+  m543 := @Sphere.Proofs.verifiedM543
+  m544 := @Sphere.Proofs.verifiedM544
+  m550 := @Sphere.Proofs.verifiedM550
+  m551 := @Sphere.Proofs.verifiedM551
+  m552 := @Sphere.Proofs.verifiedM552
+  m553 := @Sphere.Proofs.verifiedM553
+  m554 := @Sphere.Proofs.verifiedM554
+  m555 := @Sphere.Proofs.verifiedM555
+  m566 := @Sphere.Proofs.verifiedM566
+  m567 := @Sphere.Proofs.verifiedM567
+  m569 := @Sphere.Proofs.verifiedM569
+  m570 := @Sphere.Proofs.verifiedM570
+  m571 := @Sphere.Proofs.verifiedM571
+  m572 := @Sphere.Proofs.verifiedM572
+  m573 := @Sphere.Proofs.verifiedM573
+  m574 := @Sphere.Proofs.verifiedM574
+  m575 := @Sphere.Proofs.verifiedM575
+  m576 := @Sphere.Proofs.verifiedM576
+  m577 := @Sphere.Proofs.verifiedM577
+  m578 := @Sphere.Proofs.verifiedM578
+  m580 := @Sphere.Proofs.verifiedM580
+  m581 := @Sphere.Proofs.verifiedM581
+  m582 := @Sphere.Proofs.verifiedM582
+  m583 := @Sphere.Proofs.verifiedM583
+  m584 := @Sphere.Proofs.verifiedM584
+  m589 := @Sphere.Proofs.verifiedM589
+  m601 := @Sphere.Proofs.verifiedM601
+  m603 := @Sphere.Proofs.verifiedM603
+  m604 := @Sphere.Proofs.verifiedM604
+  m605 := @Sphere.Proofs.verifiedM605
+  m606 := @Sphere.Proofs.verifiedM606
+  m607 := @Sphere.Proofs.verifiedM607
+  m610 := @Sphere.Proofs.verifiedM610
+  m611 := @Sphere.Proofs.verifiedM611
+  m612 := @Sphere.Proofs.verifiedM612
+  m613 := @Sphere.Proofs.verifiedM613
+  m614 := @Sphere.Proofs.verifiedM614
+  m615 := @Sphere.Proofs.verifiedM615
+  m616 := @Sphere.Proofs.verifiedM616
+  m617 := @Sphere.Proofs.verifiedM617
+  m618 := @Sphere.Proofs.verifiedM618
+  m619 := @Sphere.Proofs.verifiedM619
+  m621 := @Sphere.Proofs.verifiedM621
+  m622 := @Sphere.Proofs.verifiedM622
+  m623 := @Sphere.Proofs.verifiedM623
+  m624 := @Sphere.Proofs.verifiedM624
+  m625 := @Sphere.Proofs.verifiedM625
+  m626 := @Sphere.Proofs.verifiedM626
+  m701 := @Sphere.Proofs.verifiedM701
+  m702 := @Sphere.Proofs.verifiedM702
+  m703 := @Sphere.Proofs.verifiedM703
+  m704 := @Sphere.Proofs.verifiedM704
+  m705 := @Sphere.Proofs.verifiedM705
+  m706 := @Sphere.Proofs.verifiedM706
+  m707 := @Sphere.Proofs.verifiedM707
+  m708 := @Sphere.Proofs.verifiedM708
+  m709 := @Sphere.Proofs.verifiedM709
+  m710 := @Sphere.Proofs.verifiedM710
+  m711 := @Sphere.Proofs.verifiedM711
+  m712 := @Sphere.Proofs.verifiedM712
+  m713 := @Sphere.Proofs.verifiedM713
+  m714 := @Sphere.Proofs.verifiedM714
+  m715 := @Sphere.Proofs.verifiedM715
+  m716 := @Sphere.Proofs.verifiedM716
+  m717 := @Sphere.Proofs.verifiedM717
+  m719 := @Sphere.Proofs.verifiedM719
+  m720 := @Sphere.Proofs.verifiedM720
+  m721 := @Sphere.Proofs.verifiedM721
+  m722 := @Sphere.Proofs.verifiedM722
+  m723 := @Sphere.Proofs.verifiedM723
+  m724 := @Sphere.Proofs.verifiedM724
+  m725 := @Sphere.Proofs.verifiedM725
+  m727 := @Sphere.Proofs.verifiedM727
+  m728 := @Sphere.Proofs.verifiedM728
+  m729 := @Sphere.Proofs.verifiedM729
+  m730 := @Sphere.Proofs.verifiedM730
+  m731 := @Sphere.Proofs.verifiedM731
+  m732 := @Sphere.Proofs.verifiedM732
+  m733 := @Sphere.Proofs.verifiedM733
+  m734 := @Sphere.Proofs.verifiedM734
+  m735 := @Sphere.Proofs.verifiedM735
+  m736 := @Sphere.Proofs.verifiedM736
+theorem finalMain : Theorem11 ∧ Theorem12 ∧ Theorem13 ∧ dimH R8nontrivial = 7 := Sphere.Tasks.main inputs
+#print axioms Sphere.Delivered.finalMain
+theorem otherInputs : Portfolio where
+  core := inputs
+  m123 := @Sphere.Proofs.verifiedM123
+  m131 := @Sphere.Proofs.verifiedM131
+  m132 := @Sphere.Proofs.verifiedM132
+  m133 := @Sphere.Proofs.verifiedM133
+  m134 := @Sphere.Proofs.verifiedM134
+  m135 := @Sphere.Proofs.verifiedM135
+  m136 := @Sphere.Proofs.verifiedM136
+  m137 := @Sphere.Proofs.verifiedM137
+  m138 := @Sphere.Proofs.verifiedM138
+  m139 := @Sphere.Proofs.verifiedM139
+  m140 := @Sphere.Proofs.verifiedM140
+  m141 := @Sphere.Proofs.verifiedM141
+  m142 := @Sphere.Proofs.verifiedM142
+  m143 := @Sphere.Proofs.verifiedM143
+  m147 := @Sphere.Proofs.verifiedM147
+  m148 := @Sphere.Proofs.verifiedM148
+  m111 := @Sphere.Proofs.verifiedM111
+  m112 := @Sphere.Proofs.verifiedM112
+  m213 := @Sphere.Proofs.verifiedM213
+  m214 := @Sphere.Proofs.verifiedM214
+  m215 := @Sphere.Proofs.verifiedM215
+  m216 := @Sphere.Proofs.verifiedM216
+  m217 := @Sphere.Proofs.verifiedM217
+  m218 := @Sphere.Proofs.verifiedM218
+  m219 := @Sphere.Proofs.verifiedM219
+  m220 := @Sphere.Proofs.verifiedM220
+  m221 := @Sphere.Proofs.verifiedM221
+  m222 := @Sphere.Proofs.verifiedM222
+  m223 := @Sphere.Proofs.verifiedM223
+  m224 := @Sphere.Proofs.verifiedM224
+  m225 := @Sphere.Proofs.verifiedM225
+  m226 := @Sphere.Proofs.verifiedM226
+  m227 := @Sphere.Proofs.verifiedM227
+  m228 := @Sphere.Proofs.verifiedM228
+  m311 := @Sphere.Proofs.verifiedM311
+  m312 := @Sphere.Proofs.verifiedM312
+  m313 := @Sphere.Proofs.verifiedM313
+  m314 := @Sphere.Proofs.verifiedM314
+  m315 := @Sphere.Proofs.verifiedM315
+  m316 := @Sphere.Proofs.verifiedM316
+  m317 := @Sphere.Proofs.verifiedM317
+  m318 := @Sphere.Proofs.verifiedM318
+  m319 := @Sphere.Proofs.verifiedM319
+  m349 := @Sphere.Proofs.verifiedM349
+  m403 := @Sphere.Proofs.verifiedM403
+  m404 := @Sphere.Proofs.verifiedM404
+  m424 := @Sphere.Proofs.verifiedM424
+  m425 := @Sphere.Proofs.verifiedM425
+  m459 := @Sphere.Proofs.verifiedM459
+  m460 := @Sphere.Proofs.verifiedM460
+  m506 := @Sphere.Proofs.verifiedM506
+  m515 := @Sphere.Proofs.verifiedM515
+  m516 := @Sphere.Proofs.verifiedM516
+  m528 := @Sphere.Proofs.verifiedM528
+  m545 := @Sphere.Proofs.verifiedM545
+  m546 := @Sphere.Proofs.verifiedM546
+  m547 := @Sphere.Proofs.verifiedM547
+  m548 := @Sphere.Proofs.verifiedM548
+  m549 := @Sphere.Proofs.verifiedM549
+  m556 := @Sphere.Proofs.verifiedM556
+  m558 := @Sphere.Proofs.verifiedM558
+  m559 := @Sphere.Proofs.verifiedM559
+  m560 := @Sphere.Proofs.verifiedM560
+  m561 := @Sphere.Proofs.verifiedM561
+  m562 := @Sphere.Proofs.verifiedM562
+  m563 := @Sphere.Proofs.verifiedM563
+  m564 := @Sphere.Proofs.verifiedM564
+  m565 := @Sphere.Proofs.verifiedM565
+  m579 := @Sphere.Proofs.verifiedM579
+  m592 := @Sphere.Proofs.verifiedM592
+  m593 := @Sphere.Proofs.verifiedM593
+  m594 := @Sphere.Proofs.verifiedM594
+  m595 := @Sphere.Proofs.verifiedM595
+  m602 := @Sphere.Proofs.verifiedM602
+  m609 := @Sphere.Proofs.verifiedM609
+  m628 := @Sphere.Proofs.verifiedM628
+  m629 := @Sphere.Proofs.verifiedM629
+  m630 := @Sphere.Proofs.verifiedM630
+  m631 := @Sphere.Proofs.verifiedM631
+  m632 := @Sphere.Proofs.verifiedM632
+  m633 := @Sphere.Proofs.verifiedM633
+  m634 := @Sphere.Proofs.verifiedM634
+  m635 := @Sphere.Proofs.verifiedM635
+  m636 := @Sphere.Proofs.verifiedM636
+  m637 := @Sphere.Proofs.verifiedM637
+  m638 := @Sphere.Proofs.verifiedM638
+  m801 := @Sphere.Proofs.verifiedM801
+  m802 := @Sphere.Proofs.verifiedM802
+  m803 := @Sphere.Proofs.verifiedM803
+  m804 := @Sphere.Proofs.verifiedM804
+  m805 := @Sphere.Proofs.verifiedM805
+  m806 := @Sphere.Proofs.verifiedM806
+  m807 := @Sphere.Proofs.verifiedM807
+  m808 := @Sphere.Proofs.verifiedM808
+  m809 := @Sphere.Proofs.verifiedM809
+  m811 := @Sphere.Proofs.verifiedM811
+  m812 := @Sphere.Proofs.verifiedM812
+  m813 := @Sphere.Proofs.verifiedM813
+  m814 := @Sphere.Proofs.verifiedM814
+  m815 := @Sphere.Proofs.verifiedM815
+  m816 := @Sphere.Proofs.verifiedM816
+  m817 := @Sphere.Proofs.verifiedM817
+  m818 := @Sphere.Proofs.verifiedM818
+  m819 := @Sphere.Proofs.verifiedM819
+  m820 := @Sphere.Proofs.verifiedM820
+  m821 := @Sphere.Proofs.verifiedM821
+  m822 := @Sphere.Proofs.verifiedM822
+  m823 := @Sphere.Proofs.verifiedM823
+  m824 := @Sphere.Proofs.verifiedM824
+  m825 := @Sphere.Proofs.verifiedM825
+  m826 := @Sphere.Proofs.verifiedM826
+  m827 := @Sphere.Proofs.verifiedM827
+  m828 := @Sphere.Proofs.verifiedM828
+  m851 := @Sphere.Proofs.verifiedM851
+  m852 := @Sphere.Proofs.verifiedM852
+  m853 := @Sphere.Proofs.verifiedM853
+  m854 := @Sphere.Proofs.verifiedM854
+  m855 := @Sphere.Proofs.verifiedM855
+  m856 := @Sphere.Proofs.verifiedM856
+  m857 := @Sphere.Proofs.verifiedM857
+  m858 := @Sphere.Proofs.verifiedM858
+  m859 := @Sphere.Proofs.verifiedM859
+  m860 := @Sphere.Proofs.verifiedM860
+  m861 := @Sphere.Proofs.verifiedM861
+  m862 := @Sphere.Proofs.verifiedM862
+  m863 := @Sphere.Proofs.verifiedM863
+  m864 := @Sphere.Proofs.verifiedM864
+  m865 := @Sphere.Proofs.verifiedM865
+  m866 := @Sphere.Proofs.verifiedM866
+  m867 := @Sphere.Proofs.verifiedM867
+  m868 := @Sphere.Proofs.verifiedM868
+  m869 := @Sphere.Proofs.verifiedM869
+  m870 := @Sphere.Proofs.verifiedM870
+  m871 := @Sphere.Proofs.verifiedM871
+  m872 := @Sphere.Proofs.verifiedM872
+  m873 := @Sphere.Proofs.verifiedM873
+  m874 := @Sphere.Proofs.verifiedM874
+  m875 := @Sphere.Proofs.verifiedM875
+  m876 := @Sphere.Proofs.verifiedM876
+  m881 := @Sphere.Proofs.verifiedM881
+  m882 := @Sphere.Proofs.verifiedM882
+  m883 := @Sphere.Proofs.verifiedM883
+  m829 := @Sphere.Proofs.verifiedM829
+  m830 := @Sphere.Proofs.verifiedM830
+theorem finalFull : Results := Sphere.Tasks.full otherInputs
+#print axioms Sphere.Delivered.finalFull
+end Sphere.Delivered

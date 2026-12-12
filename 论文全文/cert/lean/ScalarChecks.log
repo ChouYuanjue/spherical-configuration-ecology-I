@@ -1,0 +1,5 @@
+'ScalarChecks.piBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarChecks.angleBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarChecks.powerUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarChecks.powerLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarChecks.cubeWeights' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'PairedMoments.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairedMoments.nextWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairedMoments.ratioStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairedMoments.twoEnds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairedMoments.fourCorners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairedMoments.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]

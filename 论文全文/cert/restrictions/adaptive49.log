@@ -1,0 +1,22 @@
+reference 0.333333 tail 43
+reference 0.33 tail 41
+reference 0.325 tail 38
+reference 0.32 tail 36
+reference 0.315 tail 34
+reference 0.31 tail 32
+reference 0.305 tail 31
+reference 0.3 tail 30
+reference 0.29 tail 28
+reference 0.28 tail 27
+reference 0.27 tail 27
+threshold=40/100 tail=43
+nodes=10000 pending=11 depth=25
+nodes=20000 pending=13 depth=27
+nodes=30000 pending=13 depth=28
+nodes=40000 pending=11 depth=25
+nodes=50000 pending=11 depth=21
+nodes=80000 pending=13 depth=22
+nodes=140000 pending=17 depth=30
+nodes=150000 pending=17 depth=26
+nodes=165889 geom=4661 moments=78284 maxdepth=33 remaining=0 seconds=3.2939
+0.333333:415 0.33:683 0.325:10353 0.32:21106 0.315:17798 0.31:12882 0.305:6969 0.3:5943 0.29:1408 0.28:727 0.27:0 

@@ -1,0 +1,6 @@
+PASS same-side rings nodes= 97 leaves= 49 maxdepth= 8
+PASS a<=.08 nodes= 35 leaves= 18 maxdepth= 6
+PASS a>=.36 nodes= 1495 leaves= 748 maxdepth= 19
+PASS b<=.50 nodes= 151 leaves= 76 maxdepth= 11
+PASS b>=.72 nodes= 159 leaves= 80 maxdepth= 14
+PASS: moments 3..59, and all n>=60 by the maximum-edge tail bound.

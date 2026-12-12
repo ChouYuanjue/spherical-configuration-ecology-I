@@ -1,0 +1,7 @@
+degrees (20, 20, 20) terms 786 secs 0.36790779999864753
+transform axis 0 sec 0.5505402999988291
+transform axis 1 sec 0.8017818999942392
+transform axis 2 sec 1.1788219000009121
+Exact root coefficient replay passed
+Bernstein root range -0.8962598892107606 121.94679858422191 sec 1.2024652999971295
+PASS 67603 38 -4567 / 1099511627776

@@ -1,0 +1,15 @@
+.lake/
+.crowd-cache/
+__pycache__/
+*.pyc
+*.olean
+*.ilean
+*.zip
+
+.venv/
+.local/
+logs/
+*.log
+!论文全文/cert/**/*.log
+*.tar
+*.tar.zst

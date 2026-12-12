@@ -1,0 +1,3 @@
+'CutBound.shiftBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutBound.endpointBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutBound.cutBound' depends on axioms: [propext, Classical.choice, Quot.sound]

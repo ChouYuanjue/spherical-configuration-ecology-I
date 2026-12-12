@@ -1,0 +1,26 @@
+name: 大数值任务分区
+description: 先登记精确的数学区域和覆盖关系，申请独立验收
+title: "[分区申请] Mxxx "
+body:
+  - type: input
+    id: issue
+    attributes:
+      label: 父任务及认领留言链接
+    validations:
+      required: true
+  - type: textarea
+    id: domain
+    attributes:
+      label: 原域、待证子域、共用端点、余下区域、最终合并方法
+    validations:
+      required: true
+  - type: textarea
+    id: type
+    attributes:
+      label: 独立的 Lean 类型、声明名、文件路径及所需导入
+    validations:
+      required: true
+  - type: textarea
+    id: cost
+    attributes:
+      label: 参考程序、解析简化、样本耗时、内存与数据大小

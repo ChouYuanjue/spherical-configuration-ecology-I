@@ -1,0 +1,3 @@
+sum of row inner products=-1, sum of squares=5/3, M2=20/3
+min S_l, 3<=l<=255: 3 1.5667
+tail upper bound squared 6875/385168 0.017849354048103686

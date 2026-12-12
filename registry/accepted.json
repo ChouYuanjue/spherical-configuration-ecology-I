@@ -1,0 +1,164 @@
+{
+  "M113": {
+    "scope": "baseline",
+    "evidence": "formal/组合测试输出.txt",
+    "author": "Phat-137"
+  },
+  "M159": {
+    "scope": "baseline",
+    "evidence": "audit/Coding-Lean.txt",
+    "digest": "64186c6a0abfbef072159d5896c415750b231eb6d628b93ae80998b68e347cca",
+    "author": "Phat-137"
+  },
+  "M169": {
+    "scope": "baseline",
+    "evidence": "audit/Coding-Lean.txt",
+    "digest": "35dba4ab86561214ddd8e794ae6e15b8b7048be5c3094953033948fa57b73db4",
+    "author": "Phat-137"
+  },
+  "M177": {
+    "scope": "baseline",
+    "evidence": "audit/Coding-Lean.txt",
+    "digest": "da076513c39935a154dd37ffcdead95b503ee86041b42ea28bdcb28911cfec3b",
+    "author": "Phat-137"
+  },
+  "M186": {
+    "scope": "baseline",
+    "evidence": "audit/Coding-Lean.txt",
+    "digest": "c14ace2827a713d2b1d84a0880de950c91a501252494ca812313292b54a10d16",
+    "author": "Phat-137"
+  },
+  "M187": {
+    "scope": "baseline",
+    "evidence": "audit/Coding-Lean.txt",
+    "digest": "5712b24648eecad186ddb768766be6ee3ac654246bc77238168427aa866fff20",
+    "author": "Phat-137"
+  },
+  "M188": {
+    "scope": "baseline",
+    "evidence": "audit/Coding-Lean.txt",
+    "digest": "58167412aac5394b51f4f321215a2655cf9ced7ca0a91a78b0bf4daf378242a2",
+    "author": "Phat-137"
+  },
+  "M189": {
+    "scope": "baseline",
+    "evidence": "audit/Coding-Lean.txt",
+    "digest": "b94c6be1ee08eaad05e8775967688727d30c284bddd260672c6616d83708dd2b",
+    "author": "Phat-137"
+  },
+  "M518": {
+    "scope": "baseline",
+    "evidence": "formal/组合测试输出.txt",
+    "author": "Phat-137"
+  },
+  "M519": {
+    "scope": "baseline",
+    "evidence": "formal/组合测试输出.txt",
+    "author": "Phat-137"
+  },
+  "M557": {
+    "scope": "baseline",
+    "evidence": "formal/组合测试输出.txt",
+    "author": "Phat-137"
+  },
+  "M568": {
+    "scope": "baseline",
+    "evidence": "formal/组合测试输出.txt",
+    "author": "Phat-137"
+  },
+  "M585": {
+    "scope": "baseline",
+    "evidence": "formal/组合测试输出.txt",
+    "author": "Phat-137"
+  },
+  "M586": {
+    "scope": "baseline",
+    "evidence": "audit/Coding-Lean.txt",
+    "digest": "2d32dd4375de21357a1d17e67f475c47fe85c6b21046e170413167030a264194",
+    "author": "Phat-137"
+  },
+  "M587": {
+    "scope": "baseline",
+    "evidence": "audit/Coding-Lean.txt",
+    "digest": "3262514c2e46d88c62451422c94fd99eda2b47b6182e2aeecb30a1852235b5f0",
+    "author": "Phat-137"
+  },
+  "M588": {
+    "scope": "baseline",
+    "evidence": "audit/Coding-Lean.txt",
+    "digest": "dd1a1b96d435a93deb139e0b8c7b314e05f0ca47137d4c209bf6330547e612c2",
+    "author": "Phat-137"
+  },
+  "M590": {
+    "scope": "baseline",
+    "evidence": "audit/Coding-Lean.txt",
+    "digest": "bd88ed069fdf39e7ed262d564f2f616bf529c25c043b45c9aa9158ae08dcea35",
+    "author": "Phat-137"
+  },
+  "M591": {
+    "scope": "baseline",
+    "evidence": "audit/Coding-Lean.txt",
+    "digest": "9b14b3193593077a156cc607b1f1343529d81d035fdbc48419e0366a256c6300",
+    "author": "Phat-137"
+  },
+  "M608": {
+    "scope": "baseline",
+    "evidence": "formal/组合测试输出.txt",
+    "author": "Phat-137"
+  },
+  "M620": {
+    "scope": "baseline",
+    "evidence": "formal/组合测试输出.txt",
+    "author": "Phat-137"
+  },
+  "M627": {
+    "scope": "baseline",
+    "evidence": "formal/组合测试输出.txt",
+    "author": "Phat-137"
+  },
+  "M718": {
+    "scope": "baseline",
+    "evidence": "formal/组合测试输出.txt",
+    "author": "Phat-137"
+  },
+  "M726": {
+    "scope": "baseline",
+    "evidence": "formal/组合测试输出.txt",
+    "author": "Phat-137"
+  },
+  "M810": {
+    "scope": "baseline",
+    "evidence": "formal/组合测试输出.txt",
+    "author": "Phat-137"
+  },
+  "M884": {
+    "scope": "baseline",
+    "evidence": "formal/组合测试输出.txt",
+    "author": "Phat-137"
+  },
+  "M885": {
+    "scope": "baseline",
+    "evidence": "formal/组合测试输出.txt",
+    "author": "Phat-137"
+  },
+  "M901": {
+    "scope": "baseline",
+    "evidence": "formal/组合测试输出.txt",
+    "author": "Phat-137"
+  },
+  "M902": {
+    "scope": "baseline",
+    "evidence": "formal/组合测试输出.txt",
+    "author": "Phat-137"
+  },
+  "M903": {
+    "scope": "baseline",
+    "evidence": "formal/组合测试输出.txt",
+    "author": "Phat-137"
+  },
+  "M904": {
+    "scope": "baseline",
+    "evidence": "formal/组合测试输出.txt",
+    "author": "Phat-137"
+  }
+}

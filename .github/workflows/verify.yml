@@ -1,0 +1,80 @@
+name: Verify Lean submissions
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: sphere-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    env:
+      PYTHONUTF8: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      SPHERE_JOBS: '2'
+      SPHERE_TIMEOUT: '2100'
+    steps:
+      - name: Check out trusted baseline
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.event.pull_request.base.sha || github.sha }}
+          persist-credentials: false
+          path: base
+      - name: Check out proposed merge for blob comparison only
+        if: github.event_name == 'pull_request'
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          path: proposal
+      - name: Verify reviewed interfaces and generated materials
+        working-directory: base
+        run: |
+          python3 scripts/audit.py
+          python3 scripts/community.py --check
+          python3 formal/review_check.py
+          python3 formal/check_cards.py
+      - name: Install pinned Lean and fetch locked dependencies
+        working-directory: base/formal
+        run: |
+          mkdir -p "$RUNNER_TEMP/lean"
+          curl -fsSL --retry 3 https://github.com/leanprover/lean4/releases/download/v4.35.0/lean-4.35.0-linux.tar.zst -o "$RUNNER_TEMP/lean.tar.zst"
+          echo "7289597a44543246c9227b8cae501767e095ce17f6d448b95fc4a8dc97268f6d  $RUNNER_TEMP/lean.tar.zst" | sha256sum --check -
+          tar -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP/lean" --strip-components=1
+          echo "$RUNNER_TEMP/lean/bin" >> "$GITHUB_PATH"
+          export PATH="$RUNNER_TEMP/lean/bin:$PATH"
+          python3 bootstrap.py
+      - name: Check changed tasks or registered partitions
+        if: github.event_name == 'pull_request'
+        working-directory: base
+        env:
+          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: python3 scripts/check_submission.py --proposal ../proposal
+      - name: Regress merged tasks and final composition
+        if: github.event_name != 'pull_request'
+        working-directory: base
+        run: |
+          python3 scripts/check_submission.py --regress
+          python3 formal/external/check_tammes.py
+          python3 formal/check_curvature.py
+          python3 formal/check_m869.py
+          cd formal
+          python3 check_coding_tables.py
+          python3 accept.py --coding
+          python3 test_accept.py
+          python3 external/check_sources.py
+          python3 check_guide_refs.py
+      - name: Archive status and proof digests
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: lean-report-${{ github.run_id }}-${{ github.run_attempt }}
+          path: base/logs/submission.json
+          if-no-files-found: warn
+          retention-days: 30

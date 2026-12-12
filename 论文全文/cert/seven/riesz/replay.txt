@@ -1,0 +1,15 @@
+cert_case1_riesz2.json
+positive intervals 12 gap 140737488355/140737488355328 OK
+cert_cap_riesz2_D12.json
+positive intervals 1 positive intervals 12 positive intervals 14 gap 0 OK
+cert_slab_99_98_riesz2.json
+positive intervals 1 positive intervals 9 positive intervals 15 gap 84442493013/281474976710656 OK
+cert_slab_98_96_riesz2.json
+positive intervals 1 positive intervals 16 positive intervals 16 gap 28147497671/281474976710656 OK
+cert_slab_96_94_riesz2.json
+positive intervals 1 positive intervals 14 positive intervals 11 gap 28147497671/281474976710656 OK
+cert_slab_94_93_riesz2.json
+positive intervals 1 positive intervals 15 positive intervals 9 gap 7036874419/70368744177664 OK
+cert_slab_93_90_riesz2.json
+positive intervals 1 positive intervals 13 positive intervals 10 gap 28147497663/562949953421312 OK
+PASS

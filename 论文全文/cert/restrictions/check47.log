@@ -1,0 +1,5 @@
+exact radial example heights [Fraction(9509, 12000), Fraction(1283, 4000), Fraction(783, 2000), Fraction(2981, 4000)]
+max_t upper 0.3235835602037875 energy radial derivative outward interval -0.00017055433466722555 -0.00017055433466722555
+Cs2 equal radius centroid bound 0.037236264643128875 0.037236264643128875
+l-tail constant upper 6.430780618346945 k-prime upper 8.2175144212722
+all four symbolic identities passed

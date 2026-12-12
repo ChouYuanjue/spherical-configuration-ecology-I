@@ -1,0 +1,26 @@
+2026-12-13
+早期核验存档。原命令的本机依赖路径略去。当前版本请参阅 ../audit/Release.md，在 formal 目录运行 python -X utf8 -B check_local.py .
+mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679
+Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+SphereSpace.lean a20744c7e4c6166bd959fd6909b6a170c25e98cc2260d219eda468968ab7235e
+'Sphere.shape_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+SphereStatements.lean 655cc2adce21aa46106db0618ce838d8267df0b63cc34d2a3afd7aed0f23abfb
+SphereFinite.lean 16f5b388ce54187691cf1be85ecb1059969dfaca7dcbf73e441286e153f6650d
+'Sphere.admissible_iff_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.finite_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+SphereAudit.lean 084a532db2b7fc9f8c01f0623d89cf8da025bf24e2d1f1931682950f73f7f0d3
+'Sphere.no_trivial_eight_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.row_iff_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.occurs_iff_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+SphereAssembly.lean a203f69b741f2e0925fad14b1010c3eb061f5af0ced5aad8c8e3f1bf9c44cebb
+'Sphere.dim_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.assemble13' depends on axioms: [propext, Classical.choice, Quot.sound]
+Statement and conditional assembly checks passed.
+
+python -X utf8 -B review_check.py
+Public sources and dependency versions match the reviewed version.
+11 manuscript rows agree with Row, Occurs, Seven and Eight.
+All 7 + 9 candidate types agree with the manuscript.
+67 numbered statements indexed.
+23 Lean excerpts agree with the sources.
+These checks concern text and row data only.

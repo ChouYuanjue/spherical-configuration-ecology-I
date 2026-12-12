@@ -1,0 +1,23 @@
+level 1 classes 1
+level 2 classes 2
+level 3 classes 3
+level 4 classes 3
+level 5 classes 2
+level 6 classes 1
+level 7 classes 1
+type () va 5040 ma 5040 extra False
+type ((0, 1, 2),) va 144 ma 144 extra False
+type ((0, 1, 2), (0, 3, 4)) va 16 ma 16 extra False
+type ((0, 1, 2), (3, 4, 5)) va 72 ma 72 extra False
+type ((0, 1, 2), (0, 3, 4), (0, 5, 6)) va 48 ma 48 extra False
+type ((0, 1, 2), (0, 3, 4), (1, 3, 5)) va 6 ma 6 extra False
+type ((0, 1, 2), (0, 3, 4), (1, 5, 6)) va 8 ma 8 extra False
+type ((0, 1, 2), (0, 3, 4), (0, 5, 6), (1, 3, 5)) va 6 ma 6 extra False
+type ((0, 1, 2), (0, 3, 4), (1, 3, 5), (2, 4, 5)) va 24 ma 24 extra False
+type ((0, 1, 2), (0, 3, 4), (1, 3, 5), (2, 4, 6)) va 4 ma 4 extra False
+type ((0, 1, 2), (0, 3, 4), (0, 5, 6), (1, 3, 5), (1, 4, 6)) va 8 ma 8 extra False
+type ((0, 1, 2), (0, 3, 4), (0, 5, 6), (1, 3, 5), (2, 4, 6)) va 12 ma 12 extra False
+type ((0, 1, 2), (0, 3, 4), (0, 5, 6), (1, 3, 5), (1, 4, 6), (2, 3, 6)) va 24 ma 24 extra False
+type ((0, 1, 2), (0, 3, 4), (0, 5, 6), (1, 3, 5), (1, 4, 6), (2, 3, 6), (2, 4, 5)) va 168 ma 168 extra False
+labelled counts {0: 1, 1: 35, 2: 385, 3: 1575, 4: 2310, 5: 1050, 6: 210, 7: 30} total 5596
+all 14 orbit classes complete, distinct; edge automorphism orders equal vertex orders (from main test)

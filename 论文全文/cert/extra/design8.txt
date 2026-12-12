@@ -1,0 +1,15 @@
+degrees (26, 26, 26) terms 1558 secs 0.9648039000021527
+transform axis 0 sec 1.4673963999957778
+transform axis 1 sec 2.063156299991533
+transform axis 2 sec 2.9421731000038562
+d, bound 26 2378271817164480
+Progress 10000 31
+Progress 20000 31
+Progress 30000 21
+Progress 40000 37
+Progress 50000 37
+Progress 60000 36
+Progress 70000 37
+Progress 80000 38
+Progress 90000 30
+PASS 98009 39 -13988 / 1099511627776

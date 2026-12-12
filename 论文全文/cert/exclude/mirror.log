@@ -1,0 +1,23 @@
+PASS mirror moment 4 leaves=6434 depth=29 lower margin=1.55615e-07
+PASS mirror moment 5 leaves=4344 depth=29 lower margin=6.38677e-07
+PASS mirror moment 6 leaves=3285 depth=29 lower margin=7.97564e-06
+PASS mirror moment 7 leaves=2528 depth=27 lower margin=3.54198e-05
+PASS mirror moment 8 leaves=2570 depth=29 lower margin=4.60955e-07
+PASS mirror moment 9 leaves=1907 depth=24 lower margin=9.42446e-05
+PASS mirror moment 10 leaves=1752 depth=22 lower margin=3.14975e-06
+PASS mirror moment 11 leaves=1555 depth=23 lower margin=0.000105232
+PASS mirror moment 12 leaves=1350 depth=21 lower margin=0.000250142
+PASS mirror moment 13 leaves=1266 depth=21 lower margin=7.90893e-05
+PASS mirror moment 14 leaves=1209 depth=21 lower margin=2.98201e-05
+PASS mirror moment 15 leaves=869 depth=21 lower margin=2.73173e-05
+PASS mirror moment 16 leaves=707 depth=23 lower margin=0.00106811
+PASS mirror moment 17 leaves=676 depth=19 lower margin=0.00131515
+PASS mirror moment 18 leaves=659 depth=19 lower margin=0.00220967
+PASS mirror moment 19 leaves=674 depth=21 lower margin=0.00425668
+PASS mirror moment 20 leaves=606 depth=19 lower margin=0.00435875
+PASS mirror moment 21 leaves=700 depth=20 lower margin=0.00277409
+PASS mirror moment 22 leaves=829 depth=23 lower margin=0.00126032
+PASS mirror moment 23 leaves=749 depth=19 lower margin=0.000197618
+PASS tail Hessian leaves=58
+PASS tail support inequality leaves=1849 depth=25
+PASS all mirror moments

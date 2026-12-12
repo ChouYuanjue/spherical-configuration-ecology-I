@@ -1,0 +1,23 @@
+name: 题面或输入问题
+description: 记录原文与题面不一致、遗漏假设或反例
+title: "[接口复核] Mxxx "
+body:
+  - type: input
+    id: target
+    attributes:
+      label: 任务编号、题面版本、原文行号
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 原题、反例或不能适用的前提
+      description: 保留量词、严格端点和归一化。附最小复现。
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: 建议修改、受影响的使用者及回归范围
+    validations:
+      required: true

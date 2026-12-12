@@ -1,0 +1,29 @@
+7 edges 1 threshold 0.635 tail starts 9 min finite normalized gap 0.012532696465426324
+7 edges 2 threshold 0.57 tail starts 7 min finite normalized gap 0.09200688432016062
+8 edges 1 threshold 0.605 tail starts 12 min finite normalized gap 0.006499109324993636
+8 edges 2 threshold 0.525 tail starts 12 min finite normalized gap 0.0039087585484211245
+8 edges 3 threshold 0.48 tail starts 11 min finite normalized gap 0.005196413683063315
+8 edges 4 threshold 0.445 tail starts 11 min finite normalized gap 0.005170132596226109
+8 edges 5 threshold 0.415 tail starts 11 min finite normalized gap 0.001327411650390625
+8 edges 6 threshold 0.395 tail starts 11 min finite normalized gap 0.006931333369140625
+8 edges 8 threshold 0.36 tail starts 10 min finite normalized gap 0.0099437088671875
+8 edges 10 threshold 0.34 tail starts 8 min finite normalized gap 0.04666950701171875
+8 edges 12 threshold 0.34 tail starts 5 min finite normalized gap 0.344909074375
+7 edges 3 threshold 0.55 tail starts 6 min finite normalized gap 0.015360368933344455
+7 edges 4 threshold 0.475 tail starts 6 min finite normalized gap 0.017649878542017907
+7 edges 5 threshold 0.42 tail starts 6 min finite normalized gap 0.021248254681595264
+7 edges 6 threshold 0.375 tail starts 6 min finite normalized gap 0.01752684508811294
+7 edges 7 threshold 0.34 tail starts 5 min finite normalized gap 0.030328002761332847
+7 edges 8 threshold 0.305 tail starts 5 min finite normalized gap 0.010819125617720258
+7 edges 9 threshold 0.28 tail starts 5 min finite normalized gap 0.04191102855885274
+7 edges 10 threshold 0.28 tail starts 4 min finite normalized gap 0.3486706814990466
+7 cap 3 threshold 0.765 tail starts 11 min finite normalized gap 0.02475647738805983
+7 cap 4 threshold 0.68 tail starts 13 min finite normalized gap 0.32125207788693394
+7 cap 5 threshold 0.65 tail starts 4 min finite normalized gap tail only
+7 cap 6 threshold 0.63 tail starts 4 min finite normalized gap tail only
+8 cap 3 threshold 0.79 tail starts 15 min finite normalized gap 0.13815443547684125
+8 cap 4 threshold 0.72 tail starts 19 min finite normalized gap 0.29794321275702534
+8 cap 5 threshold 0.685 tail starts 9 min finite normalized gap 2.1517266156544346
+8 cap 6 threshold 0.67 tail starts 4 min finite normalized gap tail only
+8 cap 7 threshold 0.655 tail starts 4 min finite normalized gap tail only
+PASS: every listed profile and cap bound verified by rational arithmetic.

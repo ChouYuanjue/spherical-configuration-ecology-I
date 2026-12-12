@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>七点与八点球面能量分类 · Lean 形式化众包项目</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7fc;color:#182440;font:16px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1440px;width:94%;margin:24px auto 60px}header{background:linear-gradient(110deg,#101a39 19%,transparent),linear-gradient(#9faaff0b 1px,transparent 1px),linear-gradient(90deg,#9faaff0b 1px,transparent 1px),radial-gradient(ellipse at 80% 80%,#423782,#151f45 73%);background-size:auto,32px 32px,32px 32px,auto;border-radius:20px;color:white;padding:32px 3.6% 42px;display:grid;grid-template-columns:48% 49%;gap:3%;align-items:center}
+.brand,nav,figure,.bar,.head,.rank{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.brand{font-weight:650;color:#dddfff;letter-spacing:1px}.brand img{width:88px;background:#fafaff;padding:7px;border-radius:10px}
+h1{font-size:clamp(34px,3.7vw,58px);line-height:1.2;margin:34px 0 20px;letter-spacing:.025em}header p{color:#e0e6ff;font-size:clamp(15px,1.2vw,18px);margin:10px 0;max-width:34em}
+nav{margin-top:24px;gap:10px 20px;font-size:15px}a{color:#493db1;text-underline-offset:4px}nav a{color:white}nav span{color:#c0c6e0}.cta{background:#e8e5ff;color:#231e56;padding:9px 16px;border-radius:8px;font-weight:bold;text-decoration:none}
+.models,#numbers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}figure{margin:0;justify-content:center;gap:6px}canvas{display:block;width:100%;aspect-ratio:1;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}figcaption{font-weight:600;display:flex;align-items:center;gap:10px;font-size:clamp(14px,1.18vw,18px)}
+.models button{display:grid;place-items:center;width:32px;height:32px;padding:0;border-radius:100%;color:#eeeaff;background:#ffffff0d;border:1px solid #ffffff50;font-size:13px}.models button:hover{background:#ffffff30}
+#numbers{grid-template-columns:repeat(4,1fr);margin:20px 0 42px;gap:18px}
+article,.list,.map{background:white;border:1px solid #dce2ef;border-radius:14px}article{text-align:center;padding:16px;color:#56617d}strong{display:block;font:700 40px/1.3 "Segoe UI",sans-serif;color:#202952;font-variant-numeric:tabular-nums}article:nth-child(-n+2) strong,.ok{color:#147461}
+h2{margin:0;font-size:26px}.head{justify-content:space-between;margin:36px 0 16px}.head a,#counter,#v,#hint{font-size:14px}#counter,#v,#hint{color:#586583}
+.map{padding:20px;background:radial-gradient(#e1e6f3 1px,transparent 1.2px) 0 0/19px 19px,#fafbff}
+#graph{position:relative;display:grid;gap:56px;padding:10px 0}.rank{justify-content:center;gap:20px;position:relative}
+.node{position:relative;text-align:left;display:flex;flex-direction:column;justify-content:space-between;gap:8px;width:clamp(155px,18%,205px);padding:14px 16px;background:white;box-shadow:0 4px 12px #273f8410;border:1px solid #cad3eb;border-top:4px solid #8984d9;border-radius:10px;color:inherit;text-decoration:none;overflow-wrap:anywhere}
+.node b{font-size:17px;line-height:1.4}.node small{color:#5247b1;font-weight:650;font-size:14px}.node span{font-size:13px;color:#53617d}.node.done{border-top-color:#268975;background:#f5fffb}.done span{color:#147461}
+.node:hover,.node:focus-visible{border-color:#5045bf;background:#f1efff;color:#252053}
+#graph svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.overview .node{width:min(26%,260px);padding:18px 22px}.overview b{font-size:20px}.overview small{display:flex;justify-content:space-between}
+progress{accent-color:#218373;width:100%;height:7px}.bar{margin:16px 0}
+input,select,button{border:1px solid #ccd5e5;border-radius:8px;padding:8px 12px;color:inherit;background:white;font:inherit}input{flex:1;min-width:190px}
+button,summary{cursor:pointer}button:hover{color:white;background:#413799}
+.list{overflow:auto}table{border-collapse:collapse;width:100%;min-width:690px}td,th{padding:11px 15px;border-bottom:1px solid #e4e9ed;text-align:left;vertical-align:top}th{background:#edf0f9}td:first-child{font:600 15px/1.7 monospace}td:nth-child(2){width:43%}td:last-child{white-space:nowrap}
+details{font-size:13px;color:#52677a}tr:target{background:#fff3d0}.ok{font-weight:600}#v{font:13px monospace}#tasks .list{max-height:72vh}thead{position:sticky;top:0;z-index:1}tr{scroll-margin-top:54px}
+#people table{min-width:0}#people td:nth-child(2){width:auto}#people :is(td,th):not(:first-child){text-align:right}#people td:first-child{font:inherit}
+@media(max-width:980px){header{grid-template-columns:100%;gap:26px}header p{max-width:none}.models{width:min(100%,660px);margin:auto}.overview .node{width:29%;padding:12px}}
+@media(max-width:640px){main{margin-top:10px}header{padding:22px 16px 28px}.brand img{width:66px}.brand{font-size:14px}h1{margin:24px 0 14px;font-size:31px}nav{display:grid;grid-template-columns:max-content auto;gap:12px 20px;font-size:14px;text-align:center}.cta{padding:7px 12px}.models{gap:2px}figcaption{font-size:13px;gap:4px}.models button{width:27px;height:27px}#numbers{grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 26px}article{font-size:14px;padding:10px}strong{font-size:31px}.map{padding:8px}.rank{gap:8px}.node{width:47%;padding:10px}.node b,.overview b{font-size:14px}.overview .node{width:31%;padding:10px 5px}.overview small{display:block}.node small,.node span{font-size:12px}.bar{gap:6px}select,button,input{font-size:14px;padding:7px}#search{flex-basis:100%}td,th{padding:10px}h2{font-size:22px}}
+#graph .rank{row-gap:42px}.map button:disabled{cursor:default;background:#eeeffb;color:#463ba1}
+.atlas{display:inline-flex;gap:10px;align-items:center;margin-top:10px;padding:10px 16px;border-radius:9px;background:#e8e5ff;color:#211e54;font-weight:700;text-decoration:none}
+.atlas svg{width:22px;height:22px}.atlas span{font-weight:400;color:#504b83;font-size:14px;border-left:1px solid #b3afd2;padding-left:10px}.atlas b{font-size:20px;line-height:1;transition:transform .2s}.atlas:hover{background:white}.atlas:hover b{transform:translateX(4px)}
+nav .cta{background:transparent;border:1px solid #bbb9df;color:#fff;padding:6px 14px}
+@media(max-width:430px){.atlas{font-size:15px;gap:7px;padding:9px 10px}.atlas span{font-size:12px;padding-left:7px}}
+@media(max-width:360px){.atlas span{display:none}}
+</style>
+<main>
+<header><div><div class="brand"><img src="assets/lean-learning-meow.png" alt="Lean Learning Meow">Lean 形式化众包项目</div>
+<h1>七点与八点<br>球面能量分类</h1>
+<p>在单位球面上放置七个或八个点。让能量随点对之间的平方弦长按非恒定的完全单调函数变化，哪些构型能使总能量达到全局最小？</p>
+<p>论文给出七点的六种、八点的五种点群与轨道类型。七点可实现构型集的维数为 11。八点中具有非平凡对称性的部分维数为 7，是否存在完全没有对称性的极小构型仍是开放问题。</p>
+<a class="atlas" href="atlas.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="5" ry="10"/><ellipse cx="12" cy="12" rx="10" ry="4"/></svg>查看全分类<span>七点与八点构型图谱</span><b>→</b></a>
+<nav id="links"></nav></div>
+<div class="models">
+<figure><canvas tabindex="0" aria-label="七点正五角双锥，拖动或按方向键旋转"></canvas><figcaption>七点正五角双锥<button></button></figcaption></figure>
+<figure><canvas tabindex="0" aria-label="八点正方反棱柱，拖动或按方向键旋转"></canvas><figcaption>八点正方反棱柱<button></button></figcaption></figure>
+</div></header>
+<section id="numbers"></section>
+<div class="head" id="road"><h2>证明路线图</h2><a href="#tasks">查看任务清单 ↓</a></div>
+<div class="map"><div class="bar"><button id="back">总路线图</button><select id="group" aria-label="选择分组"><option>查看分组路线图</option></select><span id="hint"></span></div><div id="graph"></div></div>
+<section id="tasks"><div class="head"><h2>任务清单</h2><a href="#people">贡献人员 ↓</a></div><div class="bar">
+<input id="search" placeholder="搜索编号或数学主题" aria-label="搜索编号或数学主题">
+<select id="scope" aria-label="范围"><option>所有范围</option><option>主线</option><option>全文补充</option></select>
+<select id="part" aria-label="部分"><option>全部分组</option></select>
+<select id="state" aria-label="状态"><option>全部状态</option><option>可认领</option><option>待开放</option><option>已认领</option><option>已验收</option></select>
+<select id="category" aria-label="类型"><option>全部类型</option><option>大数值证书</option><option>外部文献</option><option>无直接输入</option><option>球面编码</option></select><button id="reset">重置</button></div>
+<p id="counter" aria-live="polite"></p><div class="list"><table><thead><tr><th>编号</th><th>数学目标与依赖</th><th>范围</th><th>类别</th><th>认领与核验</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section id="people"><div class="head"><h2>贡献人员</h2><a href="#road">返回路线图 ↑</a></div>
+<div class="list"><table><thead><tr><th>贡献者</th><th>已验收任务</th><th>Lean行数</th></tr></thead><tbody id="authors"></tbody></table></div>
+<p>按已验收任务的证明文件统计。</p></section>
+<p id="v"></p></main>
+<script>
+const data=@@DATA@@, all=data.tasks, $=id=>document.getElementById(id);
+const make=(tag,text,parent)=>{let n=document.createElement(tag);n.textContent=text;parent.append(n);return n};
+const link=(label,url,parent)=>{let a=make('a',label,parent);a.href=url;return a};
+const repo='https://github.com/Phat-137/spherical-configuration-ecology-I',root=repo+'/blob/main/';
+const nav=$('links');
+link('参与证明',root+'CONTRIBUTING.md',nav).className='cta';
+link('论文全文',root+'论文全文/七点与八点球面完全单调能量的全局实现与几何分类.md',nav);
+link('GitHub 仓库',repo,nav);
+link('超理论坛','https://chaoli.club/',nav);
+const num=t=>t.kind.includes('证书'),ext=t=>t.external;
+const accepted=t=>t.state==='已验收', core=all.filter(t=>t.core);
+for(const [label,tasks] of [['主线已验收',core.filter(accepted)],['全文已验收',all.filter(accepted)],['主线总任务',core],['全文总任务',all]]){
+ make('strong',tasks.length,make('article',label,$('numbers')));
+}
+const names=['几何与变分','正谱与对偶','球面设计','正谱比较','约束极小','七点分岔','镜面与对称','附录','总组合'];
+names.forEach((name,i)=>make('option',(i+1)+'　'+name,$('group')));
+const graph=$('graph'),index=new Map(all.map(t=>[t.id,t]));
+function roadmap(){
+ const p=$('group').selectedIndex, nodes=new Map(), layers=[], edges=[];
+ $('back').disabled=!p;
+ $('hint').textContent=p?'箭头表示组内直接依赖。点击任务查看全部输入和使用者。':'总图展示主要推导路径。点击分组查看组内任务。';
+ graph.replaceChildren();graph.className=p?'':'overview';
+ if(!p){
+  layers.push([1],[2,3],[4],[5,7],[6],[9,8]);
+  for(let i=1;i<layers.length;i++)for(const a of layers[i-1])for(const b of layers[i]){
+   if(all.some(t=>t.part===b&&t.inputs.some(k=>index.get(k).part===a)))edges.push([a,b]);
+  }
+ }else{
+  const depths=new Map();
+  function depth(k){
+   if(!depths.has(k)){
+    const inputs=index.get(k).inputs.filter(x=>index.get(x).part===p);
+    inputs.forEach(x=>edges.push([x,k]));
+    depths.set(k,1+Math.max(-1,...inputs.map(depth)));
+   }
+   return depths.get(k);
+  }
+  for(const t of all.filter(t=>t.part===p))(layers[depth(t.id)]??=[]).push(t.id);
+ }
+ const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');graph.append(svg);
+ for(const layer of layers){
+  const row=make('div','',graph);row.className='rank';
+  for(const k of layer){
+   const n=make(p?'a':'button','',row);nodes.set(k,n);n.className='node';
+   if(!p){
+    const a=all.filter(t=>t.part===k),v=a.filter(accepted).length;
+    make('small','0'+k,n);make('b',names[k-1],n);make('span','已验收 '+v+' / '+a.length,n);
+    const bar=make('progress','',n);bar.max=a.length;bar.value=v;
+    n.onclick=()=>{$('group').selectedIndex=k;changeGroup()};
+   }else{
+    const t=index.get(k);n.href='#'+k;
+    n.onclick=()=>{if(location.hash==='#'+k)jump()};
+    if(accepted(t))n.classList.add('done');
+    make('small',k,n);make('b',t.title,n);make('span',t.state,n);
+    n.onmouseenter=n.onfocus=()=>lines(k);n.onmouseleave=n.onblur=()=>lines();
+   }
+  }
+ }
+ function lines(focus){
+  const o=graph.getBoundingClientRect(),coords=new Map();
+  for(const [k,n] of nodes){
+   const r=n.getBoundingClientRect();coords.set(k,[(r.right+r.left)/2-o.left,r.top-o.top,r.bottom-o.top]);
+  }
+  let html='<defs><marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#766cba"/></marker></defs>';
+  for(const [a,b] of edges){
+   if(focus&&a!==focus&&b!==focus)continue;
+   const [x,,y]=coords.get(a),[u,v]=coords.get(b);
+   let path='M'+x+' '+y;
+   if(v-y>70){
+    const side=x+u<o.width?3:o.width-3;
+    path+='V'+(y+20)+'H'+side+'V'+(v-20)+'H'+u;
+   }else path+='V'+((v+y)/2)+'H'+u;
+   html+='<path d="'+path+'V'+(v-1)+'" fill="none" stroke="#766cba" stroke-width="'+(p?focus?2.6:1.6:3)+'" opacity="'+(p&&!focus ? .45 : 1)+'" marker-end="url(#arrow)"/>';
+  }
+  svg.innerHTML=html;
+ }
+ graph.redraw=()=>lines();lines();
+}
+new ResizeObserver(()=>graph.redraw()).observe(graph);
+function changeGroup(){roadmap();$('road').scrollIntoView()}
+$('back').onclick=()=>{$('group').selectedIndex=0;changeGroup()};
+$('group').onchange=changeGroup;roadmap();
+const people=new Map();
+for(const t of all.filter(accepted)){
+ const owner=t.review.author||t.claim.owner||'待核对署名';
+ const r=people.get(owner)||[0,0];r[0]++;r[1]+=t.lines;people.set(owner,r);
+}
+for(const [name,[count,lines]] of [...people].sort((a,b)=>b[1][1]-a[1][1])){
+ const row=make('tr','',$('authors'));const who=make('td','',row);if(/^[a-z0-9-]+$/i.test(name))link(name,'https://github.com/'+name,who);else who.textContent=name;make('td',count,row);make('td',lines.toLocaleString(),row);
+}
+// Rotate unit vectors before orthographic projection. Test visibility against the hull faces.
+document.querySelectorAll('figure').forEach((fig,idx)=>{
+ const canvas=fig.querySelector('canvas'),ctx=canvas.getContext('2d'),btn=fig.querySelector('button');
+ const {PI,sin,cos,sqrt}=Math, points=[],faces=[],edges=new Map();
+ function ring(n,z,shift){
+  for(let i=0;i<n;i++){
+   const a=2*PI*i/n+shift,r=sqrt(1-z*z);points.push([r*cos(a),z,r*sin(a)]);
+  }
+ }
+ if(idx===0){
+  ring(5,0,0);points.push([0,1,0],[0,-1,0]);
+  for(let i=0;i<5;i++)faces.push([5,i,(i+1)%5],[6,i,(i+1)%5]);
+ }else{
+  const h=1/sqrt(1+2*sqrt(2));ring(4,h,0);ring(4,-h,PI/4);
+  faces.push([0,1,2,3],[4,5,6,7]);
+  for(let i=0;i<4;i++){const j=(i+1)%4;faces.push([i,j,i+4],[i+4,j+4,j])}
+ }
+ faces.forEach((f,k)=>f.forEach((a,i)=>{
+  const b=f[(i+1)%f.length],id=Math.min(a,b)*10+Math.max(a,b);
+  if(!edges.has(id))edges.set(id,{a,b,adj:[]});edges.get(id).adj.push(k);
+ }));
+ let yaw=idx ? .4 : .9,tilt=idx ? .39 : .28,drag,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,visible=true,last=0;
+ function paint(){
+  const w=canvas.width/2;ctx.setTransform(w,0,0,w,w,w);ctx.clearRect(-1,-1,2,2);ctx.scale(.92,.92);
+  const project=([x,y,z])=>{
+   const d=x*sin(yaw)+z*cos(yaw);return [x*cos(yaw)-z*sin(yaw),-y*cos(tilt)+d*sin(tilt),d*cos(tilt)+y*sin(tilt)];
+  };
+  const circle=(x,y,r)=>{ctx.beginPath();ctx.arc(x,y,r,0,PI*2)};
+  const g=ctx.createRadialGradient(-.37,-.48,0,0,0,1);
+  g.addColorStop(0,'#bbcaff45');g.addColorStop(.8,'#667bea21');g.addColorStop(1,'#9aabff33');
+  circle(0,0,1);ctx.fillStyle=g;ctx.fill();ctx.strokeStyle='#a8baff99';ctx.lineWidth=.009;ctx.stroke();
+  ctx.lineWidth=.005;ctx.strokeStyle='#cbd7ff36';
+  for(let i=0;i<9;i++){
+   ctx.beginPath();
+   for(let j=0;j<=96;j++){
+    const t=j*PI/48,a=i*PI/4,b=(i-6)*PI/6;
+    const [x,y]=project(i<4?[cos(a)*cos(t),sin(t),sin(a)*cos(t)]:[cos(t)*cos(b),sin(b),sin(t)*cos(b)]);
+    ctx.lineTo(x,y);
+   }ctx.stroke();
+  }
+  const pts=points.map(project),front=faces.map(f=>{
+   const [a,b,c]=f.map(i=>pts[i]),u=b.map((v,i)=>v-a[i]),v=c.map((w,i)=>w-a[i]);
+   const normal=u.map((_,i)=>u[(i+1)%3]*v[(i+2)%3]-u[(i+2)%3]*v[(i+1)%3]);
+   return normal[2]*normal.reduce((s,w,i)=>s+w*a[i],0)>0;
+  });
+  const color=idx?'#8df3dd':'#ffdb8d';
+  for(const show of [false,true]){
+   ctx.setLineDash(show?[]:[.034,.04]);ctx.strokeStyle=show?'#eeeefe':'#b8c9ff88';ctx.lineWidth=show?.016:.011;
+   for(const {a,b,adj} of edges.values())if(adj.some(k=>front[k])===show){
+    ctx.beginPath();ctx.moveTo(...pts[a].slice(0,2));ctx.lineTo(...pts[b].slice(0,2));ctx.stroke();
+   }
+  }
+  ctx.setLineDash([]);ctx.strokeStyle='#fff';ctx.lineWidth=.007;
+  for(const [x,y,z] of pts.sort((a,b)=>a[2]-b[2])){
+   ctx.globalAlpha=z<0?.72:1;circle(x,y,.042+.009*z);ctx.fillStyle=color;ctx.fill();ctx.stroke();
+  }ctx.globalAlpha=1;
+ }
+ function frame(time){
+  if(playing&&visible&&!drag){yaw+=Math.min(60,time-last)*.00035;paint()}
+  last=time;sync();
+ }
+ function label(){btn.textContent=playing?'Ⅱ':'▶';btn.title=(playing?'暂停':'继续')+'旋转';btn.setAttribute('aria-label',btn.title)}
+ btn.onclick=()=>{playing=!playing;label();sync()};label();
+ canvas.onpointerdown=e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)};
+ canvas.onpointermove=e=>{if(drag){yaw-=(e.clientX-drag[0])*.012;tilt+=(e.clientY-drag[1])*.012;drag=[e.clientX,e.clientY];paint()}};
+ canvas.onlostpointercapture=()=>drag=null;
+ canvas.onkeydown=e=>{if(e.key.startsWith('Arrow')){e.preventDefault();yaw+=(e.key==='ArrowLeft')*.12-(e.key==='ArrowRight')*.12;tilt+=(e.key==='ArrowDown')*.12-(e.key==='ArrowUp')*.12;paint()}};
+ new ResizeObserver(()=>{canvas.width=canvas.height=Math.round(canvas.clientWidth*Math.max(2,devicePixelRatio));paint()}).observe(canvas);
+ new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(canvas);
+ let raf;
+ function sync(){cancelAnimationFrame(raf);if(visible&&playing)raf=requestAnimationFrame(frame)}
+});
+['几何与变分','正谱与对偶','球面设计','正谱比较','约束极小','七点分岔','镜面与对称','附录','总组合'].forEach((s,i)=>make('option',(i+1)+'　'+s,$('part')));
+const filters=['scope','part','state','category'];
+function draw(){
+ const q=$('search').value.trim().toLowerCase(),[s,p,r,c]=filters.map(f=>$(f).selectedIndex);
+ const entries=all.filter(t=>(t.id+t.title).toLowerCase().includes(q)&&(!s||s===(t.core?1:2))&&(!p||p===t.part)&&(!r||$('state').value===t.state)&&(!c||[true,num(t),ext(t),!t.inputs.length,t.coding][c]));
+ $('rows').replaceChildren();
+ for(const t of entries){
+ let tr=make('tr','',$('rows'));tr.id=t.id;
+ link(t.id,root+t.card,make('td','',tr));let main=make('td',t.title,tr),details=make('details','',main);
+ make('summary','直接输入 '+t.inputs.length+'　使用者 '+t.users.length,details);
+ for(const [title,items] of [['输入',t.inputs],['使用者',t.users]]){
+ let node=make('div',title+'　',details);for(const k of items)link(k+' ','#'+k,node);if(!items.length)node.append('无');
+ }
+ make('td',t.core?'主线':'全文补充',tr);make('td',ext(t)?'文献 · '+t.kind:t.coding?'编码 · '+t.kind:t.kind,tr);
+ let status=make('td','',tr);
+ if(t.issue)link(t.state,t.issue,status);else status.textContent=t.state;
+ if(t.state==='已验收'){status.className='ok';link(' · 证明',root+'formal/SphereProofs/'+t.id+'.lean',status)}
+ if(t.claim.owner)make('div',t.claim.owner,status)
+ }
+ $('counter').textContent=entries.length+' / '+all.length+' 项　·　展开任务查看上下游，点编号阅读证明说明。';
+}
+function reset(){for(const f of filters)$(f).selectedIndex=0;$('search').value='';draw()}
+$('reset').onclick=reset;for(const f of [...filters,'search'])$(f).oninput=draw;
+function jump(){let id=location.hash.slice(1);if(/^M\d{3}$/.test(id)){reset();const row=$(id);if(row){row.querySelector('details').open=true;row.scrollIntoView({block:'center'})}}}
+window.onhashchange=jump;$('v').textContent='题面版本 '+data.version.slice(0,16);draw();jump();
+</script></html>

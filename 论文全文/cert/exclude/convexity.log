@@ -1,0 +1,6 @@
+a-force chord test (when c>=a) : nodes 3 leaves 2 maxdepth 1
+b-force chord test (when c<a, a<=a*) : nodes 1 leaves 1 maxdepth 0
+all-tail constants and derivative D_b<-(4/5)q : nodes 39 leaves 20 maxdepth 6
+positive Hessian, all powers n=2,...,14 : nodes 13 leaves 7 maxdepth 4
+old rectangle: hard-spectrum nonconvex point rigorously verified
+PASS: analytic n=1 and n>=15 steps are given in the accompanying proof.

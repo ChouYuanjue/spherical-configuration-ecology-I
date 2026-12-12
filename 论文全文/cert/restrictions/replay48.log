@@ -1,0 +1,3 @@
+q=.3 explicit K lower 0.07388215556942586 soft tail ratio lower 0.0031220909064007215 all soft lambda<=.003 certified
+Exact rational certificates replayed: 254 (low cap: 12 )
+Radial example replay: strictly positive convex-force margin 0.001827064023430378

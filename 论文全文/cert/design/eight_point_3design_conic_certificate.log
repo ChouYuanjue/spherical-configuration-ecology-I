@@ -1,0 +1,4 @@
+PASS: T congruence and exact odd-part determinant factorization.
+For c>3 the determinant is strictly positive.
+Odd coefficient matrix:
+Matrix([[-22*b*c + 48*b, 12*b**2, 0, 0], [156*b**2 + 90*c**2 - 144*c, -150*b*c + 144*b, 120*b**2, 0], [70*b*c - 336*b, 84*b**2 + 46*c**2 - 48*c, -230*b*c + 240*b, 420*b**2], [-420*b**2, 230*b*c - 240*b, -84*b**2 - 46*c**2 + 48*c, -70*b*c + 336*b]])

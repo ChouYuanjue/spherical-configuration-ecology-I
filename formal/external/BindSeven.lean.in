@@ -1,0 +1,14 @@
+import external.Bridges
+import ThomsonN7.Solution
+
+namespace Sphere.External
+open Sphere.Tasks
+
+theorem fromTran : SevenInput :=
+  ⟨ThomsonN7.pentBipyramid_mem, ThomsonN7.thomson_seven, ThomsonN7.thomson_seven_unique⟩
+
+theorem installedSeven : M636 ∧ M637 ∧ M638 := seven_tasks fromTran
+
+#print axioms fromTran
+#print axioms installedSeven
+end Sphere.External

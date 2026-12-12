@@ -1,0 +1,10 @@
+Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+PASS ScalarChecks 5
+PASS DesignReduction 8
+PASS VerifiedSeven 4
+PASS MomentBounds 8
+PASS TreeSoundness 6
+PASS PairedMoments 6
+PASS CutBound 3
+PASS Plane 14
+ALL LEAN CHECKS PASSED

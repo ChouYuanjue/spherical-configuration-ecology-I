@@ -1,0 +1,6 @@
+100d in [ 1, 2]  nodes    11297  max depth 21  OK
+100d in [ 2, 3]  nodes     8195  max depth 16  OK
+100d in [ 3, 4]  nodes     4457  max depth 16  OK
+100d in [ 4, 5]  nodes     2633  max depth 15  OK
+Splits 13289 leaves by number of rounds 12832 366 95
+TOTAL 26582 nodes, 0 unresolved boxes

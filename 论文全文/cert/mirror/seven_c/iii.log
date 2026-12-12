@@ -1,0 +1,10 @@
+q=320/1000 w=320/1000
+PASS III stage 0 nodes 1917 depth 27 geometry 864 verified 95 second 0
+PASS III stage 1 nodes 3003 depth 23 geometry 758 verified 744 second 398
+PASS IV stage 0 nodes 923 depth 28 geometry 437 verified 25 second 0
+PASS IV stage 1 nodes 17847 depth 48 geometry 6109 verified 2815 second 1168
+q=420/1000 w=520/1000
+PASS III stage 0 nodes 1 depth 0 geometry 0 verified 1 second 0
+PASS III stage 1 nodes 302503 depth 39 geometry 70742 verified 80510 second 31317
+PASS IV stage 0 nodes 1 depth 0 geometry 0 verified 1 second 0
+PASS IV stage 1 nodes 49571 depth 31 geometry 6376 verified 18410 second 4784

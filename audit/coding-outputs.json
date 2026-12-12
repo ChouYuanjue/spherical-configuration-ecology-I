@@ -1,0 +1,7 @@
+{
+  "M586": "def M586 : Prop :=\n  ∀ X : Points 7, Configuration X → ¬ MaxLt X codeM",
+  "M587": "def M587 : Prop :=\n  ∀ X : Points 7, Configuration X → MaxEq X codeM → hasSevenCodeEdges X",
+  "M588": "def M588 : Prop :=\n  ∀ X : Points 7, Configuration X → MaxLe X codeM → hasSevenCodeEdges X →\n    ∃ σ : Equiv.Perm (Fin 7), ∀ i j, ⟪X i,X j⟫ = ⟪optSeven (σ i),optSeven (σ j)⟫",
+  "M590": "def M590 : Prop :=\n  ∀ X : Points 8, Configuration X → ¬ MaxLt X codeQ",
+  "M591": "def M591 : Prop :=\n  ∀ X : Points 8, Configuration X → MaxEq X codeQ →\n    ∃ σ : Equiv.Perm (Fin 8), ∀ i j, ⟪X i,X j⟫ = eightStepValue (σ j - σ i)"
+}

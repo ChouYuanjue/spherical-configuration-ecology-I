@@ -1,0 +1,161 @@
+Locked dependencies: 9 direct mathlib imports: 147 manifest SHA256 a850399fe13ae9847157f34cbb27c2d5f6e4e69d13e81326e5ba8d0dccb8f4d9
+Outputs 426 Main closure 276 Provided 18 Large 46 Longest chain 19
+Compiling SphereSpace
+'Sphere.shape_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built SphereSpace 11.77 s
+Compiling SphereStatements
+Built SphereStatements 3.59 s
+Compiling SphereTasks.Common
+Built SphereTasks.Common 2.5 s
+Compiling SphereTasks.Part8D
+Built SphereTasks.Part8D 2.02 s
+Compiling SphereProofs.M885
+Built SphereProofs.M885 2.26 s
+'Sphere.Proofs.verifiedM885' does not depend on any axioms
+独立验收通过 M885
+Public sources and dependency versions match the reviewed version.
+11 manuscript rows agree with Row, Occurs, Seven and Eight.
+All 7 + 9 candidate types agree with the manuscript.
+67 numbered statements indexed.
+23 Lean excerpts agree with the sources.
+These checks concern text and row data only.
+Outputs 426 Main closure 276 Provided 18 Large 46 Longest chain 19
+Compiling SphereFinite
+Compiling SphereTasks.Part1A
+Built SphereTasks.Part1A 3.06 s
+Compiling SphereTasks.Part1B
+'Sphere.admissible_iff_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.finite_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built SphereFinite 3.47 s
+Compiling SphereTasks.Part1C
+Built SphereTasks.Part1C 2.14 s
+Compiling SphereTasks.Part2
+Built SphereTasks.Part1B 3.22 s
+Compiling SphereTasks.Part3
+Built SphereTasks.Part2 2.66 s
+Compiling SphereTasks.Part6
+Built SphereTasks.Part3 3.5 s
+Compiling SphereTasks.Part7
+Built SphereTasks.Part6 3.06 s
+Compiling SphereAssembly
+Built SphereTasks.Part7 3.2 s
+Compiling SphereTasks.Part4
+'Sphere.dim_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.assemble13' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built SphereAssembly 2.39 s
+Compiling SphereTasks.Part5
+Built SphereTasks.Part4 4.48 s
+Compiling SphereTasks.Part6B
+Built SphereTasks.Part5 5.22 s
+Compiling SphereTasks.Part8C
+Built SphereTasks.Part6B 2.19 s
+Compiling SphereProofs.M884
+Built SphereProofs.M884 2.21 s
+Compiling SphereTasks.Part8AB
+Built SphereTasks.Part8C 3.1 s
+Compiling SphereProofs.M726
+Built SphereProofs.M726 2.19 s
+Compiling SphereTasks.Finals
+Built SphereTasks.Part8AB 2.96 s
+Compiling SphereProofs.M718
+Built SphereTasks.Finals 2.14 s
+Compiling SphereTasks.Part5B
+Built SphereProofs.M718 2.12 s
+Compiling SphereTasks.Part5C
+Built SphereTasks.Part5B 2.25 s
+Compiling SphereProofs.M568
+Built SphereTasks.Part5C 2.08 s
+Compiling SphereProofs.M585
+Built SphereProofs.M568 2.06 s
+Compiling SphereProofs.M620
+Built SphereProofs.M585 2.07 s
+Compiling SphereProofs.M627
+Built SphereProofs.M620 1.97 s
+Compiling SphereProofs.M608
+Built SphereProofs.M627 2.01 s
+Compiling SphereTasks.Part8E
+Built SphereProofs.M608 2.03 s
+Compiling SphereProofs.M810
+Built SphereTasks.Part8E 2.04 s
+Compiling SphereProofs.M113
+Built SphereProofs.M810 1.99 s
+Compiling SphereProofs.M901
+Built SphereProofs.M113 1.96 s
+Compiling SphereProofs.M902
+Built SphereProofs.M901 2.04 s
+Compiling SphereProofs.M903
+Built SphereProofs.M902 2.0 s
+Compiling SphereProofs.M904
+Built SphereProofs.M903 2.1 s
+Compiling SphereProofs.M518
+Built SphereProofs.M904 2.12 s
+Compiling SphereProofs.M519
+Built SphereProofs.M518 2.15 s
+Compiling SphereProofs.M557
+Built SphereProofs.M519 2.1 s
+Built SphereProofs.M557 2.07 s
+Compiling SphereTasks.Composition
+'Sphere.Tasks.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Tasks.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built SphereTasks.Composition 7.04 s
+'Sphere.Proofs.verifiedM113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM518' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM519' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM557' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM568' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM585' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM608' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM620' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM627' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM718' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM726' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM810' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM884' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM885' does not depend on any axioms
+'Sphere.Proofs.verifiedM901' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM902' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM903' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM904' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Tasks.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Tasks.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.PreviewMain.finalMain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.PreviewFull.finalMain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.PreviewFull.finalFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+426 个验收类型与组合一致。待交付项只验证条件类型。
+Outputs 426 Main closure 276 Provided 18 Large 46 Longest chain 19
+'Sphere.Proofs.verifiedM113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM518' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM519' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM557' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM568' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM585' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM608' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM620' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM627' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM718' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM726' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM810' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM884' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM885' does not depend on any axioms
+'Sphere.Proofs.verifiedM901' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM902' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM903' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.Proofs.verifiedM904' depends on axioms: [propext, Classical.choice, Quot.sound]
+联合核验通过 M113 M518 M519 M557 M568 M585 M608 M620 M627 M718 M726 M810 M884 M885 M901 M902 M903 M904
+Outputs 426 Main closure 276 Provided 18 Large 46 Longest chain 19
+Rejected missing input M884.
+Detected a transitive nonstandard axiom.
+Rejected as expected: 待交付 M101 — SphereProofs/M101.lean
+Rejected as expected: 暂不能组装。缺 264 项，前十项为 M101 M102 M103 M104 M105 M106 M107 M108 M109 M110
+Rejected as expected: 待交付 M101 — SphereProofs/M101.lean
+Rejected as expected: 暂不能组装。缺 408 项，前十项为 M101 M102 M103 M104 M105 M106 M107 M108 M109 M110
+All applicable negative checks passed.
+Compiling SphereAudit
+'Sphere.no_trivial_eight_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.row_iff_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.occurs_iff_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built SphereAudit 2.46 s
+'Sphere.External.seven_tasks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sphere.External.eight_tasks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conditional conversion proofs passed.
+Lean accepted 333 distinct references from 139 modules.

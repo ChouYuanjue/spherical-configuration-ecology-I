@@ -1,0 +1,609 @@
+
+=== design
+
+-- design python.exe -B weak8.py
+1 11 [0, 1, 2, 3, 4, 6, 10, 12, 15, 18, 21]
+2 16 [0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 14, 15, 18, 21]
+3 20 [0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21]
+
+-- design python.exe -B eight_point_3design_conic_certificate.py
+PASS: T congruence and exact odd-part determinant factorization.
+For c>3 the determinant is strictly positive.
+Odd coefficient matrix:
+Matrix([[-22*b*c + 48*b, 12*b**2, 0, 0], [156*b**2 + 90*c**2 - 144*c, -150*b*c + 144*b, 120*b**2, 0], [70*b*c - 336*b, 84*b**2 + 46*c**2 - 48*c, -230*b*c + 240*b, 420*b**2], [-420*b**2, 230*b*c - 240*b, -84*b**2 - 46*c**2 + 48*c, -70*b*c + 336*b]])
+
+-- design python.exe -B check_balanced44.py
+{'Hadamard_vertex_permutations': 24, 'row_distance_triangle_checks': 1728, 'binary_sign_checks': 48, 'Heron_identity': 'EXACT', 'Heron_equality_family': 'EXACT', 'Mstar_q03': '16787/2500'}
+
+-- design python.exe -B cube45.py
+slice (24, 10) edge rank 8 F rank 5 joint 8
+edge null dim 2
+{(0, 1, 1): [-1, 0, 0], (1, 0, 1): [0, 1, 0]} F= Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+{(0, 1, 1): [-1, 0, 0], (1, 1, 0): [0, 0, 1]} F= Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+orbit ranks [3, 3, 3] all differences 6
+two differences ranks 0 5 all and F 8
+two differences ranks 1 5 all and F 8
+two differences ranks 2 5 all and F 8
+two orbit differences + offdiagonal frame, missing orbit 0 : 6
+two orbit differences + offdiagonal frame, missing orbit 1 : 6
+two orbit differences + offdiagonal frame, missing orbit 2 : 6
+
+-- design python.exe -B check45.py
+square gap: -108*e**4 + 144*e**3
+Heron identity and target equality checked
+angular product = 2 cos(6 theta)
+scaled slack derivative 0 2
+scaled slack derivative 1 2
+scaled slack derivative 2 8
+ring chart determinant: -16*h**3*r**4
+8 exact disjoint shell intervals at 7 C2v design:
+-0.790276231129 -0.7902762311288334
+0.14513811556441666 0.1451381155645
+0.2490730429743864 0.24907304297491326
+0.2087968118458767 0.20879681184614013
+-0.16666666666666666 -0.16666666666666666
+-0.9578698548208201 -0.9578698548207717
+0.2707018227471087 0.27070182274739873
+-0.5001002286702653 -0.5001002286699753
+mirror 7 design third tensor formula checked
+ALL CHECKS PASSED
+
+-- design python.exe -B eight_SAP_odd_modes_certificate.py
+PASS: odd mode m=1 universally strictly positive; n=2,...,9 boxes: 13 max depth: 1
+OK design
+
+=== exclude
+
+-- exclude python.exe -B profile.py
+7 edges 1 threshold 0.635 tail starts 9 min finite normalized gap 0.012532696465426324
+7 edges 2 threshold 0.57 tail starts 7 min finite normalized gap 0.09200688432016062
+8 edges 1 threshold 0.605 tail starts 12 min finite normalized gap 0.006499109324993636
+8 edges 2 threshold 0.525 tail starts 12 min finite normalized gap 0.0039087585484211245
+8 edges 3 threshold 0.48 tail starts 11 min finite normalized gap 0.005196413683063315
+8 edges 4 threshold 0.445 tail starts 11 min finite normalized gap 0.005170132596226109
+8 edges 5 threshold 0.415 tail starts 11 min finite normalized gap 0.001327411650390625
+8 edges 6 threshold 0.395 tail starts 11 min finite normalized gap 0.006931333369140625
+8 edges 8 threshold 0.36 tail starts 10 min finite normalized gap 0.0099437088671875
+8 edges 10 threshold 0.34 tail starts 8 min finite normalized gap 0.04666950701171875
+8 edges 12 threshold 0.34 tail starts 5 min finite normalized gap 0.344909074375
+7 edges 3 threshold 0.55 tail starts 6 min finite normalized gap 0.015360368933344455
+7 edges 4 threshold 0.475 tail starts 6 min finite normalized gap 0.017649878542017907
+7 edges 5 threshold 0.42 tail starts 6 min finite normalized gap 0.021248254681595264
+7 edges 6 threshold 0.375 tail starts 6 min finite normalized gap 0.01752684508811294
+7 edges 7 threshold 0.34 tail starts 5 min finite normalized gap 0.030328002761332847
+7 edges 8 threshold 0.305 tail starts 5 min finite normalized gap 0.010819125617720258
+7 edges 9 threshold 0.28 tail starts 5 min finite normalized gap 0.04191102855885274
+7 edges 10 threshold 0.28 tail starts 4 min finite normalized gap 0.3486706814990466
+7 cap 3 threshold 0.765 tail starts 11 min finite normalized gap 0.02475647738805983
+7 cap 4 threshold 0.68 tail starts 13 min finite normalized gap 0.32125207788693394
+7 cap 5 threshold 0.65 tail starts 4 min finite normalized gap tail only
+7 cap 6 threshold 0.63 tail starts 4 min finite normalized gap tail only
+8 cap 3 threshold 0.79 tail starts 15 min finite normalized gap 0.13815443547684125
+8 cap 4 threshold 0.72 tail starts 19 min finite normalized gap 0.29794321275702534
+8 cap 5 threshold 0.685 tail starts 9 min finite normalized gap 2.1517266156544346
+8 cap 6 threshold 0.67 tail starts 4 min finite normalized gap tail only
+8 cap 7 threshold 0.655 tail starts 4 min finite normalized gap tail only
+PASS: every listed profile and cap bound verified by rational arithmetic.
+
+-- exclude python.exe -B latitudes.py
+PASS same-side rings nodes= 97 leaves= 49 maxdepth= 8
+PASS a<=.08 nodes= 35 leaves= 18 maxdepth= 6
+PASS a>=.36 nodes= 1495 leaves= 748 maxdepth= 19
+PASS b<=.50 nodes= 151 leaves= 76 maxdepth= 11
+PASS b>=.72 nodes= 159 leaves= 80 maxdepth= 14
+PASS: moments 3..59, and all n>=60 by the maximum-edge tail bound.
+
+-- exclude python.exe -B force.py
+PASS a<=21/100 leaves 29 maxdepth 18
+PASS a>=31/100 leaves 29 maxdepth 10
+PASS b<=58/100 leaves 19 maxdepth 12
+PASS b>=69/100 leaves 12 maxdepth 9
+PASS ALL: leaves 89
+
+-- exclude python.exe -B convexity.py
+a-force chord test (when c>=a) : nodes 3 leaves 2 maxdepth 1
+b-force chord test (when c<a, a<=a*) : nodes 1 leaves 1 maxdepth 0
+all-tail constants and derivative D_b<-(4/5)q : nodes 39 leaves 20 maxdepth 6
+positive Hessian, all powers n=2,...,14 : nodes 13 leaves 7 maxdepth 4
+old rectangle: hard-spectrum nonconvex point rigorously verified
+PASS: analytic n=1 and n>=15 steps are given in the accompanying proof.
+
+-- exclude python.exe -B packing.py
+PASS 7 H 275 ratio upper 0.9958110607566331 mixed lower 0.02076469889510832
+PASS 8 H 142 ratio upper 0.9933690495156717 mixed lower 0.33328097680074104
+
+-- exclude wsl.exe --exec g++ -std=c++17 -O2 -fsanitize=undefined -fno-sanitize-recover=all antipode.cpp -o antipode
+
+-- exclude wsl.exe --exec ./antipode
+PASS moment 4 nodes=415 leaves=208 depth=15
+PASS moment 5 nodes=565 leaves=283 depth=16
+PASS moment 6 nodes=663 leaves=332 depth=18
+PASS moment 7 nodes=865 leaves=433 depth=19
+PASS moment 8 nodes=1105 leaves=553 depth=20
+PASS moment 9 nodes=1441 leaves=721 depth=21
+PASS moment 10 nodes=1929 leaves=965 depth=22
+PASS moment 11 nodes=2405 leaves=1203 depth=23
+PASS moment 12 nodes=3021 leaves=1511 depth=24
+PASS moment 13 nodes=3859 leaves=1930 depth=25
+PASS moment 14 nodes=4581 leaves=2291 depth=25
+PASS moment 15 nodes=5229 leaves=2615 depth=26
+PASS moment 16 nodes=5877 leaves=2939 depth=27
+PASS moment 17 nodes=6343 leaves=3172 depth=27
+PASS moment 18 nodes=6639 leaves=3320 depth=28
+PASS moment 19 nodes=6781 leaves=3391 depth=28
+PASS tail local Hessian leaves=60
+PASS tail tangent inequality nodes=695 leaves=348 depth=17
+PASS: all finite moments 4..19 and tail n>=20
+
+-- exclude wsl.exe --exec g++ -std=c++17 -O2 -fsanitize=undefined -fno-sanitize-recover=all mirror.cpp -o mirror
+
+-- exclude wsl.exe --exec ./mirror
+PASS mirror moment 4 leaves=6434 depth=29 lower margin=1.55615e-07
+PASS mirror moment 5 leaves=4344 depth=29 lower margin=6.38677e-07
+PASS mirror moment 6 leaves=3285 depth=29 lower margin=7.97564e-06
+PASS mirror moment 7 leaves=2528 depth=27 lower margin=3.54198e-05
+PASS mirror moment 8 leaves=2570 depth=29 lower margin=4.60955e-07
+PASS mirror moment 9 leaves=1907 depth=24 lower margin=9.42446e-05
+PASS mirror moment 10 leaves=1752 depth=22 lower margin=3.14975e-06
+PASS mirror moment 11 leaves=1555 depth=23 lower margin=0.000105232
+PASS mirror moment 12 leaves=1350 depth=21 lower margin=0.000250142
+PASS mirror moment 13 leaves=1266 depth=21 lower margin=7.90893e-05
+PASS mirror moment 14 leaves=1209 depth=21 lower margin=2.98201e-05
+PASS mirror moment 15 leaves=869 depth=21 lower margin=2.73173e-05
+PASS mirror moment 16 leaves=707 depth=23 lower margin=0.00106811
+PASS mirror moment 17 leaves=676 depth=19 lower margin=0.00131515
+PASS mirror moment 18 leaves=659 depth=19 lower margin=0.00220967
+PASS mirror moment 19 leaves=674 depth=21 lower margin=0.00425668
+PASS mirror moment 20 leaves=606 depth=19 lower margin=0.00435875
+PASS mirror moment 21 leaves=700 depth=20 lower margin=0.00277409
+PASS mirror moment 22 leaves=829 depth=23 lower margin=0.00126032
+PASS mirror moment 23 leaves=749 depth=19 lower margin=0.000197618
+PASS tail Hessian leaves=58
+PASS tail support inequality leaves=1849 depth=25
+PASS all mirror moments
+OK exclude
+
+=== near
+
+-- near python.exe -B near.py
+active ranks 8, 10 PASS
+eight exact ranks: A=8, A+C=13, A+six selected C=13; A+four selected C=12; odd A=4, odd A+centroid=6
+7 beta_A leaves 4 depth 3 lower 0.04455599794191102
+7 beta_A tail lower [1.34278342543,1.34729635533]
+7 beta_C leaves 5 depth 4 lower 0.10239831421745697
+7 beta_C tail lower [0.531526701725,0.532088886238]
+7 curvature negative leaves 40 depth 26 lower 6.837015523609297e-08
+7 curvature derivative on root bracket leaves 1 depth 0 lower 1.7966272955005675
+7 curvature positive leaves 27 depth 26 lower 1.0026063522634854e-07
+7 curvature unique positive root in 36015637/10000000 36015639/10000000 tail positive by coefficient signs
+All exact quadratic coefficients checked
+8 slope near zero derivative leaves 1 depth 0 lower 3.4163594145895404
+8 slope negative leaves 181 depth 27 lower 1.938271000038322e-08
+8 slope derivative on root bracket leaves 1 depth 0 lower 4.269588087431954
+8 slope positive leaves 105 depth 28 lower 9.150979427691164e-08
+8 slope unique positive root in 7172313/5000000 3586157/2500000 tail positive by coefficient signs
+8 alpha near zero derivative leaves 1 depth 0 lower 2.6638402037407616
+8 alpha negative leaves 97 depth 26 lower 9.472746306891239e-08
+8 alpha derivative on root bracket leaves 1 depth 0 lower 2.583049646695747
+8 alpha positive leaves 50 depth 27 lower 4.167726423264656e-08
+8 alpha unique positive root in 305273/125000 12210921/5000000 tail positive by coefficient signs
+vertex scale L [9.17663611172,9.17663611172]
+finite cubic-minus-3quadratic leaves 28 depth 9 min lower 73368427903896033/1152921504606846976
+tail lower [61.8240494698,61.8240494698]
+pure critical normalized vertex-center coefficient [15.2468173612,15.246841988]
+mixed critical high weight [0.000598978359321,0.000598978359321] normalized vertex-center coefficient [-97.8574412978,-97.8574412978]
+soft low (quadratic, quartic) [-0.0354102612253,-0.0354102612253] [0.35606889622,0.35606889622]
+soft high (quadratic, quartic) [5107.7123169,5107.7123169] [34818.2912764,34818.2912764]
+critical high weight [6.93270470776e-06,6.93270470776e-06] mixed quartic [0.597453828067,0.597453828067]
+mixed alpha [-0.142861026845,-0.142861026845]
+single-atom critical quartic [-3.77724848056,-3.77723553138]
+normalized cap derivative A_M [15.1737109726,15.1737165515] normalized derivative A_s [0.337351288667,0.337351385559] critical shift -A_M/A_s [-44.978979068,-44.9789496121]
+mixed critical derivative [-1.39682666743,-1.39682666743] high soft weight [2.04593334288e-09,2.04593334375e-09]
+pure critical quartic raw U,V,Dtw,C [5.53989074288,5.53989497594] [-0.172524819186,-0.172504015074] [1.79235388131,1.79235584812] [-12.9859988965,-12.9859833582]
+reduced quartic a,b [-0.788396834249,-0.788389873606] [7.11667154836,7.11668758617] 2a+b [5.53987787986,5.53990783896]
+cancellation fraction 1/20 normalized weights (1,wm,wh) [0.0237552718417,0.0237552718417] [1.10809761484e-05,1.10809761484e-05]
+A [-1.06512021425e-15,1.09287578987e-15] D [0.0835714830132,0.0835714830132] a [0.34198413419,0.34198413419] b [1.11095111065,1.11095111065] b-2a [0.42698284227,0.426982842271] b+2a [1.79491937903,1.79491937903]
+strict representative l axis [-0.34198413419,-0.34198413419] edge [-1.45293524484,-1.45293524484]
+cancellation fraction 1/5 normalized weights (1,wm,wh) [0.0200044394456,0.0200044394456] [4.43239045936e-05,4.43239045936e-05]
+A [-1.08767161944e-15,1.07205910815e-15] D [0.0779724868155,0.0779724868155] a [1.28404054398,1.28404054398] b [2.36729081494,2.36729081494] b-2a [-0.200790273028,-0.200790273026] b+2a [4.9353719029,4.9353719029]
+strict representative l diagonal [-2.46768595145,-2.46768595145]
+logarithmic pivots [[4.47988970424,4.47988970424], [3.44328177721,3.44328177721], [4.13680412052,4.13680412052], [3.42317413208,3.42317413208], [3.06156822251,3.06156822251], [2.44239003037,2.44239003037], [2.624362093,2.624362093], [1.35676691172,1.35676691172], [1.6135107373,1.6135107373], [1.27184638517,1.27184638517], [0.796812682223,0.796812682223], [0.60251412234,0.60251412234], [0.334608791433,0.334608791433]]
+PASS
+OK near
+
+=== seven
+
+-- seven python.exe -B riesz/proof.py
+cert_case1_riesz2.json
+positive intervals 12 gap 140737488355/140737488355328 OK
+cert_cap_riesz2_D12.json
+positive intervals 1 positive intervals 12 positive intervals 14 gap 0 OK
+cert_slab_99_98_riesz2.json
+positive intervals 1 positive intervals 9 positive intervals 15 gap 84442493013/281474976710656 OK
+cert_slab_98_96_riesz2.json
+positive intervals 1 positive intervals 16 positive intervals 16 gap 28147497671/281474976710656 OK
+cert_slab_96_94_riesz2.json
+positive intervals 1 positive intervals 14 positive intervals 11 gap 28147497671/281474976710656 OK
+cert_slab_94_93_riesz2.json
+positive intervals 1 positive intervals 15 positive intervals 9 gap 7036874419/70368744177664 OK
+cert_slab_93_90_riesz2.json
+positive intervals 1 positive intervals 13 positive intervals 10 gap 28147497663/562949953421312 OK
+PASS
+
+-- seven wsl.exe --exec python3 run.py
+g++ --version
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+g++ -std=c++17 -O3 -fno-fast-math -ffp-contract=off -fsanitize=undefined -fno-sanitize-recover=undefined halfturn.cpp -o halfturn
+g++ -std=c++17 -O3 -fno-fast-math -ffp-contract=off -fsanitize=undefined -fno-sanitize-recover=undefined mirror.cpp -o mirror
+g++ -std=c++17 -O3 -fno-fast-math -ffp-contract=off -fsanitize=undefined -fno-sanitize-recover=undefined search7.cpp -o search7
+g++ -std=c++17 -O3 -fno-fast-math -ffp-contract=off -fsanitize=undefined -fno-sanitize-recover=undefined bern.cpp -o bern
+/usr/bin/python3 design.py
+q 0.27070182274718274 det -16646.971342526573 ['-86436017005920016915283743505579884201/5192296858534827628530496329220096', '-43218008502960008457641871752531533533/2596148429267413814265248164610048']
+D(exp) -0.025002312223760374 ['-129819427215537900097363993445867/5192296858534827628530496329220096', '-32454856803884475024340998361451/1298074214633706907132624082305024']
+Levels: [-0.7902762311289903, 0.14513811556449513, 0.24907304297488236, 0.20879681184589213, -0.16666666666666666, -0.9578698548207745, 0.27070182274718274, -0.5001002286701288]
+point group upper bound 4
+/usr/bin/python3 local7.py
+q= ['1405564223849848683085032358179209/5192296858534827628530496329220096', '175695527981231085385629044772403/649037107316853453566312041152512'] K0= 44.00730355454453 K= 264.4230474517364 radius lower= 0.003781818603321725
+reference W relabelings 4
+/usr/bin/python3 hessian.py
+inv stable pivots [160.0, 202.5, 202.5, 80.0, 180.0, 80.0, 180.0, 39.0, 39.0]
+log stable pivots [120.0, 101.25, 101.25, 40.0, 60.0, 40.0, 60.0, 18.0, 18.0]
+Coulomb pivots [0.09197947541554075, 0.09197947541554075, 48.740841845019894, 53.69592119635345, 53.69592119635345, 19.833429566485336, 39.04631773123728, 19.833429566485336, 39.04631773123728, 10.08560554654146, 10.08560554654146]
+/usr/bin/python3 fourth.py
+0 0 190
+1 0 330
+-1 0 130
+0 1 262
+0 -1 162
+1 1 382
+-45/26 -25/13 720/13
+/usr/bin/python3 series.py
+inv mirror order 2 [0.0, 0.0, -1.7307692308, 0.0, -1.9230769231]
+inv mirror order 3 [0.0, 2.7777777778, 0.0, 0.0, 0.0]
+inv mirror order 4 [0.0, 0.0, -17.297008547, -4.1083990796, -21.3461538462]
+inv mirror order 5 [-9.2974194609, 15.7819782307, 0.0, 0.0, 0.0]
+inv mirror coefficients [(2, 5.200010849845537e-33, 3.517903636417725e-30), (4, 55.38461538461539, 1.3038755649865525e-27), (6, -1273.8461538461538, 7.429801155646162e-26), (8, -3631.9376072266377, 1.1949438620408153e-24), (10, 149056.27824027566, 2.086145671966946e-23)]
+inv halfturn order 2 [0.0, 1.7307692308, 0.0, 1.9230769231]
+inv halfturn order 3 [-2.7777777778, 0.0, 0.0, 0.0]
+inv halfturn order 4 [0.0, 17.297008547, -4.1083990796, 21.3461538462]
+inv halfturn order 5 [-15.7819782307, 0.0, 0.0, 0.0]
+inv halfturn coefficients [(2, 1.925929944387236e-33, 4.2358903196852865e-30), (4, 55.38461538461539, 9.658738967816204e-28), (6, -1273.8461538461538, 3.4743169143627264e-26), (8, -3631.9376072266377, 5.256766429895934e-25), (10, 103089.96010338646, 8.776007287429703e-24)]
+DIFFERENCE inv 45966.3181368892 ['238670769260582239704300384152721644925/5192296858534827628530496329220096', '29833846157572779963037548038326019523/649037107316853453566312041152512']
+log mirror order 2 [0.0, 0.0, -1.8333333333, -0.0, -1.6666666667]
+log mirror order 3 [0.0, 2.1851851852, 0.0, 0.0, 0.0]
+log mirror order 4 [0.0, 0.0, -17.4907407407, -3.2824074074, -20.2777777778]
+log mirror order 5 [-2.9058641975, 18.7098765432, 0.0, 0.0, 0.0]
+log mirror coefficients [(2, 2.5037089277034066e-33, 3.6519483605470766e-30), (4, 20.0, 1.120962679634308e-27), (6, -406.6666666666667, 3.66309460306302e-26), (8, -2059.783950617284, 4.597041839155448e-25), (10, 27733.391632373114, 6.458372488637452e-24)]
+log halfturn order 2 [0.0, 1.8333333333, 0.0, 1.6666666667]
+log halfturn order 3 [-2.1851851852, 0.0, 0.0, 0.0]
+log halfturn order 4 [0.0, 17.4907407407, -3.2824074074, 20.2777777778]
+log halfturn order 5 [-18.7098765432, 0.0, 0.0, 0.0]
+log halfturn coefficients [(2, 3.851859888774472e-34, 4.210468044419375e-30), (4, 20.0, 8.911807483414447e-28), (6, -406.6666666666667, 2.0150957630247017e-26), (8, -2059.783950617284, 2.425664485900372e-25), (10, 15387.712620027434, 3.32456415750294e-24)]
+DIFFERENCE log 12345.67901234568 ['64102430352281822574450571940283229561/5192296858534827628530496329220096', '8012803794035227821806321498884892597/649037107316853453566312041152512']
+/usr/bin/python3 splitting.py
+p -1.7307692307692308 ['-140416681871434641396557893518575/81129638414606681695789005144064', '-4493333819885908524689852592594197/2596148429267413814265248164610048']
+b1 -1.3701176533650206 ['-7114057587390306511306047375562479/5192296858534827628530496329220096', '-7114057587390306511306047375561545/5192296858534827628530496329220096']
+b2 6.37011765336502 ['33075541880064444653958529021662025/5192296858534827628530496329220096', '33075541880064444653958529021662959/5192296858534827628530496329220096']
+D_exp2 0.2948603923821132 ['382750672267998274029770635940197/1298074214633706907132624082305024', '765501344535996548059541271880459/2596148429267413814265248164610048']
+kappa -0.012573555001945593 ['-65285630137216971963499213644531/5192296858534827628530496329220096', '-65285630137216971963499213644463/5192296858534827628530496329220096']
+omega 6.273582753450439e-08 ['325743040224989849490347445/5192296858534827628530496329220096', '325743040224989849490347563/5192296858534827628530496329220096']
+cstar 1827896.650142959 ['9490982034263621539588237366394207195265/5192296858534827628530496329220096', '9490982034263621539588237372523543954631/5192296858534827628530496329220096']
+/usr/bin/python3 triangles.py
+ROTATION3 39 {'cap': 14, 'geometry': 1, 'energy': 5} 0 margin 0.002291301959732484 seconds 0.16844508399935876
+./halfturn 1000000 halfturn
+visited 84745 split 42372 order 0 planar 7145 energy 35228 frontier 0 depth 46 minMargin 2.7328255214342785e-09
+./mirror 2 1000000 mirror2
+kind 2 visited 2246 split 1122 moments 3 cap 580 direct 0 tangent 541 frontier 0 depth 24 minMargin 2.7128749024996065e-08
+./mirror 3 1000000 mirror3
+kind 3 visited 35593 split 17796 moments 0 cap 403 direct 43 tangent 17351 frontier 0 depth 42 minMargin 4.3666261717589797e-09
+/usr/bin/python3 witness.py
+halfturn.log coverage count consistent 84745
+mirror2.log coverage count consistent 2246
+mirror3.log coverage count consistent 35593
+exact witness max 0.22199999000009854 soft upper 39.59588773095229 total upper 39.595887940952295 target 39.5959 Legendre baseline 1049109979/26542080
+./search7 0 1000000
+case 0 nodes 51 closed 26 absorbed 0 pending 0 minwidth 0.434404 sec 0.00177993
+./search7 1 1000000
+case 1 nodes 83 closed 42 absorbed 0 pending 0 minwidth 0.376389 sec 0.00181434
+./search7 2 1000000
+case 2 nodes 118833 closed 59417 absorbed 0 pending 0 minwidth 0.0254835 sec 3.77732
+./search7 3 1000000
+case 3 nodes 6497 closed 3249 absorbed 0 pending 0 minwidth 0.0942632 sec 0.206388
+./search7 4 1000000
+case 4 nodes 207 closed 104 absorbed 0 pending 0 minwidth 0.437336 sec 0.00458835
+./search7 5 1000000
+case 5 nodes 343767 closed 171883 absorbed 1 pending 0 minwidth 0.00768723 sec 20.1783
+/usr/bin/python3 make.py
+degrees 20 terms 786 secs 0.2735282929997993
+transform axis 0 sec 0.37595043900000746
+transform axis 1 sec 0.5349604180000824
+transform axis 2 sec 0.7928445589996045
+Bernstein root range -0.8962598892107606 121.94679858422191 sec 0.8056737819997579
+./bern
+nodes 67603 negative 12852 geom 20097 order 853 pending 0 maxdepth 38 maxupper -4567 / 1099511627776
+PASS
+OK seven
+
+=== restrictions
+
+-- restrictions python.exe -B verify_cs7.py
+small-t threshold nodes 100
+far-t interval nodes, leaves, depth (22567, 11284, 17)
+
+-- restrictions python.exe -B verify_cs8_2.py
+local derivative intervals [(0.5274950387365253, 0.6002397397370272), (0.6907374310845472, 0.8477598317722425), (-1.269252601014937, -1.048336517015172), (-0.22506415389244608, 0.18925839885081314)]
+global nodes, excluded leaves, local leaves, depth 243 119 3 17
+
+-- restrictions python.exe -B check47.py
+exact radial example heights [Fraction(9509, 12000), Fraction(1283, 4000), Fraction(783, 2000), Fraction(2981, 4000)]
+max_t upper 0.3235835602037875 energy radial derivative outward interval -0.00017055433466722555 -0.00017055433466722555
+Cs2 equal radius centroid bound 0.037236264643128875 0.037236264643128875
+l-tail constant upper 6.430780618346945 k-prime upper 8.2175144212722
+all four symbolic identities passed
+
+-- restrictions python.exe -B replay48.py
+q=.3 explicit K lower 0.07388215556942586 soft tail ratio lower 0.0031220909064007215 all soft lambda<=.003 certified
+Exact rational certificates replayed: 254 (low cap: 12 )
+Radial example replay: strictly positive convex-force margin 0.001827064023430378
+
+-- restrictions python.exe -B multiplicity49.py
+2 143/250 (10, 0.003693729539156589)
+3 523/1000 (10, 0.012010697461266508)
+4 489/1000 (9, 0.006778469280043175)
+6 9/20 (7, 0.013142438271596432)
+8 17/40 (6, 0.01520528549381665)
+12 191/500 (4, None)
+
+-- restrictions wsl.exe --exec g++ -std=c++17 -O2 -fsanitize=undefined -fno-sanitize-recover=all adaptive49.cpp -o adaptive49
+
+-- restrictions wsl.exe --exec ./adaptive49 200000 40
+reference 0.333333 tail 43
+reference 0.33 tail 41
+reference 0.325 tail 38
+reference 0.32 tail 36
+reference 0.315 tail 34
+reference 0.31 tail 32
+reference 0.305 tail 31
+reference 0.3 tail 30
+reference 0.29 tail 28
+reference 0.28 tail 27
+reference 0.27 tail 27
+threshold=40/100 tail=43
+nodes=10000 pending=11 depth=25
+nodes=20000 pending=13 depth=27
+nodes=30000 pending=13 depth=28
+nodes=40000 pending=11 depth=25
+nodes=50000 pending=11 depth=21
+nodes=80000 pending=13 depth=22
+nodes=140000 pending=17 depth=30
+nodes=150000 pending=17 depth=26
+nodes=165889 geom=4661 moments=78284 maxdepth=33 remaining=0 seconds=3.14769
+0.333333:415 0.33:683 0.325:10353 0.32:21106 0.315:17798 0.31:12882 0.305:6969 0.3:5943 0.29:1408 0.28:727 0.27:0 
+OK restrictions
+
+=== extra
+
+-- extra python.exe -B design8.py
+degrees (26, 26, 26) terms 1558 secs 0.692312099999981
+transform axis 0 sec 1.0290356999903452
+transform axis 1 sec 1.4652370999974664
+transform axis 2 sec 2.0943336999916937
+d, bound 26 2378271817164480
+Progress 10000 31
+Progress 20000 31
+Progress 30000 21
+Progress 40000 37
+Progress 50000 37
+Progress 60000 36
+Progress 70000 37
+Progress 80000 38
+Progress 90000 30
+PASS 98009 39 -13988 / 1099511627776
+
+-- extra python.exe -B rigid39.py
+time 2.7790787999983877 maximal patterns 450
+stats [((0, 1), 1), ((1, 1), 1), ((2, 1), 2), ((3, 1), 5), ((4, 1), 10), ((5, 1), 19), ((5, 2), 2), ((6, 1), 36), ((6, 2), 5), ((7, 1), 42), ((7, 2), 23), ((8, 2), 97), ((9, 1), 3), ((9, 2), 122), ((9, 3), 6), ((10, 1), 7), ((10, 2), 101), ((10, 3), 40)]
+bad <=8 0
+
+-- extra python.exe -B stress_graph39.py
+[((9, 'excluded'), 77), ((9, 'initial'), 81), ((9, 'remaining'), 4), ((9, 'types'), 3), ((10, 'excluded'), 1234), ((10, 'initial'), 1324), ((10, 'remaining'), 90), ((10, 'types'), 27)]
+remaining types [(0, 9, 1), (3, 9, 1), (4, 9, 2), (6, 10, 7), (7, 10, 3), (8, 10, 4), (9, 10, 3), (10, 10, 8), (11, 10, 14), (12, 10, 4), (13, 10, 4), (14, 10, 2), (16, 10, 8), (17, 10, 2), (18, 10, 3), (19, 10, 3), (20, 10, 2), (21, 10, 2), (22, 10, 3), (23, 10, 1), (24, 10, 2), (26, 10, 1), (28, 10, 1), (33, 10, 4), (34, 10, 4), (35, 10, 1), (37, 10, 1), (38, 10, 1), (40, 10, 1), (45, 10, 1)]
+
+-- extra python.exe -B pencil39.py
+23 parameter cases; unique <=10 case [{'a': 3, 'b': 3, 'z': 0, 'm': 6, 'union_edge_lower': 10, 'zero_upper': 2}]
+
+-- extra python.exe -B rigidity_double40.py
+level 1 classes 1
+level 2 classes 2
+level 3 classes 3
+level 4 classes 3
+level 5 classes 2
+level 6 classes 1
+level 7 classes 1
+type () va 5040 ma 5040 extra False
+type ((0, 1, 2),) va 144 ma 144 extra False
+type ((0, 1, 2), (0, 3, 4)) va 16 ma 16 extra False
+type ((0, 1, 2), (3, 4, 5)) va 72 ma 72 extra False
+type ((0, 1, 2), (0, 3, 4), (0, 5, 6)) va 48 ma 48 extra False
+type ((0, 1, 2), (0, 3, 4), (1, 3, 5)) va 6 ma 6 extra False
+type ((0, 1, 2), (0, 3, 4), (1, 5, 6)) va 8 ma 8 extra False
+type ((0, 1, 2), (0, 3, 4), (0, 5, 6), (1, 3, 5)) va 6 ma 6 extra False
+type ((0, 1, 2), (0, 3, 4), (1, 3, 5), (2, 4, 5)) va 24 ma 24 extra False
+type ((0, 1, 2), (0, 3, 4), (1, 3, 5), (2, 4, 6)) va 4 ma 4 extra False
+type ((0, 1, 2), (0, 3, 4), (0, 5, 6), (1, 3, 5), (1, 4, 6)) va 8 ma 8 extra False
+type ((0, 1, 2), (0, 3, 4), (0, 5, 6), (1, 3, 5), (2, 4, 6)) va 12 ma 12 extra False
+type ((0, 1, 2), (0, 3, 4), (0, 5, 6), (1, 3, 5), (1, 4, 6), (2, 3, 6)) va 24 ma 24 extra False
+type ((0, 1, 2), (0, 3, 4), (0, 5, 6), (1, 3, 5), (1, 4, 6), (2, 3, 6), (2, 4, 5)) va 168 ma 168 extra False
+
+-- extra python.exe -B verify_triples40.py
+labelled counts {0: 1, 1: 35, 2: 385, 3: 1575, 4: 2310, 5: 1050, 6: 210, 7: 30} total 5596
+all 14 orbit classes complete, distinct; edge automorphism orders equal vertex orders (from main test)
+
+-- extra python.exe -B twopoint40.py
+sum of row inner products=-1, sum of squares=5/3, M2=20/3
+min S_l, 3<=l<=255: 3 1.5667
+tail upper bound squared 6875/385168 0.017849354048103686
+
+-- extra python.exe -B face42.py
+{'d': 2, 'ranks': [2, 1, 1], 'nullities': [1, 1, 0], 'before': 10, 'after': 2}
+{'d': 3, 'ranks': [2, 2, 2, 1], 'nullities': [2, 1, 0, 0], 'before': 20, 'after': 4}
+{'d': 4, 'ranks': [2, 2, 2, 2, 1], 'nullities': [3, 2, 1, 0, 0], 'before': 35, 'after': 10}
+{'d': 5, 'ranks': [2, 2, 2, 2, 2, 1], 'nullities': [4, 3, 2, 1, 0, 0], 'before': 56, 'after': 20}
+{'d': 6, 'ranks': [2, 2, 2, 2, 2, 2, 1], 'nullities': [5, 4, 3, 2, 1, 0, 0], 'before': 84, 'after': 35}
+{'d': 8, 'ranks': [2, 2, 2, 2, 2, 2, 2, 2, 1], 'nullities': [7, 6, 5, 4, 3, 2, 1, 0, 0], 'before': 165, 'after': 84}
+triangle types 10 ordered anchor triple types 48
+
+-- extra python.exe -B jets42.py
+{'d': 2, 'ranks': [2, 1, 1], 'nullities': [1, 1, 0], 'before': 10, 'after': 2}
+{'d': 3, 'ranks': [2, 2, 2, 1], 'nullities': [2, 1, 0, 0], 'before': 20, 'after': 4}
+{'d': 4, 'ranks': [2, 2, 2, 2, 1], 'nullities': [3, 2, 1, 0, 0], 'before': 35, 'after': 10}
+{'d': 5, 'ranks': [2, 2, 2, 2, 2, 1], 'nullities': [4, 3, 2, 1, 0, 0], 'before': 56, 'after': 20}
+{'d': 6, 'ranks': [2, 2, 2, 2, 2, 2, 1], 'nullities': [5, 4, 3, 2, 1, 0, 0], 'before': 84, 'after': 35}
+{'d': 8, 'ranks': [2, 2, 2, 2, 2, 2, 2, 2, 1], 'nullities': [7, 6, 5, 4, 3, 2, 1, 0, 0], 'before': 165, 'after': 84}
+triangle types 10 ordered anchor triple types 48
+{'d': 2, 'kernel_variables': 2, 'center_variables': 5, 'equalities': 24, 'value_equalities': 10, 'derivative_equalities': 14, 'rank': 5, 'augmented_rank': 6, 'linear_consistent': False}
+{'d': 3, 'kernel_variables': 4, 'center_variables': 7, 'equalities': 24, 'value_equalities': 10, 'derivative_equalities': 14, 'rank': 8, 'augmented_rank': 9, 'linear_consistent': False}
+{'d': 4, 'kernel_variables': 10, 'center_variables': 9, 'equalities': 24, 'value_equalities': 10, 'derivative_equalities': 14, 'rank': 14, 'augmented_rank': 15, 'linear_consistent': False}
+{'d': 5, 'kernel_variables': 20, 'center_variables': 11, 'equalities': 24, 'value_equalities': 10, 'derivative_equalities': 14, 'rank': 21, 'augmented_rank': 21, 'linear_consistent': True}
+{'d': 6, 'kernel_variables': 35, 'center_variables': 13, 'equalities': 24, 'value_equalities': 10, 'derivative_equalities': 14, 'rank': 21, 'augmented_rank': 21, 'linear_consistent': True}
+{'d': 8, 'kernel_variables': 84, 'center_variables': 17, 'equalities': 24, 'value_equalities': 10, 'derivative_equalities': 14, 'rank': 21, 'augmented_rank': 21, 'linear_consistent': True}
+
+-- extra python.exe -B verify43.py
+{'d': 2, 'ranks': [2, 1, 1], 'nullities': [1, 1, 0], 'before': 10, 'after': 2}
+{'d': 3, 'ranks': [2, 2, 2, 1], 'nullities': [2, 1, 0, 0], 'before': 20, 'after': 4}
+{'d': 4, 'ranks': [2, 2, 2, 2, 1], 'nullities': [3, 2, 1, 0, 0], 'before': 35, 'after': 10}
+{'d': 5, 'ranks': [2, 2, 2, 2, 2, 1], 'nullities': [4, 3, 2, 1, 0, 0], 'before': 56, 'after': 20}
+{'d': 6, 'ranks': [2, 2, 2, 2, 2, 2, 1], 'nullities': [5, 4, 3, 2, 1, 0, 0], 'before': 84, 'after': 35}
+{'d': 8, 'ranks': [2, 2, 2, 2, 2, 2, 2, 2, 1], 'nullities': [7, 6, 5, 4, 3, 2, 1, 0, 0], 'before': 165, 'after': 84}
+triangle types 10 ordered anchor triple types 48
+tri [0.14581245772583581, 0.3, 0.3] det 0.8249849695626018
+tri [-0.5729062288629179, -0.5729062288629179, 0.14581245772583581] det 0.4180132139457764
+tri [-0.9, 0.14581245772583581, 0.3] det 0.0
+det0 free [0, 1] ['3*sqrt(1729)/500 + 819/500', '-sqrt(1729)/50']
+tri [-0.6858124577258358, 0.3, 0.3] det 0.2262150304373982
+tri [-0.5729062288629179, 0.3, 0.3] det 0.3886553317347447
+tri [-0.9, -0.5729062288629179, 0.3] det 0.08114781651604559
+tri [-0.1570937711370821, 0.3, 0.3] det 0.7670446682652553
+tri [-0.9, -0.1570937711370821, 0.3] det 0.1601521834839544
+tri [-0.9, -0.6858124577258358, 0.3] det 0.0
+det0 free [0, 1] ['819/500 - 3*sqrt(1729)/500', 'sqrt(1729)/50']
+tri [-0.6858124577258358, -0.1570937711370821, -0.1570937711370821] det 0.44645478605422356
+d, nv, rank, dim 5 31 23 8
+PASS {'file': 'farkas5_20.json', 'mode': 'original', 'd': 5, 'rank': 8, 'constraints': 2, 'positive': 2, 'negative_value_display': -0.0253687634218092, 'verified': True}
+tri [0.14581245772583581, 0.3, 0.3] det 0.8249849695626018
+tri [-0.5729062288629179, -0.5729062288629179, 0.14581245772583581] det 0.4180132139457764
+tri [-0.9, 0.14581245772583581, 0.3] det 0.0
+det0 free [0, 1] ['3*sqrt(1729)/500 + 819/500', '-sqrt(1729)/50']
+tri [-0.6858124577258358, 0.3, 0.3] det 0.2262150304373982
+tri [-0.5729062288629179, 0.3, 0.3] det 0.3886553317347447
+tri [-0.9, -0.5729062288629179, 0.3] det 0.08114781651604559
+tri [-0.1570937711370821, 0.3, 0.3] det 0.7670446682652553
+tri [-0.9, -0.1570937711370821, 0.3] det 0.1601521834839544
+tri [-0.9, -0.6858124577258358, 0.3] det 0.0
+det0 free [0, 1] ['819/500 - 3*sqrt(1729)/500', 'sqrt(1729)/50']
+tri [-0.6858124577258358, -0.1570937711370821, -0.1570937711370821] det 0.44645478605422356
+d, nv, rank, dim 6 48 23 25
+PASS {'file': 'farkas6_20.json', 'mode': 'original', 'd': 6, 'rank': 25, 'constraints': 18, 'positive': 17, 'negative_value_display': -0.0007431465654029648, 'verified': True}
+tri [0.14581245772583581, 0.3, 0.3] det 0.8249849695626018
+tri [-0.5729062288629179, -0.5729062288629179, 0.14581245772583581] det 0.4180132139457764
+tri [-0.9, 0.14581245772583581, 0.3] det 0.0
+det0 free [0, 1] ['3*sqrt(1729)/500 + 819/500', '-sqrt(1729)/50']
+tri [-0.6858124577258358, 0.3, 0.3] det 0.2262150304373982
+tri [-0.5729062288629179, 0.3, 0.3] det 0.3886553317347447
+tri [-0.9, -0.5729062288629179, 0.3] det 0.08114781651604559
+tri [-0.1570937711370821, 0.3, 0.3] det 0.7670446682652553
+tri [-0.9, -0.1570937711370821, 0.3] det 0.1601521834839544
+tri [-0.9, -0.6858124577258358, 0.3] det 0.0
+det0 free [0, 1] ['819/500 - 3*sqrt(1729)/500', 'sqrt(1729)/50']
+tri [-0.6858124577258358, -0.1570937711370821, -0.1570937711370821] det 0.44645478605422356
+d, nv, rank, dim 5 33 23 10
+PASS {'file': 'farkas_interval5_20.json', 'mode': 'interval', 'd': 5, 'rank': 10, 'constraints': 4, 'positive': 4, 'negative_value_display': -0.06106043046225355, 'verified': True}
+tri [0.14581245772583581, 0.3, 0.3] det 0.8249849695626018
+tri [-0.5729062288629179, -0.5729062288629179, 0.14581245772583581] det 0.4180132139457764
+tri [-0.9, 0.14581245772583581, 0.3] det 0.0
+det0 free [0, 1] ['3*sqrt(1729)/500 + 819/500', '-sqrt(1729)/50']
+tri [-0.6858124577258358, 0.3, 0.3] det 0.2262150304373982
+tri [-0.5729062288629179, 0.3, 0.3] det 0.3886553317347447
+tri [-0.9, -0.5729062288629179, 0.3] det 0.08114781651604559
+tri [-0.1570937711370821, 0.3, 0.3] det 0.7670446682652553
+tri [-0.9, -0.1570937711370821, 0.3] det 0.1601521834839544
+tri [-0.9, -0.6858124577258358, 0.3] det 0.0
+det0 free [0, 1] ['819/500 - 3*sqrt(1729)/500', 'sqrt(1729)/50']
+tri [-0.6858124577258358, -0.1570937711370821, -0.1570937711370821] det 0.44645478605422356
+d, nv, rank, dim 6 54 23 31
+PASS {'file': 'farkas_interval6_20.json', 'mode': 'interval', 'd': 6, 'rank': 31, 'constraints': 23, 'positive': 22, 'negative_value_display': -0.0003301504007635048, 'verified': True}
+tri [0.14581245772583581, 0.3, 0.3] det 0.8249849695626018
+tri [-0.5729062288629179, -0.5729062288629179, 0.14581245772583581] det 0.4180132139457764
+tri [-0.9, 0.14581245772583581, 0.3] det 0.0
+det0 free [0, 1] ['3*sqrt(1729)/500 + 819/500', '-sqrt(1729)/50']
+tri [-0.6858124577258358, 0.3, 0.3] det 0.2262150304373982
+tri [-0.5729062288629179, 0.3, 0.3] det 0.3886553317347447
+tri [-0.9, -0.5729062288629179, 0.3] det 0.08114781651604559
+tri [-0.1570937711370821, 0.3, 0.3] det 0.7670446682652553
+tri [-0.9, -0.1570937711370821, 0.3] det 0.1601521834839544
+tri [-0.9, -0.6858124577258358, 0.3] det 0.0
+det0 free [0, 1] ['819/500 - 3*sqrt(1729)/500', 'sqrt(1729)/50']
+tri [-0.6858124577258358, -0.1570937711370821, -0.1570937711370821] det 0.44645478605422356
+d, nv, rank, dim 5 32 23 9
+PASS {'file': 'farkas_spectral5_20.json', 'mode': 'spectral', 'd': 5, 'rank': 9, 'constraints': 3, 'positive': 3, 'negative_value_display': -0.035978065787197866, 'verified': True}
+tri [0.14581245772583581, 0.3, 0.3] det 0.8249849695626018
+tri [-0.5729062288629179, -0.5729062288629179, 0.14581245772583581] det 0.4180132139457764
+tri [-0.9, 0.14581245772583581, 0.3] det 0.0
+det0 free [0, 1] ['3*sqrt(1729)/500 + 819/500', '-sqrt(1729)/50']
+tri [-0.6858124577258358, 0.3, 0.3] det 0.2262150304373982
+tri [-0.5729062288629179, 0.3, 0.3] det 0.3886553317347447
+tri [-0.9, -0.5729062288629179, 0.3] det 0.08114781651604559
+tri [-0.1570937711370821, 0.3, 0.3] det 0.7670446682652553
+tri [-0.9, -0.1570937711370821, 0.3] det 0.1601521834839544
+tri [-0.9, -0.6858124577258358, 0.3] det 0.0
+det0 free [0, 1] ['819/500 - 3*sqrt(1729)/500', 'sqrt(1729)/50']
+tri [-0.6858124577258358, -0.1570937711370821, -0.1570937711370821] det 0.44645478605422356
+d, nv, rank, dim 6 51 23 28
+PASS {'file': 'farkas_spectral6_20.json', 'mode': 'spectral', 'd': 6, 'rank': 28, 'constraints': 20, 'positive': 20, 'negative_value_display': -0.0005735091564089137, 'verified': True}
+OK extra
+
+=== mirror
+
+-- mirror python.exe -B verify.py python
+PASS design/heron.log
+PASS means/check.log
+PASS means/extra.log
+PASS four/bounds.log
+PASS angles/constants.log
+PASS seven/constants.log
+
+-- mirror wsl.exe --exec python3 -B verify.py cpp
+Checking design/proof
+PASS design/proof.log
+Checking design/near
+PASS design/near.log
+Checking seven/global
+PASS seven/global.log
+Checking seven_a/main
+PASS seven_a/main.log
+Checking seven_b/v
+PASS seven_b/v.log
+Checking seven_c/iii
+PASS seven_c/iii.log
+Checking four/global
+PASS four/global.check.log
+Checking cube/check
+PASS cube/check.log
+Checking order/compare
+PASS order/compare.log
+Checking angles/narrow
+PASS angles/narrow.check.log
+Checking stationary/check
+PASS stationary/check.check.log
+Checking regions/cover
+PASS regions/cover.check.log
+Checking regions/force
+PASS regions/force.check.log
+Checking quadratic/check
+PASS quadratic/check.log
+OK mirror
+ALL REQUESTED CHECKS PASSED

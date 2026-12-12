@@ -1,0 +1,11 @@
+slice (24, 10) edge rank 8 F rank 5 joint 8
+edge null dim 2
+{(0, 1, 1): [-1, 0, 0], (1, 0, 1): [0, 1, 0]} F= Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+{(0, 1, 1): [-1, 0, 0], (1, 1, 0): [0, 0, 1]} F= Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+orbit ranks [3, 3, 3] all differences 6
+two differences ranks 0 5 all and F 8
+two differences ranks 1 5 all and F 8
+two differences ranks 2 5 all and F 8
+two orbit differences + offdiagonal frame, missing orbit 0 : 6
+two orbit differences + offdiagonal frame, missing orbit 1 : 6
+two orbit differences + offdiagonal frame, missing orbit 2 : 6

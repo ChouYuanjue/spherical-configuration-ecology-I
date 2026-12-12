@@ -1,0 +1,2 @@
+PASS. T <= 0.280; abs(h), abs(k), abs(d) <= .03
+nodes 11916 attempts 5031 success 5031 depth 23 pairs 1888129 iterations 10152967

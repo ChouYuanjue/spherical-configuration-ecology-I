@@ -1,0 +1,8 @@
+'MomentBounds.sumDiffSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentBounds.linEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentBounds.radiusEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentBounds.radiusDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentBounds.meanEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentBounds.shiftedMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentBounds.angleEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentBounds.cubeLarge' depends on axioms: [propext, Classical.choice, Quot.sound]

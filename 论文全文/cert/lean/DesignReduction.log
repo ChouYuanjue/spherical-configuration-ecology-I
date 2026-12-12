@@ -1,0 +1,8 @@
+'DesignReduction.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignReduction.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignReduction.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignReduction.determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignReduction.blockSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignReduction.traceIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignReduction.gapIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignReduction.layers' depends on axioms: [propext, Classical.choice, Quot.sound]

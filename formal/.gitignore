@@ -1,0 +1,7 @@
+.lake/
+.crowd-cache/
+__pycache__/
+*.pyc
+*.olean
+*.ilean
+*.zip

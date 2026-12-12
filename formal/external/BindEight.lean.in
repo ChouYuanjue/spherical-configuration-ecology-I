@@ -1,0 +1,19 @@
+import external.Bridges
+import ThomsonCompact.Main.Final
+
+namespace Sphere.External
+open Sphere.Tasks
+
+theorem fromCompact : EightInput := by
+  obtain ⟨a,ha,_,hm⟩ := ThomsonCompact.Statement.all_s_global_optimality
+  intro s hs
+  obtain ⟨hz,hcmp⟩ := hm s hs
+  refine ⟨a s, (ha s hs).1, hz, fun X hx => ?_⟩
+  obtain ⟨hle,he⟩ := hcmp X hx
+  exact ⟨hle,he.mp⟩
+
+theorem installedEight : M593 ∧ M594 ∧ M595 := eight_tasks fromCompact
+
+#print axioms fromCompact
+#print axioms installedEight
+end Sphere.External
