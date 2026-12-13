@@ -3782,7 +3782,7 @@
         "contact": "SphereTasks/Part1TamBase.lean#L42",
         "turnDet": "SphereTasks/Part1TamAngles.lean#L42"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM149 : M149",
       "numeric": null
     },
@@ -4174,7 +4174,7 @@
         "contact": "SphereTasks/Part1TamBase.lean#L42",
         "Fan": "SphereTasks/Part1TamLocal.lean#L18"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM154 (hM149 : M149) (hM170 : M170) : M154",
       "numeric": null
     },
@@ -4255,7 +4255,7 @@
         "Stable": "SphereTasks/Part1TamBase.lean#L45",
         "ShortCorners": "SphereTasks/Part1TamLocal.lean#L32"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM155 (hM153 : M153) : M155",
       "numeric": null
     },
@@ -6224,6 +6224,7 @@
         "SphereTasks.Part1TamCases"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -6269,7 +6270,7 @@
       "definitions": {
         "ExcludedDiagram": "SphereTasks/Part1TamCases.lean#L8"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM180 (hM170 : M170) (hM171 : M171) (hM178 : M178) (hM179 : M179) : M180",
       "numeric": null
     },
@@ -6300,6 +6301,7 @@
         "SphereTasks.Part1TamCases"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -6346,7 +6348,7 @@
         "contact": "SphereTasks/Part1TamBase.lean#L42",
         "codeM": "SphereTasks/Part5.lean#L197"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM181 (hM170 : M170) : M181",
       "numeric": null
     },
@@ -6377,6 +6379,7 @@
         "SphereTasks.Part1TamCases"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -6422,7 +6425,7 @@
       "definitions": {
         "ExcludedDiagram": "SphereTasks/Part1TamCases.lean#L8"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM182 (hM170 : M170) : M182",
       "numeric": null
     },
@@ -6454,6 +6457,7 @@
         "SphereTasks.Part1TamCases"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -6501,7 +6505,7 @@
         "codeQ": "SphereTasks/Part5.lean#L198",
         "ExcludedDiagram": "SphereTasks/Part1TamCases.lean#L8"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM183 (hM170 : M170) (hM178 : M178) : M183",
       "numeric": null
     },
@@ -6533,6 +6537,7 @@
         "SphereTasks.Part1TamCases"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -6573,7 +6578,7 @@
       "definitions": {
         "ExcludedDiagram": "SphereTasks/Part1TamCases.lean#L8"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM184 (hM170 : M170) (hM172 : M172) : M184",
       "numeric": null
     },
@@ -6647,7 +6652,7 @@
       "definitions": {
         "ExcludedDiagram": "SphereTasks/Part1TamCases.lean#L8"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM185 (hM158 : M158) (hM177 : M177) : M185",
       "numeric": null
     },
@@ -15079,6 +15084,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "对违反均值的边组用 Jensen 不等式，从十七次起严格占优。",
@@ -15119,7 +15125,7 @@
         "shiftSum": "SphereTasks/Common.lean#L26",
         "qEight": "SphereTasks/Part4.lean#L55"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM414 (hM405 : M405) : M414",
       "numeric": null
     },
@@ -15720,6 +15726,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "分组求和四种跨层余弦，提取原四次及移位四次的相位差。",
@@ -15759,7 +15766,7 @@
         "antiprism": "SphereTasks/Common.lean#L68",
         "shiftSum": "SphereTasks/Common.lean#L26"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM422 : M422",
       "numeric": null
     },
@@ -16182,6 +16189,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "截断几何高度上界，用五次起的高度导数比较新旧参照。",
@@ -16222,7 +16230,7 @@
         "shiftSum": "SphereTasks/Common.lean#L26",
         "antiprism": "SphereTasks/Common.lean#L68"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM428 (hM405 : M405) : M428",
       "numeric": null
     },
@@ -16252,6 +16260,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "将镜面对称下的矩偏差写成五维向量，给出仿射高度上界。",
@@ -16300,7 +16309,7 @@
         "xyz": "SphereStatements.lean#L63",
         "hStar": "SphereTasks/Part4.lean#L178"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM429 : M429",
       "numeric": null
     },
@@ -19893,6 +19902,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "对非正单位方向取极限，证明大系数罚项可把核上正定提升到全空间。",
@@ -19929,7 +19939,7 @@
       "definitions": {
         "Vec": "SphereTasks/Part1B.lean#L94"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM508 : M508",
       "numeric": null
     },
