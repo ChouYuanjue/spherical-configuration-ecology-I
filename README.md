@@ -50,6 +50,8 @@ Linux 下可用 `python3`。M885 是已有的独立验收示例。日常开发�
 
 论文附录的 8 份小型 Lean 检查使用同一套依赖。完成上述准备后，可在仓库根目录单独执行 `python -X utf8 -B 论文全文/cert/lean/check_lean.py formal/.lake/packages`。
 
+本地与云端均保留 Lean 的普通警告，警告不阻止验收。编译错误、题面类型不符、证明空缺或传递公理超出许可范围仍会导致验收失败。
+
 ### GitHub Actions 如何验收
 
 | 触发方式 | 检查范围 |

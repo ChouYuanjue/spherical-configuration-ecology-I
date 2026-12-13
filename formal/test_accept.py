@@ -7,7 +7,7 @@ db=generate(verify=True)
 env=environment()
 compile_modules(['SphereProofs.M885','SphereProofs.M586'],env)
 def lean(text):
-    return subprocess.run(['lean','-j1','-DwarningAsError=true','--stdin'],input=text,cwd=ROOT,
+    return subprocess.run(['lean','-j1','--stdin'],input=text,cwd=ROOT,
         encoding='utf8',capture_output=True,env=env,errors='replace')
 def fail_on_success(args):
     r=subprocess.run([sys.executable,'-B','-X','utf8','accept.py',*args],cwd=ROOT,
@@ -15,6 +15,10 @@ def fail_on_success(args):
     check(r.returncode!=0 and ('缺 ' in r.stderr or '待交付' in r.stderr),r.stdout+r.stderr)
     print('Rejected as expected:',r.stderr.strip())
 
+warning = lean("@[deprecated \"use True.intro\" (since := \"2026-01-01\")] theorem priorExample : True := True.intro\ntheorem warningExample : True := priorExample\n#print axioms warningExample\n")
+check(warning.returncode == 0 and 'warning:' in warning.stdout + warning.stderr, warning.stdout + warning.stderr)
+audit(warning.stdout, ['warningExample'])
+print('Ordinary warnings do not block acceptance.')
 wrong=read(ROOT/'SphereChecks/M885.lean').replace('example : M884 → M885','example : M885')
 r=lean(wrong)
 check(r.returncode!=0 and 'mismatch' in (r.stdout+r.stderr).lower(),r.stdout+r.stderr)

@@ -71,6 +71,6 @@ python -X utf8 -B check_local.py .
 python -X utf8 -B review_check.py
 ```
 
-[check_local.py](check_local.py) 比较工具链与各依赖提交，在临时目录依次编译五个文件，并将警告当作错误。需要所指工作区已具备导入模块的编译结果。它不替代在干净环境中重建依赖。随附 `lean-toolchain`、`lakefile.toml` 和 `lake-manifest.json`，供另行建立独立项目时复核。此轮未在全新下载的环境重建整个 mathlib。
+[check_local.py](check_local.py) 比较工具链与各依赖提交，在临时目录依次编译五个文件，保留普通警告并检查编译结果。需要所指工作区已具备导入模块的编译结果。它不替代在干净环境中重建依赖。随附 `lean-toolchain`、`lakefile.toml` 和 `lake-manifest.json`，供另行建立独立项目时复核。此轮未在全新下载的环境重建整个 mathlib。
 
 [review_check.py](review_check.py) 同时检查题面文件与依赖摘要、定理 6.8 的十六行候选。它直接读取原论文，比较十一行在出现性、必要性和维数表中的数据，核对编号结论行号、文档中的 Lean 代码摘录和源文件是否一致。它只做文本与数据检查。本轮审定由 Codex 完成，未组织外部人员复核。
