@@ -179,7 +179,7 @@ for(const [name,[count,lines]] of [...people].sort((a,b)=>b[1][1]-a[1][1])){
    make('span',name,profile);
  }else who.textContent=name;
  make('td',count,row);
- make('td',lines.toLocaleString('en-US'),row);
+ make('td',lines,row);
 }
 // Rotate unit vectors before orthographic projection. Test visibility against the hull faces.
 document.querySelectorAll('figure').forEach((fig,idx)=>{
