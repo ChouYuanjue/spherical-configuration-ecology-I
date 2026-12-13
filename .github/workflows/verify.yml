@@ -1,4 +1,6 @@
 name: Verify Lean submissions
+run-name: >-
+  ${{ inputs.mode == 'pr' && format('Recheck PR #{0} on current baseline', inputs.pr) || github.event.pull_request.title || github.event.head_commit.message || inputs.mode }}
 on:
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review]
@@ -10,7 +12,10 @@ on:
         description: 'Explicit verification mode'
         required: true
         type: choice
-        options: [seed, full, finish-main, finish-all]
+        options: [seed, full, finish-main, finish-all, pr]
+      pr:
+        description: 'pr only: open pull request number'
+        type: string
       ids:
         description: 'seed only: space-separated accepted task IDs'
         type: string
@@ -38,12 +43,21 @@ jobs:
           path: base
           fetch-depth: ${{ github.event_name == 'push' && '0' || '1' }}
       - name: Check out proposed merge for blob comparison only
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' || inputs.mode == 'pr'
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          ref: ${{ github.sha }}
+          ref: ${{ inputs.mode == 'pr' && format('refs/pull/{0}/merge', inputs.pr) || github.sha }}
           persist-credentials: false
           path: proposal
+          fetch-depth: 2
+      - name: Bind manual check to the actual merge parents
+        if: inputs.mode == 'pr'
+        env:
+          NUMBER: ${{ inputs.pr }}
+        run: |
+          [[ "$NUMBER" =~ ^[1-9][0-9]*$ ]]
+          test "$(git -C proposal rev-parse HEAD^1)" = "$(git -C base rev-parse HEAD)"
+          echo "REVIEW_HEAD=$(git -C proposal rev-parse HEAD^2)" >> "$GITHUB_ENV"
       - name: Verify reviewed interfaces and generated materials
         working-directory: base
         run: |
@@ -80,7 +94,7 @@ jobs:
         if: steps.plan.outputs.lean == 'true'
         working-directory: base
         env:
-          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha || env.REVIEW_HEAD }}
         run: python3 scripts/ci_delivery.py run
       - name: Additional full review checks
         if: github.event_name == 'workflow_dispatch' && steps.plan.outputs.mode == 'full'
