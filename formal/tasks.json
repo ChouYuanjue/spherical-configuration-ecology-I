@@ -5445,6 +5445,7 @@
         "SphereTasks.Part1TamAngles"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -5502,7 +5503,7 @@
         "adjacentAngle": "SphereTasks/Part1TamAngles.lean#L13",
         "rho": "SphereTasks/Part1TamAngles.lean#L10"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM171 (hM170 : M170) (hM178 : M178) : M171",
       "numeric": null
     },
@@ -5534,6 +5535,7 @@
         "SphereTasks.Part1TamAngles"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -5586,7 +5588,7 @@
         "alpha": "SphereTasks/Part1TamAngles.lean#L8",
         "adjacentAngle": "SphereTasks/Part1TamAngles.lean#L13"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM172 (hM170 : M170) (hM178 : M178) (hM171 : M171) : M172",
       "numeric": null
     },
@@ -5618,6 +5620,7 @@
         "SphereTasks.Part1TamBase"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -5678,7 +5681,7 @@
         "turnDet": "SphereTasks/Part1TamAngles.lean#L42",
         "cyclicPositive": "SphereTasks/Part1TamAngles.lean#L52"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM173 (hM170 : M170) (hM153 : M153) : M173",
       "numeric": null
     },
@@ -5706,6 +5709,7 @@
         "SphereTasks.Part1TamAngles"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -5766,7 +5770,7 @@
         "turnDet": "SphereTasks/Part1TamAngles.lean#L42",
         "corner": "SphereTasks/Part1TamAngles.lean#L47"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM174 : M174",
       "numeric": null
     },
@@ -6265,7 +6269,7 @@
       "definitions": {
         "ExcludedDiagram": "SphereTasks/Part1TamCases.lean#L8"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM180 (hM170 : M170) (hM171 : M171) (hM178 : M178) (hM179 : M179) : M180",
       "numeric": null
     },
@@ -6342,7 +6346,7 @@
         "contact": "SphereTasks/Part1TamBase.lean#L42",
         "codeM": "SphereTasks/Part5.lean#L197"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM181 (hM170 : M170) : M181",
       "numeric": null
     },
@@ -6418,7 +6422,7 @@
       "definitions": {
         "ExcludedDiagram": "SphereTasks/Part1TamCases.lean#L8"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM182 (hM170 : M170) : M182",
       "numeric": null
     },
@@ -6497,7 +6501,7 @@
         "codeQ": "SphereTasks/Part5.lean#L198",
         "ExcludedDiagram": "SphereTasks/Part1TamCases.lean#L8"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM183 (hM170 : M170) (hM178 : M178) : M183",
       "numeric": null
     },
@@ -6569,7 +6573,7 @@
       "definitions": {
         "ExcludedDiagram": "SphereTasks/Part1TamCases.lean#L8"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM184 (hM170 : M170) (hM172 : M172) : M184",
       "numeric": null
     },
@@ -14999,6 +15003,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "将十三次带符号和转为 Bernstein 形式，二分检验全正半轴。",
@@ -15043,7 +15048,7 @@
       "definitions": {
         "frontData": "SphereTasks/Part4.lean#L147"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM413 : M413",
       "numeric": null,
       "referenceCheck": "python -X utf8 -B ../论文全文/cert/check.py mirror"
@@ -16106,6 +16111,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "按圆周间隙分配余项，用公共斜率抵消及幂切线延伸次数。",
@@ -16142,7 +16148,7 @@
       "definitions": {
         "normalizedJ": "SphereTasks/Part4.lean#L288"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM427 (hM405 : M405) : M427",
       "numeric": null
     },
@@ -16325,6 +16331,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "由幂切线和 Hölder 不等式推导整个次数段的加权比较。",
@@ -16364,7 +16371,7 @@
         }
       ],
       "definitions": {},
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM430 : M430",
       "numeric": null
     },
@@ -34011,6 +34018,7 @@
         "SphereTasks.Part8AB"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "从闭半圆条件找出三项均不增加的方向，将双角向量从圆盘内部移动到圆周。",
@@ -34047,7 +34055,7 @@
       "definitions": {
         "VecD": "SphereTasks/Part8AB.lean#L14"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM808 : M808",
       "numeric": null
     },
