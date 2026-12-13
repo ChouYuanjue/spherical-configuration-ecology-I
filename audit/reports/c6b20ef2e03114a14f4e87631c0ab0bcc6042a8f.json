@@ -1,0 +1,33 @@
+{
+  "started": "2026-12-13T15:25:42.204900+00:00",
+  "passed": true,
+  "incremental": false,
+  "interface": "f8ce42c86831b44abee0693f5d56cc02a50d804ab9849ea0c594b96677a5f699",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "sha256": {
+    "formal/SphereProofs/M327.lean": "a7c2c044e278ccc4cbb0b8fa1fd21ce370046934f8474612ba8bbe790c5da9b1"
+  },
+  "base": "d8cb378d5c67e5f461e16bf17492a340b71959d4",
+  "candidate": "c6b20ef2e03114a14f4e87631c0ab0bcc6042a8f",
+  "tasks": [
+    "M327"
+  ],
+  "parts": [],
+  "head": "3525c495257cd7fa6736b65a0bbba5bc134ed45f",
+  "archive": {
+    "name": "lean-modules-49127513825-1",
+    "modules": {
+      "formal/SphereProofs/M327.lean": {
+        ".olean": "9de613310977fbac0c137e4d10e515404b55d7ae0c671ce48f0e7c25f53f3414",
+        ".sha256": "4b533668f745352ba943a65f3fbbed19e4fc618f5b6fe674fcd756a4ae6e4064"
+      }
+    }
+  },
+  "axiomAllowlist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "elapsedSeconds": 15.09,
+  "maxChildKiB": 3624260
+}
