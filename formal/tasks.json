@@ -16875,7 +16875,7 @@
         }
       ],
       "definitions": {},
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM436 : M436",
       "numeric": {
         "group": "exclude",
@@ -17949,7 +17949,7 @@
         "wideRingBox": "SphereTasks/Part4.lean#L471",
         "ringStationary": "SphereTasks/Part4.lean#L473"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM449 (hM401 : M401) : M449",
       "numeric": {
         "group": "exclude",
@@ -18058,6 +18058,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "低次逐盒验证 Hessian，高次在首环高度不低于指定根时估行列式。",
@@ -18112,7 +18113,7 @@
         "firstRingRoot": "SphereTasks/Part4.lean#L472",
         "ringCurvature": "SphereTasks/Part4.lean#L475"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM451 : M451",
       "numeric": {
         "group": "exclude",
@@ -27336,7 +27337,7 @@
         "dot": "SphereStatements.lean#L33",
         "rieszTwo": "SphereTasks/Part6.lean#L9"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM603 (hM601 : M601) : M603",
       "numeric": {
         "group": "seven",
@@ -29366,6 +29367,7 @@
         "SphereTasks.Part6"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "核对有理试验构型的能量，利用陡峭指数单边代价排除超界内积和碰撞。",
@@ -29418,7 +29420,7 @@
         "sevenBudget": "SphereTasks/Part6.lean#L301",
         "sevenCut": "SphereTasks/Part6.lean#L300"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM628 : M628",
       "numeric": null,
       "referenceCheck": "python -X utf8 -B ../论文全文/cert/check.py seven"
@@ -33902,6 +33904,7 @@
         "SphereTasks.Part8AB"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "推论 A.2"
       ],
@@ -33959,7 +33962,7 @@
         "marginA": "SphereTasks/Part8AB.lean#L81",
         "mixedA": "SphereTasks/Part8AB.lean#L80"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM806 : M806",
       "numeric": null,
       "referenceCheck": "python -X utf8 -B ../论文全文/cert/check.py exclude"
