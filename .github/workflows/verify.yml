@@ -41,23 +41,29 @@ jobs:
           ref: ${{ github.event.pull_request.base.sha || github.sha }}
           persist-credentials: false
           path: base
-          fetch-depth: ${{ github.event_name == 'push' && '0' || '1' }}
+          fetch-depth: ${{ (github.event_name == 'push' || inputs.mode == 'pr') && '0' || '1' }}
       - name: Check out proposed merge for blob comparison only
         if: github.event_name == 'pull_request' || inputs.mode == 'pr'
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          ref: ${{ inputs.mode == 'pr' && format('refs/pull/{0}/merge', inputs.pr) || github.sha }}
+          ref: ${{ inputs.mode == 'pr' && format('refs/pull/{0}/head', inputs.pr) || github.sha }}
           persist-credentials: false
           path: proposal
-          fetch-depth: 2
-      - name: Bind manual check to the actual merge parents
+          fetch-depth: ${{ inputs.mode == 'pr' && '0' || '1' }}
+      - name: Build the proposed merge on the selected baseline
         if: inputs.mode == 'pr'
         env:
           NUMBER: ${{ inputs.pr }}
         run: |
           [[ "$NUMBER" =~ ^[1-9][0-9]*$ ]]
-          test "$(git -C proposal rev-parse HEAD^1)" = "$(git -C base rev-parse HEAD)"
-          echo "REVIEW_HEAD=$(git -C proposal rev-parse HEAD^2)" >> "$GITHUB_ENV"
+          cd proposal
+          head=$(git rev-parse HEAD)
+          git fetch --no-tags ../base HEAD
+          base=$(git rev-parse FETCH_HEAD)
+          tree=$(git merge-tree --write-tree "$base" "$head")
+          candidate=$(git -c user.name=CI -c user.email=ci@example.invalid commit-tree "$tree" -p "$base" -p "$head" -m "Verify PR $NUMBER")
+          git update-ref --no-deref HEAD "$candidate"
+          echo "REVIEW_HEAD=$head" >> "$GITHUB_ENV"
       - name: Verify reviewed interfaces and generated materials
         working-directory: base
         run: |
