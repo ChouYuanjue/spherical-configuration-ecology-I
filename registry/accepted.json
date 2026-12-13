@@ -49,6 +49,24 @@
     "digest": "39d187805d1a331b2d5b14e745888506cdbc2411ce8bcb20d790e4b1060fc0f7",
     "author": "shiningdracon"
   },
+  "M150": {
+    "scope": "merged",
+    "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/458",
+    "reviewer": "Phat-137",
+    "commit": "0cd1b8a94947816ce960b61968fe57bcef19cfad",
+    "evidence": "audit/reports/0cd1b8a94947816ce960b61968fe57bcef19cfad.json",
+    "digest": "4d65293842d6d714d6297fc3694b387cae658796d3d861986ab6ef0b4f8f2a35",
+    "author": "qq290637843"
+  },
+  "M152": {
+    "scope": "merged",
+    "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/459",
+    "reviewer": "Phat-137",
+    "commit": "8b971ab562cc663708b9368161d635282073ffdc",
+    "evidence": "audit/reports/8b971ab562cc663708b9368161d635282073ffdc.json",
+    "digest": "47865fe7f5264238367bd50ad1674a90e4335090aeeb32106371198637fab8b5",
+    "author": "qq290637843"
+  },
   "M153": {
     "scope": "merged",
     "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/454",
@@ -70,11 +88,29 @@
     "digest": "35dba4ab86561214ddd8e794ae6e15b8b7048be5c3094953033948fa57b73db4",
     "author": "Phat-137"
   },
+  "M175": {
+    "scope": "merged",
+    "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/460",
+    "reviewer": "Phat-137",
+    "commit": "7a566412a9db08df5f8d751d3f5e13fb961421e6",
+    "evidence": "audit/reports/7a566412a9db08df5f8d751d3f5e13fb961421e6.json",
+    "digest": "ba8afb7f717cc286a42fb2a5e171fce31f69530db3a7768e408b37618690b4e1",
+    "author": "qq290637843"
+  },
   "M177": {
     "scope": "baseline",
     "evidence": "audit/Coding-Lean.txt",
     "digest": "da076513c39935a154dd37ffcdead95b503ee86041b42ea28bdcb28911cfec3b",
     "author": "Phat-137"
+  },
+  "M179": {
+    "scope": "merged",
+    "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/461",
+    "reviewer": "Phat-137",
+    "commit": "81168a6e7b31981f0d63010ac7a74ee3d60a04af",
+    "evidence": "audit/reports/81168a6e7b31981f0d63010ac7a74ee3d60a04af.json",
+    "digest": "53d1a3eceb4cda88696840e2e6df95fa49384209762a330c36cd41dd65357062",
+    "author": "qq290637843"
   },
   "M186": {
     "scope": "baseline",

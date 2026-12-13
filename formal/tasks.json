@@ -3809,6 +3809,7 @@
         "SphereTasks.Part1TamBase"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -3856,7 +3857,7 @@
         "Configuration": "SphereStatements.lean#L17",
         "MaxLe": "SphereTasks/Common.lean#L21"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM150 : M150",
       "numeric": null
     },
@@ -3954,6 +3955,7 @@
         "SphereTasks.Part1TamBase"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -4004,7 +4006,7 @@
       "definitions": {
         "Move": "SphereTasks/Part1TamBase.lean#L25"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM152 : M152",
       "numeric": null
     },
@@ -5779,6 +5781,7 @@
         "SphereTasks.Part1TamAngles"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -5836,7 +5839,7 @@
         "turnDet": "SphereTasks/Part1TamAngles.lean#L42",
         "corner": "SphereTasks/Part1TamAngles.lean#L47"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM175 : M175",
       "numeric": null
     },
@@ -6120,6 +6123,7 @@
         "SphereTasks.Part1TamCases"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -6167,7 +6171,7 @@
         "UnitPoints": "SphereTasks/Common.lean#L14",
         "E": "SphereSpace.lean#L10"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM179 : M179",
       "numeric": null
     },

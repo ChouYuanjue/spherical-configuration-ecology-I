@@ -180,19 +180,9 @@
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M149.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n原文第 8.1 节引用最优球面编码。这里补证切平面方位与闭半圆判据，具体推导见本卡所列编码附录。\n\n在有效顶点的切平面选取正交基。把所有接触邻点投影为同一圆上的方向，固定统一的行列式符号，证明方向单射及每个开半圆都有邻点。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM149 : M149\n```\n\n请交付 `formal/SphereProofs/M149.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M149`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n[专项分工和记号](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/13-球面编码证明与分工.md) · [本题数学推导](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/external/Tammes.md#code3)。"
   },
   {
-    "id": "M150",
-    "title": "[M150] 有序矩与两种点数的严格粗界",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M150.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n原文第 8.1 节引用最优球面编码。这里补证有序矩与两种点数的严格粗界，具体推导见本卡所列编码附录。\n\n在三维单位球面上对有序点对求和，含对角项。用二阶矩排除七点及八点的非正上界，再用三阶矩将八点的上界严格推过 57/250。结论对任意给定的逐边上界成立。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM150 : M150\n```\n\n请交付 `formal/SphereProofs/M150.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M150`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n[专项分工和记号](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/13-球面编码证明与分工.md) · [本题数学推导](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/external/Tammes.md#code2)。"
-  },
-  {
     "id": "M151",
     "title": "[M151] 最大内积的最小值与正性",
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M151.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n原文第 8.1 节引用最优球面编码。这里补证最大内积的最小值与正性，具体推导见本卡所列编码附录。\n\n从给定的可行上界出发，在允许重合的紧空间先取最小值，随后证明取得者确实互异。保留对任意其他构型的严格改进排除，供后续移动使用。\n\n直接输入为 M150。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM151 (hM150 : M150) : M151\n```\n\n请交付 `formal/SphereProofs/M151.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M151`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n[专项分工和记号](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/13-球面编码证明与分工.md) · [本题数学推导](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/external/Tammes.md#code2)。"
-  },
-  {
-    "id": "M152",
-    "title": "[M152] 切向移动严格减少接触数",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M152.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n原文第 8.1 节引用最优球面编码。这里补证切向移动严格减少接触数，具体推导见本卡所列编码附录。\n\n只移动一个有接触邻点但可沿切向移动的点。要同时保留构型互异、所有边上界、移动后的孤立点，以及无序接触对数严格下降。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM152 : M152\n```\n\n请交付 `formal/SphereProofs/M152.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M152`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n[专项分工和记号](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/13-球面编码证明与分工.md) · [本题数学推导](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/external/Tammes.md#code2)。"
   },
   {
     "id": "M154",
@@ -290,11 +280,6 @@
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M174.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n原文第 8.1 节引用最优球面编码。这里补证有向边法向量构成的极五边形，具体推导见本卡所列编码附录。\n\n用有向边的归一化叉积构造五个极点。只假设原五点的单位长度、相邻边等长和全部循环三元组正向，证明极点的定向并逐点计算内角。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM174 : M174\n```\n\n请交付 `formal/SphereProofs/M174.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M174`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n[专项分工和记号](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/13-球面编码证明与分工.md) · [本题数学推导](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/external/Tammes.md#code5)。"
   },
   {
-    "id": "M175",
-    "title": "[M175] 非退化球面三角形内角和下界",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M175.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n原文第 8.1 节引用最优球面编码。这里补证非退化球面三角形内角和下界，具体推导见本卡所列编码附录。\n\n对正定向三点使用三条边的单位法向量，将三角形内角化为这三个法向量两两夹角的补角，再由球面距离的三角不等式求下界。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM175 : M175\n```\n\n请交付 `formal/SphereProofs/M175.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M175`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n[专项分工和记号](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/13-球面编码证明与分工.md) · [本题数学推导](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/external/Tammes.md#code5)。"
-  },
-  {
     "id": "M176",
     "title": "[M176] 正定向球面五边形的内角和下界",
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M176.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n原文第 8.1 节引用最优球面编码。这里补证正定向球面五边形的内角和下界，具体推导见本卡所列编码附录。\n\n扇形剖分使用三组三角形。先在各顶点的切平面证明射线按次序落在小角内，再把三角形的不等式相加。只涉及角的可加性，不需要任何球面面积公式。\n\n直接输入为 M175。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM176 (hM175 : M175) : M176\n```\n\n请交付 `formal/SphereProofs/M176.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M176`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n[专项分工和记号](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/13-球面编码证明与分工.md) · [本题数学推导](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/external/Tammes.md#code5)。"
@@ -303,11 +288,6 @@
     "id": "M178",
     "title": "[M178] 四环相邻角的不动点及取等判据",
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M178.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n原文第 8.1 节引用最优球面编码。这里补证四环相邻角的不动点及取等判据，具体推导见本卡所列编码附录。\n\n用不动点的余弦与剩余间隙的余弦比较，保留等号的两个方向。另在八点粗界之上给出不动点的严格上界，供三棱柱情形使用。\n\n直接输入为 M170。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM178 (hM170 : M170) : M178\n```\n\n请交付 `formal/SphereProofs/M178.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M178`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n[专项分工和记号](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/13-球面编码证明与分工.md) · [本题数学推导](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/external/Tammes.md#code4)。"
-  },
-  {
-    "id": "M179",
-    "title": "[M179] 两个等边三角形与第七个单位点",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M179.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n原文第 8.1 节引用最优球面编码。这里补证两个等边三角形与第七个单位点，具体推导见本卡所列编码附录。\n\n设两组三点各自等角，第二组三点在第一组三点之和上的内积相等，跨组内积有共同上界。证明两组向量和互为相反向量，利用二次矩排除与六点都满足上界的额外单位点。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM179 : M179\n```\n\n请交付 `formal/SphereProofs/M179.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M179`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n[专项分工和记号](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/13-球面编码证明与分工.md) · [本题数学推导](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/external/Tammes.md#code7)。"
   },
   {
     "id": "M180",
