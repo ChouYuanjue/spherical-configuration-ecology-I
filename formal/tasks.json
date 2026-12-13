@@ -549,6 +549,7 @@
         "SphereTasks.Part1A"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "从相同 Gram 矩阵构造正交变换，再保留指定的顶点对应以处理点群作用。",
@@ -595,7 +596,7 @@
         "shape": "SphereSpace.lean#L53",
         "O": "SphereSpace.lean#L12"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM101 : M101",
       "numeric": null
     },
@@ -635,6 +636,7 @@
         "SphereTasks.Part1A"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "把全等下的变换共轭和轨道重标号写出，证明分类在商空间上良定义。",
@@ -683,7 +685,7 @@
         "FullRank": "SphereTasks/Common.lean#L15",
         "O": "SphereSpace.lean#L12"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM102 : M102",
       "numeric": null
     },
@@ -1654,6 +1656,7 @@
         "SphereTasks.Part1B"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "展开张量平方并移去对角项，将任意次边幂和化为张量范数。",
@@ -1698,7 +1701,7 @@
         "moment": "SphereTasks/Common.lean#L25",
         "tensorSq": "SphereTasks/Part1B.lean#L14"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM121 : M121",
       "numeric": null
     },
@@ -1749,6 +1752,7 @@
         "SphereTasks.Part1B"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "从框架矩阵扣去标量部分，保留质心和二阶矩偏差的准确系数。",
@@ -1793,7 +1797,7 @@
         "moment": "SphereTasks/Common.lean#L25",
         "frameError": "SphereTasks/Common.lean#L19"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM122 (hM121 : M121) : M122",
       "numeric": null
     },
@@ -4034,6 +4038,7 @@
         "SphereTasks.Part1TamBase"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -4076,7 +4081,7 @@
         "Configuration": "SphereStatements.lean#L17",
         "contact": "SphereTasks/Part1TamBase.lean#L42"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM153 : M153",
       "numeric": null
     },
@@ -10130,6 +10135,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "反演四列符号平均并展开等长条件，恢复三个配对及六边。",
@@ -10175,7 +10181,7 @@
         "signs4": "SphereTasks/Part3.lean#L76",
         "dGram": "SphereTasks/Part3.lean#L14"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM307 : M307",
       "numeric": null
     },
@@ -19991,6 +19997,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "证明指数减去常数和线性项的双侧下界，供吸收法向负误差。",
@@ -20030,7 +20037,7 @@
         }
       ],
       "definitions": {},
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM510 : M510",
       "numeric": null
     },
@@ -27040,6 +27047,7 @@
         "SphereTasks.Part6"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "将单个中心的切平面投影化为复幂递推，再把核总和分解成两个非负二次型。",
@@ -27083,7 +27091,7 @@
         "UnitPoints": "SphereTasks/Common.lean#L14",
         "projectedPower": "SphereTasks/Part6.lean#L14"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM601 : M601",
       "numeric": null
     },
@@ -27114,6 +27122,7 @@
         "SphereTasks.Part6"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "按无序三角形分摊常数和单边项，用中心平方和证明三点核总和非负。",
@@ -27152,7 +27161,7 @@
         "UnitPoints": "SphereTasks/Common.lean#L14",
         "triKernel": "SphereTasks/Part6.lean#L27"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM602 (hM601 : M601) : M602",
       "numeric": null
     },
@@ -37072,7 +37081,7 @@
       "definitions": {
         "pairTable": "SphereTasks/Part8C.lean#L231"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM868 : M868",
       "numeric": null
     },
@@ -37640,6 +37649,7 @@
         "SphereTasks.Part8C"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "补充证明。把零次、一次证书补零嵌入二次证书，合并各段得到六次及以下的限制。",
@@ -37684,7 +37694,7 @@
       "definitions": {
         "cCertificate": "SphereTasks/Part8C.lean#L280"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM876 (hM874 : M874) (hM875 : M875) : M876",
       "numeric": null
     },
