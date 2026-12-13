@@ -26,10 +26,11 @@
 
 ## 构建与验收
 
-需要 Git、Python 3.10 以上和可使用 `lean`、`lake` 的 [Lean 安装环境](https://lean-lang.org/install/)。工具链由 `formal/lean-toolchain` 固定。首次准备需要联网，正常使用不要求特定盘符、不更新锁文件。
+需要 Git、Python 3.10 以上和可使用 `lean`、`lake` 的 [Lean 安装环境](https://lean-lang.org/install/)。本地与 GitHub Actions 统一使用 **Lean 4.35.0**，版本由 [lean-toolchain](formal/lean-toolchain) 固定。Mathlib 依赖由 [lake-manifest.json](formal/lake-manifest.json) 锁定。首次准备需要联网，正常使用不要求特定盘符、不更新锁文件。
 
 ```sh
 cd formal
+lean --version  # 应显示 4.35.0
 python -X utf8 -B bootstrap.py
 python -X utf8 -B bootstrap.py --check
 python -X utf8 -B accept.py M885
