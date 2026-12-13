@@ -9877,6 +9877,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "互补七点投影并比较互补点积，推出不同标号严格分离。",
@@ -9926,7 +9927,7 @@
         "dual7": "SphereTasks/Part3.lean#L41",
         "shape": "SphereSpace.lean#L53"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM303 (hM301 : M301) (hM101 : M101) : M303",
       "numeric": null
     },
@@ -10252,6 +10253,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "按特征空间分离乘子例外值，证明七个驻点迫使纬圈结构。",
@@ -10288,7 +10290,7 @@
         "tracelessSym": "SphereTasks/Part3.lean#L50",
         "qact": "SphereTasks/Part3.lean#L51"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM308 : M308",
       "numeric": null
     },
@@ -10321,6 +10323,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 4.1"
       ],
@@ -10375,7 +10378,7 @@
         "Tangent": "SphereTasks/Common.lean#L38",
         "dSecond": "SphereTasks/Part3.lean#L100"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM309 (hM303 : M303) (hM308 : M308) : M309",
       "numeric": null
     },
@@ -11694,7 +11697,7 @@
         "shape": "SphereSpace.lean#L53",
         "squarePair": "SphereTasks/Part3.lean#L240"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM326 : M326",
       "numeric": null
     },
@@ -12065,7 +12068,7 @@
         "xyz": "SphereStatements.lean#L63",
         "constantHeight": "SphereTasks/Part3.lean#L244"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM331 : M331",
       "numeric": null
     },
@@ -12147,7 +12150,7 @@
         "Design3": "SphereStatements.lean#L199",
         "MaxEq": "SphereTasks/Common.lean#L23"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM332 : M332",
       "numeric": null
     },

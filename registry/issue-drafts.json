@@ -295,11 +295,6 @@
     "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M228.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n对紧支集有符号测度逐次求导，验证引理 3.4 使用零点计数的全部前提。\n\n把有限有符号测度表示为两个有限正测度之差。紧支集使得在指数变量的每个有界区间上，各阶导数均被可积常数控制。逐次把一阶算子移入积分，得到列表所给实根的乘积，包括重根。负号情形对差的相反数应用同一结论。首项系数非零的常数因子不影响零点和重数。\n\n直接输入为 M205。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM228 (hM205 : M205) : M228\n```\n\n请交付 `formal/SphereProofs/M228.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M228`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
-    "id": "M303",
-    "title": "[M303] 七点互补设计与分离",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M303.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n互补七点投影并比较互补点积，推出不同标号严格分离。\n\n对七点投影同时去掉常向量及原像，检查所得矩阵的对角仍为七分之三，应用逆向构造而不预设点互异。互补设计的内积不小于负一，推出原设计中不同标号的内积至多三分之二，故两组均互异。再取一次互补恢复全部 Gram 元素，依同 Gram 判据得到原全等类。\n\n直接输入为 M301、M101。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM303 (hM301 : M301) (hM101 : M101) : M303\n```\n\n请交付 `formal/SphereProofs/M303.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M303`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
     "id": "M304",
     "title": "[M304] 二次型在有限点集上的取值",
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M304.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n计算无迹二次型取值模仿射列的核维数，保留一般情形。\n\n为三设计分类和第四矩估计同时保留一般仿射情形。把五维无迹对称矩阵空间映至点值空间，再模去常量与三个一次坐标。仿射满维保证被模去的维数为四，所以原像的维数至少为九减点数。三设计时各取值向量垂直于这四列，法向投影消失就等于自身消失。另须说明无迹条件去掉一个维数。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM304 : M304\n```\n\n请交付 `formal/SphereProofs/M304.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M304`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
@@ -313,16 +308,6 @@
     "id": "M306",
     "title": "[M306] 奇异二次型的坐标支集",
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M306.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n将奇异型化成两坐标乘积为零，用奇次矩限制支集大小。\n\n对非零奇异无迹二次型按特征方向选轴，非零特征值互为相反数，将对应两轴再旋转四十五度，使消失条件成为两水平坐标乘积为零。每个坐标的平方和大于二，若只有三项非零，利用一、三次幂和为零推出三项乘积为零。于是两支集互斥且各至少四项，七点不可能，八点恰分两组。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM306 : M306\n```\n\n请交付 `formal/SphereProofs/M306.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M306`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M308",
-    "title": "[M308] 球面二次函数的七个驻点",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M308.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n按特征空间分离乘子例外值，证明七个驻点迫使纬圈结构。\n\n若一个非常数二次函数有七个不同球面驻点，将一次项按二次型的特征空间分解。在非零分量上除以乘子与特征值的差，清分母得次数为非零分量数两倍的多项式。零分量处单独计数，每个一维例外空间至多补两点。因此必须有二维重根空间，全部非极点落在同一纬圈。一并处理一次项为零。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM308 : M308\n```\n\n请交付 `formal/SphereProofs/M308.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M308`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M309",
-    "title": "[M309] 七点二设计的八个独立约束",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M309.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n将约束微分的相关性化为驻点条件，以极点数分类排除。\n\n把微分满秩表述为任意质心变化及对称无迹二阶矩变化都能由切向速度给出。若不满，取正交于像的非零向量与无迹矩阵，逐点作切向变分便得到同一二次函数的七个驻点。分类所得纬圈连同零、一或两个极点分别计算高度和与平方和，均违反二设计条件。结论覆盖全体设计而非单一参照。\n\n直接输入为 M303、M308。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM309 (hM303 : M303) (hM308 : M308) : M309\n```\n\n请交付 `formal/SphereProofs/M309.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M309`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
     "id": "M310",

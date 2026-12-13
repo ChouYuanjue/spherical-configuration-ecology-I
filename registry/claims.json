@@ -1,9 +1,4 @@
 {
-  "M303": {
-    "owner": "qq290637843",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/75#issuecomment-7671859134",
-    "scope": "全题"
-  },
   "M304": {
     "owner": "qq290637843",
     "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/76#issuecomment-7672210310",
@@ -19,15 +14,23 @@
     "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/78#issuecomment-7672216058",
     "scope": "全题"
   },
-  "M308": {
+  "M326": {
     "owner": "qq290637843",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/80#issuecomment-7671860700",
-    "scope": "全题"
+    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/89#issuecomment-7672472647",
+    "scope": "全题",
+    "note": "模型版本和思考强度待补"
   },
-  "M309": {
+  "M331": {
     "owner": "qq290637843",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/81#issuecomment-7671862084",
-    "scope": "全题"
+    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/94#issuecomment-7672473782",
+    "scope": "全题",
+    "note": "模型版本和思考强度待补"
+  },
+  "M332": {
+    "owner": "qq290637843",
+    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/95#issuecomment-7672475787",
+    "scope": "全题",
+    "note": "模型版本和思考强度待补"
   },
   "M455": {
     "owner": "shiningdracon",
