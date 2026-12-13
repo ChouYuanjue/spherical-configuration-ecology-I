@@ -237,7 +237,7 @@ function draw(){
  }
  make('td',t.core?'主线':'全文补充',tr);make('td',ext(t)?'文献 · '+t.kind:t.coding?'编码 · '+t.kind:t.kind,tr);
  let status=make('td','',tr);
- if(t.issue)link(t.state,t.issue,status);else status.textContent=t.state;
+ if(t.review.pr)link(t.state,t.review.pr,status);else if(t.issue)link(t.state,t.issue,status);else status.textContent=t.state;
  if(t.state==='已验收'){status.className='ok';link(' · 证明',root+'formal/SphereProofs/'+t.id+'.lean',status)}
  if(t.claim.owner)make('div',t.claim.owner,status)
  }

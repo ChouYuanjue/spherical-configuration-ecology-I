@@ -1,6 +1,6 @@
 """Render one human-readable brief per Lean contract and cross-reference the manuscript."""
 import collections, json, re
-from make_tasks import ROOT,SOURCES,BUILT,ACCEPTED,check,digest,put,read
+from make_tasks import ROOT,SOURCES,BUILT,ACCEPTED,RECORDS,check,digest,put,read
 from numeric_map import NUM,SHORT,EXT_ROOT,EXT_CMD
 from paper_map import PAPER,NOTES
 
@@ -15,7 +15,9 @@ PARTS={
 8:('附录的数学结论与计算通用引理','A、B 讨论附加约束和严格能量比较，C 讨论等距、秩及正核方法的适用范围，D 提供可复用的区间和覆盖证明。正文的计算仍归入实际使用它的部分，所有大数值任务另有总表。'),
 9:('主定理组合','四个组合证明已经给出。M901、M902 与 M903 的结论分别就是审定的三条主定理。M904 只涉及八点非平凡群部分。')}
 EXTERNAL=set('M593 M594 M595 M636 M637 M638'.split())
+CLAIMS=json.loads(read(ROOT.parent/'registry/claims.json'))
 def status(k):
+    if k in CLAIMS and k not in ACCEPTED: return '已认领'
     if k in ACCEPTED and k not in BUILT: return '已验收'
     return '已有条件证明' if k in ACCEPTED and k not in {'M187','M810','M884'} else ('已有直接证明' if k in ACCEPTED else ('文献结果待形式化' if k in EXTERNAL else '待交付'))
 def link(k,prefix=''): return f'[{k}]({prefix}{k}.md)'
@@ -63,7 +65,17 @@ def render(db,order,verify):
             state={'M451':'已复算有限盒，解析推导待证','M869':'已独立复算全部 256 项'}.get(k,'待重放')
             i['numeric']=dict(group=groups,reference=files_,scope=limits,external=state)
             nums.append(f"|{link(k,'任务卡/')} {role(i)}|{name}|`{groups or '外部工程'}`|{files_}<br>{limits}|{state}|")
-        registry.append(f'|<a id="{issue(k)}"></a>{link(k,"任务卡/")}|{name}|{status(k)}|{"不另认领" if k in ACCEPTED else ("[认领 Issue]("+issue_urls[k]+")" if k in issue_urls else "待开放")}|{"[证明]("+i["proof"]+")" if k in ACCEPTED else "待登记"}|')
+        claim=CLAIMS.get(k,{})
+        if k in ACCEPTED:
+            entry='[原 Issue]('+issue_urls[k]+')' if k in issue_urls else '不另认领'
+        elif claim:
+            entry='['+claim['owner']+']('+claim['comment']+')'
+        else:
+            entry='[认领 Issue]('+issue_urls[k]+')' if k in issue_urls else '待开放'
+        proof='[证明]('+i['proof']+')' if k in ACCEPTED else '待登记'
+        if RECORDS.get(k,{}).get('pr'):
+            proof+=' · [PR]('+RECORDS[k]['pr']+')'
+        registry.append(f'|<a id="{issue(k)}"></a>{link(k,"任务卡/")}|{name}|{status(k)}|{entry}|{proof}|')
         dirs[j].append(f'|{link(k)}|{name}|{refs(i["inputs"])}|{role(i)}|{i["tag"]}|{status(k)}|')
         src=path(i['module'])
         a=[f'# {k}　{name}','',f'**{i["tag"]}**　{role(i)}　{status(k)}　[同部分任务](部分{j}.md)　[登记位置](../认领登记.md#{issue(k)})','',
@@ -87,7 +99,9 @@ def render(db,order,verify):
         if k in ('M636','M637','M638','M593','M594','M595'):
             kind='coulomb' if int(k[1:])>600 else 'riesz'
             a+=['**优先采用外部定理转接**　[原始声明与换元](../external/Sources.md#'+kind+')和[已编译的条件证明](../external/Bridges.lean)给出了整组输入。先与同组协调上游证明移植，三个输出可共用同一条已证明的上游定理。上文的直接推导作为分区备选。未取得上游证明时不能用假设填补。详见[外部协作办法](../../EXTERNAL.md)。','']
-        if k in issue_urls:
+        if k in ACCEPTED and RECORDS[k].get('pr'):
+            a+=['[已合并 PR]('+RECORDS[k]['pr']+')','']
+        elif k in issue_urls:
             a+=['[在原 Issue 认领或查看 PR]('+issue_urls[k]+')','']
         if k in EXTERNAL: a+=['**文献输入**　先核对原定理的定义域、等号分类及归一化。在同一工具链中提供该结果的 Lean 证明或可审查的既有定理与转换证明。文献引用不能充当公理。该项适合作为独立专题协作，若再分工须先登记精确子命题。','']
         if k in NUM:

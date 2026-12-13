@@ -3524,6 +3524,7 @@
         "SphereTasks.Part1B"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "合并线性增长与二阶误差，供编码上界控制实际截面位移。",
@@ -3569,7 +3570,7 @@
         "Vec": "SphereTasks/Part1B.lean#L94",
         "positiveBalance": "SphereTasks/Part1B.lean#L256"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM146 (hM144 : M144) (hM145 : M145) : M146",
       "numeric": null
     },
@@ -13205,6 +13206,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 4.7"
       ],
@@ -13259,7 +13261,7 @@
       "definitions": {
         "Theorem47": "SphereStatements.lean#L213"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM347 (hM332 : M332) (hM334 : M334) (hM335 : M335) (hM341 : M341) (hM342 : M342) (hM345 : M345) (hM346 : M346) : M347",
       "numeric": null
     },
@@ -20028,7 +20030,7 @@
         }
       ],
       "definitions": {},
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM510 : M510",
       "numeric": null
     },
@@ -29599,6 +29601,7 @@
         "SphereTasks.Part6"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "定理 9.4"
       ],
@@ -29653,7 +29656,7 @@
       "definitions": {
         "Theorem94": "SphereStatements.lean#L229"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM632 (hM628 : M628) (hM629 : M629) (hM630 : M630) (hM631 : M631) : M632",
       "numeric": null
     },
@@ -37707,6 +37710,7 @@
         "SphereTasks.Part8D"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "把定点整数解释为实区间，证明有理常数和乘积端点向外取整后的包含关系。",
@@ -37752,7 +37756,7 @@
         "IntervalOK": "SphereTasks/Part8D.lean#L8",
         "outward": "SphereTasks/Part8D.lean#L9"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM881 : M881",
       "numeric": null
     },
@@ -37778,6 +37782,7 @@
         "SphereTasks.Part8D"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "展开正区间倒数和整数平方根的端点不等式，验证有理包围的实数含义。",
@@ -37822,7 +37827,7 @@
       "definitions": {
         "IntervalOK": "SphereTasks/Part8D.lean#L8"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM882 : M882",
       "numeric": null
     },
@@ -37848,6 +37853,7 @@
         "SphereTasks.Part8D"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "从缩放后的指数 Taylor 余项恢复原区间的指数上下界，核对逐次平方的方向。",
@@ -37897,7 +37903,7 @@
       "definitions": {
         "expSum": "SphereTasks/Part8D.lean#L26"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM883 : M883",
       "numeric": null
     },

@@ -4,7 +4,7 @@
 
 项目初稿由 [Phat-137](https://github.com/Phat-137) 提供。各任务署名见[贡献人员](https://phat-137.github.io/spherical-configuration-ecology-I/#people)。
 
-权利人将其有权授权的本项目原创材料按 **[知识共享署名—非商业性使用 4.0 国际许可协议（CC BY-NC 4.0）](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)** 提供。范围包括论文、随文计算附件、Lean 源码、脚本、任务卡和项目文档中的原创部分。根目录的 [LICENSE](LICENSE) 收录[官方英文全文](https://creativecommons.org/licenses/by-nc/4.0/legalcode.txt)。第三方材料适用各自的条款。后续贡献由相应权利人依[贡献指南](CONTRIBUTING.md)授权。
+权利人将其有权授权的本项目原创材料按 **[知识共享署名—非商业性使用 4.0 国际许可协议（CC BY-NC 4.0）](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)** 提供。范围包括论文、随文计算附件、Lean 源码、脚本、任务卡和项目文档中的原创部分。根目录的 [LICENSE](LICENSE) 收录[官方英文全文](https://creativecommons.org/licenses/by-nc/4.0/legalcode.txt)。第三方材料适用各自的条款。后续贡献的署名与第三方材料说明见[贡献指南](CONTRIBUTING.md)。
 
 按照[协议第 2、3 条](https://creativecommons.org/licenses/by-nc/4.0/legalcode.en)，在非商业目的下可以复制、分享和改编获许可的材料。分享时应以合理方式保留原有的署名、版权、许可和免责声明，附上许可文本或链接，在合理可行时保留所提供的原作链接，注明自己的修改并保留原有修改说明。引用本工程可注明项目名称《七点与八点球面能量的 Lean 形式化》、所用文件和版本，按原文件或贡献者提供的信息署名。许可不限制依法无需取得许可的使用。
 
@@ -41,5 +41,5 @@
 ## 发布时的复核
 
 1. 在发布包中保留 LICENSE、本说明、源文件中的署名和第三方许可。核对原作者及后续贡献者提供的署名方式。
-2. 按[维护手册](MAINTAINERS.md)复核贡献授权。对来自其他工程的文件，记录出处、提交号、许可、改动和批准记录。
+2. 按[维护手册](MAINTAINERS.md)核对贡献署名及第三方材料的许可。对来自其他工程的文件，记录出处、提交号、许可、改动和批准记录。
 3. 对实际发布快照检查目录和历史，剔除未确认的第三方副本、临时下载、缓存及含个人环境信息的日志。保留允许分发的原始通知和数据摘要。若剔除材料影响复算或导航，先修订清单并重验。
