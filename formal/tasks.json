@@ -2303,6 +2303,7 @@
         "SphereTasks.Part1B"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "由速度列保留原线性关系证明所有零边微分恰来自整体旋转。",
@@ -2344,7 +2345,7 @@
         "edgeD": "SphereTasks/Common.lean#L41",
         "Rotational": "SphereTasks/Common.lean#L39"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM129 : M129",
       "numeric": null
     },
@@ -2749,6 +2750,7 @@
         "SphereTasks.Part1B"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "对称测试矩阵的迹二次型给出秩上界，反向用像空间上的逆取等。",
@@ -2785,7 +2787,7 @@
       "definitions": {
         "GramMat": "SphereTasks/Part1B.lean#L132"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM135 : M135",
       "numeric": null
     },
@@ -3314,6 +3316,7 @@
         "SphereTasks.Part1B"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "展开凸组合的方差，保留逆框架比较的逐项非负平方余项。",
@@ -3361,7 +3364,7 @@
         "E": "SphereSpace.lean#L10",
         "blockCoeff": "SphereTasks/Part1B.lean#L235"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM143 (hM142 : M142) : M143",
       "numeric": null
     },
@@ -3734,6 +3737,7 @@
         "SphereTasks.Part1TamLocal"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -3782,7 +3786,7 @@
         "contact": "SphereTasks/Part1TamBase.lean#L42",
         "turnDet": "SphereTasks/Part1TamAngles.lean#L42"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM149 : M149",
       "numeric": null
     },
@@ -4121,6 +4125,7 @@
         "SphereTasks.Part1TamLocal"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -4174,7 +4179,7 @@
         "contact": "SphereTasks/Part1TamBase.lean#L42",
         "Fan": "SphereTasks/Part1TamLocal.lean#L18"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM154 (hM149 : M149) (hM170 : M170) : M154",
       "numeric": null
     },
@@ -4208,6 +4213,7 @@
         "SphereTasks.Part1TamLocal"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -4255,7 +4261,7 @@
         "Stable": "SphereTasks/Part1TamBase.lean#L45",
         "ShortCorners": "SphereTasks/Part1TamLocal.lean#L32"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM155 (hM153 : M153) : M155",
       "numeric": null
     },
@@ -4290,6 +4296,7 @@
         "SphereTasks.Part1TamLocal"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -4344,7 +4351,7 @@
         "Eligible": "SphereTasks/Part1TamGraph.lean#L16",
         "contact": "SphereTasks/Part1TamBase.lean#L42"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM156 (hM153 : M153) (hM154 : M154) (hM155 : M155) (hM170 : M170) : M156",
       "numeric": null
     },
@@ -4379,6 +4386,7 @@
         "SphereTasks.Part1TamLocal"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -4427,7 +4435,7 @@
         "Stable": "SphereTasks/Part1TamBase.lean#L45",
         "SquareAngles": "SphereTasks/Part1TamLocal.lean#L37"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM157 (hM153 : M153) (hM155 : M155) (hM154 : M154) (hM170 : M170) : M157",
       "numeric": null
     },
@@ -4460,6 +4468,7 @@
         "SphereTasks.Part1TamLocal"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -4510,7 +4519,7 @@
         "NextRay": "SphereTasks/Part1TamLocal.lean#L14",
         "SquareContact": "SphereTasks/Part1TamLocal.lean#L28"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM158 (hM153 : M153) (hM154 : M154) (hM155 : M155) : M158",
       "numeric": null
     },
@@ -6611,6 +6620,7 @@
         "SphereTasks.Part1TamLocal"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -6652,7 +6662,7 @@
       "definitions": {
         "ExcludedDiagram": "SphereTasks/Part1TamCases.lean#L8"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM185 (hM158 : M158) (hM177 : M177) : M185",
       "numeric": null
     },
@@ -9714,6 +9724,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "由二阶矩构造秩三投影，再取像空间正交基恢复单位点。",
@@ -9754,7 +9765,7 @@
         "IsDesign2": "SphereTasks/Common.lean#L17",
         "dGram": "SphereTasks/Part3.lean#L14"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM301 : M301",
       "numeric": null
     },
@@ -9785,6 +9796,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "把内积上界改写为非负矩阵，求行和和二次矩阵等式。",
@@ -9825,7 +9837,7 @@
         "gapEntry": "SphereTasks/Part3.lean#L29",
         "IsDesign2": "SphereTasks/Common.lean#L17"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM302 (hM301 : M301) : M302",
       "numeric": null
     },
@@ -9914,7 +9926,7 @@
         "dual7": "SphereTasks/Part3.lean#L41",
         "shape": "SphereSpace.lean#L53"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM303 (hM301 : M301) (hM101 : M101) : M303",
       "numeric": null
     },
@@ -9989,7 +10001,7 @@
         "thirdZero": "SphereTasks/Part3.lean#L16",
         "vanishesForm": "SphereTasks/Part3.lean#L52"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM304 : M304",
       "numeric": null
     },
@@ -10060,7 +10072,7 @@
         "thirdZero": "SphereTasks/Part3.lean#L16",
         "degenerateForm": "SphereTasks/Part3.lean#L55"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM305 (hM304 : M304) : M305",
       "numeric": null
     },
@@ -10130,7 +10142,7 @@
         "degenerateForm": "SphereTasks/Part3.lean#L55",
         "O": "SphereSpace.lean#L12"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM306 : M306",
       "numeric": null
     },
@@ -10276,7 +10288,7 @@
         "tracelessSym": "SphereTasks/Part3.lean#L50",
         "qact": "SphereTasks/Part3.lean#L51"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM308 : M308",
       "numeric": null
     },
@@ -10363,7 +10375,7 @@
         "Tangent": "SphereTasks/Common.lean#L38",
         "dSecond": "SphereTasks/Part3.lean#L100"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM309 (hM303 : M303) (hM308 : M308) : M309",
       "numeric": null
     },
@@ -13721,6 +13733,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "用三个坐标差之和为零判定海伦乘积符号，转入中心化变量。",
@@ -13763,7 +13776,7 @@
         "blockData": "SphereTasks/Part3.lean#L458",
         "blockRadius": "SphereTasks/Part3.lean#L462"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM353 : M353",
       "numeric": null
     },
@@ -14276,6 +14289,7 @@
         "SphereTasks.Part4"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "分解正负截断幂并计算导数，缩减分段一次函数的待检断点。",
@@ -14312,7 +14326,7 @@
       "definitions": {
         "truncPower": "SphereTasks/Part4.lean#L32"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM404 : M404",
       "numeric": null
     },
@@ -16412,6 +16426,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "对幂和范数先后应用凸性，处理高度与次数倒数两个变量。",
@@ -16448,7 +16463,7 @@
       "definitions": {
         "supportPower": "SphereTasks/Part4.lean#L323"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM431 (hM405 : M405) : M431",
       "numeric": null
     },
@@ -18406,7 +18421,7 @@
         }
       ],
       "definitions": {},
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM455 : M455",
       "numeric": null
     },
@@ -19388,6 +19403,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "提取新增指数对各内积组的系数，用范德蒙德矩阵证明共同核相同。",
@@ -19434,7 +19450,7 @@
         "expPot": "SphereTasks/Common.lean#L28",
         "groupedD": "SphereTasks/Common.lean#L54"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM502 (hM125 : M125) : M502",
       "numeric": null
     },
@@ -23303,6 +23319,7 @@
         "SphereTasks.Part5"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "以两个平方坐标之和与差化简正方形极小化，并逐段给出全部严格相区。",
@@ -23349,7 +23366,7 @@
         "squareCost": "SphereTasks/Part5.lean#L555",
         "phasePoint": "SphereTasks/Part5.lean#L556"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM548 : M548",
       "numeric": null
     },
@@ -25052,6 +25069,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "展开层内四条邻边及轴向二阶矩，推出含总缺额的精确二次矩差。",
@@ -25095,7 +25113,7 @@
         "moment": "SphereTasks/Common.lean#L25",
         "refFrameError": "SphereTasks/Part5.lean#L738"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM570 (hM122 : M122) : M570",
       "numeric": null
     },
