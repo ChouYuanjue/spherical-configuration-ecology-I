@@ -1,40 +1,52 @@
 {
-  "M304": {
+  "M314": {
     "owner": "qq290637843",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/76#issuecomment-7672210310",
+    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/334#issuecomment-7674123773",
     "scope": "全题"
   },
-  "M305": {
+  "M327": {
     "owner": "qq290637843",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/77#issuecomment-7672211857",
+    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/90#issuecomment-7674396089",
     "scope": "全题"
   },
-  "M306": {
+  "M333": {
     "owner": "qq290637843",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/78#issuecomment-7672216058",
+    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/96#issuecomment-7674731613",
     "scope": "全题"
   },
-  "M326": {
+  "M350": {
     "owner": "qq290637843",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/89#issuecomment-7672472647",
-    "scope": "全题",
-    "note": "模型版本和思考强度待补"
+    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/112#issuecomment-7673630875",
+    "scope": "全题"
   },
-  "M331": {
+  "M351": {
     "owner": "qq290637843",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/94#issuecomment-7672473782",
-    "scope": "全题",
-    "note": "模型版本和思考强度待补"
-  },
-  "M332": {
-    "owner": "qq290637843",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/95#issuecomment-7672475787",
-    "scope": "全题",
-    "note": "模型版本和思考强度待补"
+    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/113#issuecomment-7673631694",
+    "scope": "全题"
   },
   "M455": {
     "owner": "shiningdracon",
     "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/169#issuecomment-7671944380",
+    "scope": "全题"
+  },
+  "M511": {
+    "owner": "qq290637843",
+    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/188#issuecomment-7674658971",
+    "scope": "全题"
+  },
+  "M512": {
+    "owner": "qq290637843",
+    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/189#issuecomment-7674659930",
+    "scope": "全题"
+  },
+  "M514": {
+    "owner": "qq290637843",
+    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/191#issuecomment-7674662163",
+    "scope": "全题"
+  },
+  "M517": {
+    "owner": "qq290637843",
+    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/192#issuecomment-7674528713",
     "scope": "全题"
   }
 }

@@ -9957,6 +9957,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "计算无迹二次型取值模仿射列的核维数，保留一般情形。",
@@ -10002,7 +10003,7 @@
         "thirdZero": "SphereTasks/Part3.lean#L16",
         "vanishesForm": "SphereTasks/Part3.lean#L52"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM304 : M304",
       "numeric": null
     },
@@ -10033,6 +10034,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "补足重复无向直线给出的独立约束，再在核内取奇异矩阵。",
@@ -10073,7 +10075,7 @@
         "thirdZero": "SphereTasks/Part3.lean#L16",
         "degenerateForm": "SphereTasks/Part3.lean#L55"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM305 (hM304 : M304) : M305",
       "numeric": null
     },
@@ -10102,6 +10104,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "将奇异型化成两坐标乘积为零，用奇次矩限制支集大小。",
@@ -10143,7 +10146,7 @@
         "degenerateForm": "SphereTasks/Part3.lean#L55",
         "O": "SphereSpace.lean#L12"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM306 : M306",
       "numeric": null
     },
@@ -10759,7 +10762,7 @@
         "halfHeights": "SphereTasks/Part3.lean#L134",
         "cubeNorm": "SphereTasks/Part3.lean#L15"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM314 : M314",
       "numeric": null
     },
@@ -11656,6 +11659,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "对两层分别求前两个复幂和，从等绝对高度判定正方形。",
@@ -11697,7 +11701,7 @@
         "shape": "SphereSpace.lean#L53",
         "squarePair": "SphereTasks/Part3.lean#L240"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM326 : M326",
       "numeric": null
     },
@@ -11767,7 +11771,7 @@
         "degenerateForm": "SphereTasks/Part3.lean#L55",
         "constantHeight": "SphereTasks/Part3.lean#L244"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM327 (hM306 : M306) : M327",
       "numeric": null
     },
@@ -11798,6 +11802,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "对角化非奇异消失型，以椭圆的射影坐标取得互异圆节点。",
@@ -11840,7 +11845,7 @@
         "O": "SphereSpace.lean#L12",
         "conic8": "SphereTasks/Part3.lean#L259"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM328 (hM304 : M304) (hM305 : M305) : M328",
       "numeric": null
     },
@@ -12025,6 +12030,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "在四个半转轨道上比较混合三阶矩，找出恒平方高度的坐标。",
@@ -12068,7 +12074,7 @@
         "xyz": "SphereStatements.lean#L63",
         "constantHeight": "SphereTasks/Part3.lean#L244"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM331 : M331",
       "numeric": null
     },
@@ -12097,6 +12103,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "反向核对正方形双层的三阶矩，并用相邻边确定最大内积。",
@@ -12150,7 +12157,7 @@
         "Design3": "SphereStatements.lean#L199",
         "MaxEq": "SphereTasks/Common.lean#L23"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM332 : M332",
       "numeric": null
     },
@@ -12232,7 +12239,7 @@
       "definitions": {
         "Theorem46": "SphereStatements.lean#L210"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM333 (hM326 : M326) (hM327 : M327) (hM328 : M328) (hM330 : M330) (hM331 : M331) (hM332 : M332) : M333",
       "numeric": null
     },
@@ -13548,7 +13555,7 @@
         "frameError": "SphereTasks/Common.lean#L19",
         "boundD": "SphereTasks/Part3.lean#L432"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM350 : M350",
       "numeric": null
     },
@@ -13637,7 +13644,7 @@
         "boundZ": "SphereTasks/Part3.lean#L433",
         "AsD": "SphereTasks/Part3.lean#L438"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM351 : M351",
       "numeric": null
     },
@@ -19849,6 +19856,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "用任一可行点控制指数罚项，证明全局最低列的聚点仍是约束解。",
@@ -19891,7 +19899,7 @@
         "Vec": "SphereTasks/Part1B.lean#L94",
         "highPenalty": "SphereTasks/Part5.lean#L78"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM507 : M507",
       "numeric": null
     },
@@ -19991,6 +19999,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "分别用对数方程和强制凸函数构造满行秩、满列秩的相容乘子。",
@@ -20027,7 +20036,7 @@
       "definitions": {
         "Vec": "SphereTasks/Part1B.lean#L94"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM509 : M509",
       "numeric": null
     },
@@ -20165,7 +20174,7 @@
         "minimizesBall": "SphereTasks/Part5.lean#L122",
         "highPenalty": "SphereTasks/Part5.lean#L78"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM511 (hM508 : M508) (hM510 : M510) : M511",
       "numeric": null
     },
@@ -20242,7 +20251,7 @@
         "minimizesBall": "SphereTasks/Part5.lean#L122",
         "hessAt": "SphereTasks/Part5.lean#L91"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM512 (hM508 : M508) (hM511 : M511) : M512",
       "numeric": null
     },
@@ -20271,6 +20280,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "对多阶罚项的法向方程分块缩放，用平均微分的可逆性估计位移。",
@@ -20310,7 +20320,7 @@
         "momentReg": "SphereTasks/Part5.lean#L147",
         "momentPenalty": "SphereTasks/Part5.lean#L143"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM513 : M513",
       "numeric": null
     },
@@ -20384,7 +20394,7 @@
         "momentPenalty": "SphereTasks/Part5.lean#L143",
         "hessAt": "SphereTasks/Part5.lean#L91"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM514 (hM508 : M508) (hM513 : M513) : M514",
       "numeric": null
     },
@@ -20415,6 +20425,7 @@
         "SphereTasks.Part5"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "沿移动的驻点分支使用链式法则，只保留势对参数的显式导数。",
@@ -20456,7 +20467,7 @@
         "Energy": "SphereStatements.lean#L26",
         "dot": "SphereStatements.lean#L33"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM515 (hM125 : M125) : M515",
       "numeric": null
     },
@@ -20484,6 +20495,7 @@
         "SphereTasks.Part5"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "以两支能量差的单根判定参数左右两侧的唯一最低轨道。",
@@ -20526,7 +20538,7 @@
         "Energy": "SphereStatements.lean#L26",
         "UniqueMin": "SphereTasks/Common.lean#L35"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM516 (hM515 : M515) : M516",
       "numeric": null
     },
@@ -20611,7 +20623,7 @@
         "HasType": "SphereStatements.lean#L87",
         "C3v": "SphereStatements.lean#L76"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM517 (hM101 : M101) : M517",
       "numeric": null
     },
@@ -26807,6 +26819,7 @@
         "SphereTasks.Part5C"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "补充证明对数及正幂律势在反棱柱族内的高度方程有唯一内部极小点。",
@@ -26851,7 +26864,7 @@
       "definitions": {
         "bestRieszHeight": "SphereTasks/Part5C.lean#L6"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM592 : M592",
       "numeric": null
     },
@@ -33482,6 +33495,7 @@
         "SphereTasks.Part8AB"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "把正单纯形的力投影到切空间，用唯一线性关系和严格凸性限制点的坐标层数。",
@@ -33520,7 +33534,7 @@
         "SimplexAt": "SphereTasks/Part8AB.lean#L15",
         "Spectrum": "SphereTasks/Common.lean#L29"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM801 (hM201 : M201) (hM202 : M202) : M801",
       "numeric": null
     },
@@ -34112,6 +34126,7 @@
         "SphereTasks.Part8AB"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "把逆平方能量在共形变换下的缩放因子展开为常数项、一次项和二次型。",
@@ -34154,7 +34169,7 @@
         "Energy": "SphereStatements.lean#L26",
         "dot": "SphereStatements.lean#L33"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM809 : M809",
       "numeric": null
     },
