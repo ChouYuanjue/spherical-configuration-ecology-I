@@ -20,7 +20,7 @@
 
 [专项分工与任务卡](formal/13-球面编码证明与分工.md)　·　[独立数学证明](formal/external/Tammes.md)　·　[验收记录](audit/Coding.md)
 
-论文第 8.1 节采用的五个结论已分解。第一部分增加 44 项几何与有限图任务，连同第五部分的五个原接口，共 49 项。直接完成的重标号证明和 11 个条件证明都已经接入。尚需证明 37 项，并由原工程提供七点参照 M517。可在进度页选择“球面编码”查看。进入 `formal` 后运行 `python -X utf8 -B accept.py --coding` 可单独核验这组条件推导。
+论文第 8.1 节采用的五个结论已分解。第一部分增加 44 项几何与有限图任务，连同第五部分的五个原接口，共 49 项。七点参照由 M517 提供。在[进度页](https://phat-137.github.io/spherical-configuration-ecology-I/#tasks)选择“球面编码”可查看各项验收和认领状态。进入 `formal` 后运行 `python -X utf8 -B accept.py --coding` 可单独核验这组条件推导。
 
 本项目有权授权的原创部分采用 [CC BY-NC 4.0](LICENSE)。第三方材料的来源和许可见 [NOTICE](NOTICE.md)。
 

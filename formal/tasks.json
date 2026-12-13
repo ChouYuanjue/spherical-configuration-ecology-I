@@ -3389,6 +3389,7 @@
         "SphereTasks.Part1B"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "从接触行共同核为零和严格正权关系取得单位球上一致正下界。",
@@ -3426,7 +3427,7 @@
         "Vec": "SphereTasks/Part1B.lean#L94",
         "positiveBalance": "SphereTasks/Part1B.lean#L256"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM144 : M144",
       "numeric": null
     },
@@ -3454,6 +3455,7 @@
         "SphereTasks.Part1B"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "补充证明有限条光滑边函数在原点共用同一半径和二次余项常数。",
@@ -3495,7 +3497,7 @@
       "definitions": {
         "Vec": "SphereTasks/Part1B.lean#L94"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM145 : M145",
       "numeric": null
     },
@@ -3927,7 +3929,7 @@
       "definitions": {
         "Attain": "SphereTasks/Part1TamBase.lean#L20"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM151 (hM150 : M150) : M151",
       "numeric": null
     },
@@ -4614,6 +4616,7 @@
         "SphereTasks.Part1TamGraph"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -4661,7 +4664,7 @@
         "relabel": "SphereTasks/Part1TamGraph.lean#L55",
         "byDegree": "SphereTasks/Part1TamGraph.lean#L60"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM160 : M160",
       "numeric": null
     },
@@ -4689,6 +4692,7 @@
         "SphereTasks.Part1TamGraph"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -4737,7 +4741,7 @@
         "relabel": "SphereTasks/Part1TamGraph.lean#L55",
         "prefixOrder": "SphereTasks/Part1TamGraph.lean#L63"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM161 : M161",
       "numeric": null
     },
@@ -4765,6 +4769,7 @@
         "SphereTasks.Part1TamGraph"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -4814,7 +4819,7 @@
         "tableSearch": "SphereTasks/Part1TamGraph.lean#L101",
         "represents": "SphereTasks/Part1TamGraph.lean#L105"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM162 : M162",
       "numeric": null
     },
@@ -4842,6 +4847,7 @@
         "SphereTasks.Part1TamGraph"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -4882,7 +4888,7 @@
       "definitions": {
         "branchCover": "SphereTasks/Part1TamGraph.lean#L108"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM163 : M163",
       "numeric": null
     },
@@ -4910,6 +4916,7 @@
         "SphereTasks.Part1TamGraph"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -4950,7 +4957,7 @@
       "definitions": {
         "branchCover": "SphereTasks/Part1TamGraph.lean#L108"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM164 : M164",
       "numeric": null
     },
@@ -4978,6 +4985,7 @@
         "SphereTasks.Part1TamGraph"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -5018,7 +5026,7 @@
       "definitions": {
         "branchCover": "SphereTasks/Part1TamGraph.lean#L108"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM165 : M165",
       "numeric": null
     },
@@ -5046,6 +5054,7 @@
         "SphereTasks.Part1TamGraph"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -5086,7 +5095,7 @@
       "definitions": {
         "branchCover": "SphereTasks/Part1TamGraph.lean#L108"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM166 : M166",
       "numeric": null
     },
@@ -5114,6 +5123,7 @@
         "SphereTasks.Part1TamGraph"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -5154,7 +5164,7 @@
       "definitions": {
         "branchCover": "SphereTasks/Part1TamGraph.lean#L108"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM167 : M167",
       "numeric": null
     },
@@ -5182,6 +5192,7 @@
         "SphereTasks.Part1TamGraph"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -5222,7 +5233,7 @@
       "definitions": {
         "branchCover": "SphereTasks/Part1TamGraph.lean#L108"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM168 : M168",
       "numeric": null
     },
@@ -5343,6 +5354,7 @@
         "SphereTasks.Part1TamAngles"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -5400,7 +5412,7 @@
         "codeQ": "SphereTasks/Part5.lean#L198",
         "AngleFacts": "SphereTasks/Part1TamAngles.lean#L19"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM170 : M170",
       "numeric": null
     },
@@ -5489,7 +5501,7 @@
         "adjacentAngle": "SphereTasks/Part1TamAngles.lean#L13",
         "rho": "SphereTasks/Part1TamAngles.lean#L10"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM171 (hM170 : M170) (hM178 : M178) : M171",
       "numeric": null
     },
@@ -5573,7 +5585,7 @@
         "alpha": "SphereTasks/Part1TamAngles.lean#L8",
         "adjacentAngle": "SphereTasks/Part1TamAngles.lean#L13"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM172 (hM170 : M170) (hM178 : M178) (hM171 : M171) : M172",
       "numeric": null
     },
@@ -5665,7 +5677,7 @@
         "turnDet": "SphereTasks/Part1TamAngles.lean#L42",
         "cyclicPositive": "SphereTasks/Part1TamAngles.lean#L52"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM173 (hM170 : M170) (hM153 : M153) : M173",
       "numeric": null
     },
@@ -5753,7 +5765,7 @@
         "turnDet": "SphereTasks/Part1TamAngles.lean#L42",
         "corner": "SphereTasks/Part1TamAngles.lean#L47"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM174 : M174",
       "numeric": null
     },
@@ -5869,6 +5881,7 @@
         "SphereTasks.Part1TamAngles"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -5927,7 +5940,7 @@
         "cyclicPositive": "SphereTasks/Part1TamAngles.lean#L52",
         "corner": "SphereTasks/Part1TamAngles.lean#L47"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM176 (hM175 : M175) : M176",
       "numeric": null
     },
@@ -6038,6 +6051,7 @@
         "SphereTasks.Part1TamAngles"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -6095,7 +6109,7 @@
         "codeQ": "SphereTasks/Part5.lean#L198",
         "AngleComparison": "SphereTasks/Part1TamAngles.lean#L33"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM178 (hM170 : M170) : M178",
       "numeric": null
     },
@@ -7111,7 +7125,7 @@
         "sevenPattern": "SphereTasks/Part1TamCases.lean#L12",
         "optSeven": "SphereTasks/Part5.lean#L210"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM190 (hM517 : M517) : M190",
       "numeric": null
     },
@@ -7207,7 +7221,7 @@
         "Configuration": "SphereStatements.lean#L17",
         "sevenPattern": "SphereTasks/Part1TamCases.lean#L12"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM191 (hM517 : M517) (hM153 : M153) : M191",
       "numeric": null
     },
@@ -7296,7 +7310,7 @@
       "definitions": {
         "ReadCycle": "SphereTasks/Part1TamBase.lean#L38"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM192 (hM153 : M153) : M192",
       "numeric": null
     },
@@ -21266,7 +21280,7 @@
       "definitions": {
         "Vec": "SphereTasks/Part1B.lean#L94"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM525 : M525",
       "numeric": null
     },
@@ -26559,7 +26573,7 @@
         "antiprism": "SphereTasks/Common.lean#L68",
         "eightStepValue": "SphereTasks/Part5B.lean#L29"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM589 : M589",
       "numeric": null
     },
@@ -37116,6 +37130,7 @@
         "SphereTasks.Part8C"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "用二次域中的三项递推验证有限次勒让德总和，给出三至二百五十五次的精确下界。",
@@ -37160,7 +37175,7 @@
       "definitions": {
         "pairLegSum": "SphereTasks/Part8C.lean#L232"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM869 (hM868 : M868) : M869",
       "numeric": {
         "group": "extra",
@@ -37194,6 +37209,7 @@
         "SphereTasks.Part8C"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "以 Laplace 积分和高斯积分控制二百五十六次起的尾项，用八个对角贡献保证总和非负。",
@@ -37231,7 +37247,7 @@
         "vLegendre": "SphereTasks/Part1B.lean#L28",
         "pairLegSum": "SphereTasks/Part8C.lean#L232"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM870 (hM868 : M868) (hM869 : M869) : M870",
       "numeric": null
     },
@@ -37305,7 +37321,7 @@
         "cTriangles": "SphereTasks/Part8C.lean#L266",
         "cCentered": "SphereTasks/Part8C.lean#L258"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM871 : M871",
       "numeric": null
     },
