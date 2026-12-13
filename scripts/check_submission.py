@@ -1,6 +1,6 @@
 """Verify a submission from a trusted base checkout and a fresh module cache."""
 from pathlib import Path
-import argparse, hashlib, json, os, re, subprocess, sys, tempfile, time, datetime
+import argparse, shutil, hashlib, json, os, re, subprocess, sys, tempfile, time, datetime
 BASE=Path(__file__).resolve().parents[1]
 F=BASE/'formal'
 sys.path.insert(0,str(F))
@@ -66,6 +66,37 @@ def dependencies(mods):
     for mod in mods:visit(mod)
     return {'formal/'+m.replace('.','/')+'.lean' for m in paths}
 
+def install_cache(required):
+    build_local.REQUIRED=set()
+    for f in required:
+        check(re.fullmatch(r'formal/(?:SphereWork|SphereProofs)/[\w/]+\.lean',f),'Invalid cache entry')
+        stem=f[7:-5]
+        build_local.REQUIRED.add(stem.replace('/','.'))
+        for ext in ('.olean','.sha256'):
+            target=build_local.CACHE/(stem+ext)
+            target.parent.mkdir(parents=True,exist_ok=True)
+            shutil.copyfile(BASE/'logs/reuse'/(stem+ext),target)
+
+
+def export_modules(files):
+    name='lean-modules-'+os.environ['GITHUB_RUN_ID']+'-'+os.environ['GITHUB_RUN_ATTEMPT']
+    modules={}
+    for f in sorted(files):
+        stem=f[7:-5]
+        modules[f]={}
+        for ext in ('.olean','.sha256'):
+            rel=stem+ext
+            target=BASE/'logs/modules'/rel
+            target.parent.mkdir(parents=True,exist_ok=True)
+            shutil.copyfile(build_local.CACHE/rel,target)
+            with target.open('rb') as stream:
+                h=hashlib.sha256()
+                for block in iter(lambda:stream.read(1024*1024),b''):
+                    h.update(block)
+                modules[f][ext]=h.hexdigest()
+    return dict(name=name,modules=modules)
+
+
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     mode=ap.add_mutually_exclusive_group(required=True)
@@ -75,7 +106,10 @@ def main():
     mode.add_argument('--regress',action='store_true')
     ap.add_argument('--report',type=Path,default=BASE/'logs/submission.json')
     ap.add_argument('--incremental',action='store_true',help='Only for local development')
+    ap.add_argument('--reuse-reviewed',action='store_true')
+    ap.add_argument('--export-modules',action='store_true')
     a=ap.parse_args()
+    check(not (a.incremental and (a.export_modules or a.reuse_reviewed)), 'Cannot archive incremental checks')
     check(not(a.proposal and a.incremental),'Fresh cache required')
     started=time.monotonic()
     rec=dict(started=datetime.datetime.now(datetime.timezone.utc).isoformat(),passed=False,incremental=a.incremental)
@@ -110,10 +144,16 @@ def main():
             if missing:subprocess.run([sys.executable,'-X','utf8','-B','bootstrap.py','--extra',*missing],cwd=F,check=True)
         with tempfile.TemporaryDirectory(prefix='sphere-gate-') as tmp:
             if not a.incremental:build_local.CACHE=Path(tmp)
+            if a.reuse_reviewed:
+                required=json.loads(read(BASE/'logs/required.json'))
+                check(a.proposal and set(required)==files-{f for paths in jobs.values() for f in paths},
+                      'Only reviewed imports may be restored')
+                install_cache(required)
             env=build_local.environment()
             for x in partial:verify_part(x,parts[x],env)
             if ids:accept.batch(db,ids,env)
             if a.regress:accept.contracts(db,env)
+            if a.export_modules:rec['archive']=export_modules(files)
         rec.update(passed=True,axiomAllowlist=sorted(accept.ALLOW))
     finally:
         rec['elapsedSeconds']=round(time.monotonic()-started,2)

@@ -2,6 +2,7 @@
 from pathlib import Path
 import argparse, hashlib, json, os, re, subprocess, sys
 HERE = Path(__file__).resolve().parent
+REQUIRED = set()  # Restored proofs must never fall back to compilation.
 CACHE = HERE / ".crowd-cache"
 manifest = json.loads((HERE/'lake-manifest.json').read_text(encoding='utf8'))
 from concurrent.futures import ThreadPoolExecutor, wait, FIRST_COMPLETED
@@ -46,6 +47,8 @@ def compile_modules(names, env=None, force=False):
         for dep in deps: key.update(done[dep].encode())
         sig=key.hexdigest()
         if force or not(out.exists() and stamp.exists() and stamp.read_text()==sig):
+            if mod in REQUIRED:
+                raise SystemExit("Missing or incompatible reviewed module: "+mod)
             out.parent.mkdir(exist_ok=True,parents=True)
             print("Compiling",mod,flush=True)
             start=time.monotonic()

@@ -35,7 +35,7 @@ python -X utf8 -B formal/check_guide_refs.py
 python -X utf8 -B scripts/community.py --repo Phat-137/spherical-configuration-ecology-I --revision FULL_COMMIT_SHA --publish M101 M102
 ```
 
-脚本按 `[Mxxx]` 标题前缀查找已有 Issue，包括已关闭项。不会自动重开已关闭项。创建结果会逐条写入登记，发布中断时先核对 GitHub 上的实际结果。不要用同一登记表同时操作不同仓库。维护者在 GitHub 仓库 Pages 设置中选择发布分支 `main` 的 `/docs` 目录。网页按仓库名生成任务链接，在本地打开时使用相对路径。
+脚本按 `[Mxxx]` 标题前缀查找已有 Issue，包括已关闭项。不会自动重开已关闭项。创建结果会逐条写入登记，发布中断时先核对 GitHub 上的实际结果。不要用同一登记表同时操作不同仓库。维护者在 GitHub 仓库 Pages 设置中选择发布分支 `main` 的 `/docs` 目录。网页中的任务卡链接指向 GitHub 上的 main 分支。
 
 在原 Issue 核对认领顺序和分区，手工登记真实有效的认领，避免把普通评论当成认领。每次更新映射或认领后从根目录执行 `python -X utf8 -B formal/make_tasks.py` 与 `python -X utf8 -B scripts/community.py`。进度和任务卡与登记变更同批提交。当前未设置机器人自动留言或关闭 Issue。
 
@@ -55,12 +55,31 @@ python -X utf8 -B scripts/audit.py
 python -X utf8 -B scripts/community.py --check
 ```
 
-脚本只接受有真实任务、非增量、带候选提交且全部源码摘要匹配的成功报告。`scope=merged` 的证明参与样例回归和最终绑定。保持 `scope=baseline` 的 30 个基线证明不动，公共组合的剩余形参表在此基线上固定。只验收分区的报告保存在父 Issue 和审阅记录中，不用 `--record` 登记成整题。混合报告也只登记通过的完整任务。更新认领、同步 Issue、提交登记和网页。主分支推送执行全部交付回归，包括尚未录入登记的合并文件。
+脚本只接受有真实任务、非增量、带候选提交且全部源码摘要匹配的成功报告。`scope=merged` 的证明参与样例回归和最终绑定。保持 `scope=baseline` 的 30 个基线证明不动，公共组合的剩余形参表在此基线上固定。只验收分区的报告保存在父 Issue 和审阅记录中，不用 `--record` 登记成整题。混合报告也只登记通过的完整任务。更新认领、同步 Issue、提交登记和网页。
+
+主线推送时，`scripts/ci_delivery.py` 先比较本次推送前后的 Git 树。合并时请保留 PR 头提交的祖先关系，证明文件、已复核报告和登记表应同批推送。未登记的源码、过期题面、改过的证明或辅助文件、缺失的 PR 头提交都会使核对失败。先查明原因并补正登记，不要为补登记重跑数值证明。仅改文档和进度时跳过 Lean 安装。公共模块或验收题面修改后，按每个证明及其验收文件的实际传递导入关系选择受影响的任务。数学上的输入形参不构成对上游证明文件的导入。
+
+## 归档与组装
+
+**每次接收证明时保存归档。** 同一次成功运行会产生 `lean-report-运行号-尝试号` 和 `lean-modules-运行号-尝试号`。前者的 `submission.json` 记录源码摘要、结果和后者各模块的摘要。后者包含编译产物及依赖签名。工作流请求保留 90 天，实际期限以仓库设置为准。大型证书合并前，将两个归档另存到可信的长期存储，保留压缩包原名。编译产物不提交到 Git。只采用检查过工作流来源和 PR 差异的成功运行。
+
+- 整题沿用上面的 `--record`，报告进入 `audit/reports/`。独立分区在核对登记范围、固定命题、文件、报告和运行后，将成功报告原样保存为 `audit/partitions/分区编号.json`，随源码合入。保留父 Issue。后续 PR 导入已有分区时，工作流只恢复实际引用的已收模块。
+- **手动补档**。早期 36 项只登记了验收结果，没有这套云端模块归档。先找同版本归档。确实缺失且需要组装时，在 Actions 的 Verify Lean submissions 中选 `seed`，在 ids 填入空格分隔的已验收编号，如 `M146 M347`。该操作明确从源码编译指定任务及依赖。核对成功运行及摘要后，把报告保存为 `audit/archives/运行号-尝试号.json`，不覆盖原作者的验收记录。接口变更产生的新归档也按此方式登记。只有维护者审核过的报告可以进入这两个目录。
+- **恢复与组装**。选择 `finish-main` 或 `finish-all`。组装先检查所需任务，再按登记报告恢复产物，检查源文件、编译产物和依赖签名。只允许编译公共定义与组合层。缺件、已过期、摘要或签名不符时停止，不会自动执行 `seed` 或 `full`。如果云端归档已过期，可在相同 Linux 环境中将留存的原始 ZIP 放到 `logs/archives/`，在仓库根目录依次执行下方命令。需要在线补取尚有效的归档时，仅在 prepare 步骤使用具备 Actions 读取权限的 GitHub CLI 环境。不要在运行 Lean 时传入访问令牌。
+
+```sh
+python3 scripts/ci_delivery.py plan --mode finish-main
+python3 scripts/ci_delivery.py prepare
+(cd formal && python3 bootstrap.py)
+python3 scripts/ci_delivery.py run
+```
+
+**手动全量复核**。在同一工作流选 `full`，从空缓存运行 `--regress` 和各专项检查。本地直接执行 `formal/accept.py --finish-main` 或 `--finish-all` 仍允许从源文件补编缺失模块。只想复用已有数值产物时，请使用上面的组装入口。
 
 ## 修订接口和封版
 
 1. 提交接口复核记录，写出旧题面、新题面、原文依据和受影响的直接及间接使用者。锁定原证明和 PR 版本，通知相关认领者。
 2. 在维护分支修订源定义、输入或分区表，重生成题卡与验收文件。审阅差异并重新验收受影响证明。已变更的已验收证明必须重新审阅并更新摘要。
 3. 仅在确认改动后运行 `python -X utf8 -B scripts/audit.py --freeze` 更新受保护文件清单，再完整跑回归。清单用于发现意外漂移，信任来源仍为经过审阅的基线提交。
-4. 进入 `formal`，以 `python -X utf8 -B accept.py --finish-main` 和 `python -X utf8 -B accept.py --finish-all` 分别完成主线与全文的最终绑定。试编译或分区通过不足以宣称最终完成。
+4. 进入 `formal`，以 `python -X utf8 -B accept.py --finish-main` 和 `python -X utf8 -B accept.py --finish-all` 分别从源码完成主线与全文的最终绑定。日常组装优先采用上方的归档模式。试编译或分区通过不足以宣称最终完成。
 5. 在干净 Git 检出中运行 `python -X utf8 -B scripts/release.py` 生成带 SHA-256 文件清单的离线源码包。源码包不含依赖仓库、工具链、构建缓存或私有工作记录。

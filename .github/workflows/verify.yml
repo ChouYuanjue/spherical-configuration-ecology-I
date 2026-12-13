@@ -5,11 +5,21 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Explicit verification mode'
+        required: true
+        type: choice
+        options: [seed, full, finish-main, finish-all]
+      ids:
+        description: 'seed only: space-separated accepted task IDs'
+        type: string
 permissions:
   contents: read
+  actions: read
 concurrency:
-  group: sphere-${{ github.event.pull_request.number || github.ref }}
-  cancel-in-progress: true
+  group: sphere-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
   verify:
     runs-on: ubuntu-24.04
@@ -26,6 +36,7 @@ jobs:
           ref: ${{ github.event.pull_request.base.sha || github.sha }}
           persist-credentials: false
           path: base
+          fetch-depth: ${{ github.event_name == 'push' && '0' || '1' }}
       - name: Check out proposed merge for blob comparison only
         if: github.event_name == 'pull_request'
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
@@ -40,7 +51,22 @@ jobs:
           python3 scripts/community.py --check
           python3 formal/review_check.py
           python3 formal/check_cards.py
+      - name: Select checks and validate merged evidence
+        id: plan
+        working-directory: base
+        env:
+          MODE: ${{ github.event_name == 'pull_request' && 'pr' || github.event_name == 'push' && 'push' || inputs.mode }}
+          BEFORE: ${{ github.event.before }}
+          IDS: ${{ inputs.ids }}
+        run: python3 scripts/ci_delivery.py plan --mode "$MODE" --before "$BEFORE" --ids "$IDS"
+      - name: Restore approved imports before running Lean
+        if: steps.plan.outputs.lean == 'true'
+        working-directory: base
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/ci_delivery.py prepare
       - name: Install pinned Lean and fetch locked dependencies
+        if: steps.plan.outputs.lean == 'true'
         working-directory: base/formal
         run: |
           mkdir -p "$RUNNER_TEMP/lean"
@@ -50,17 +76,16 @@ jobs:
           echo "$RUNNER_TEMP/lean/bin" >> "$GITHUB_PATH"
           export PATH="$RUNNER_TEMP/lean/bin:$PATH"
           python3 bootstrap.py
-      - name: Check changed tasks or registered partitions
-        if: github.event_name == 'pull_request'
+      - name: Verify selected Lean targets
+        if: steps.plan.outputs.lean == 'true'
         working-directory: base
         env:
           PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
-        run: python3 scripts/check_submission.py --proposal ../proposal
-      - name: Regress merged tasks and final composition
-        if: github.event_name != 'pull_request'
+        run: python3 scripts/ci_delivery.py run
+      - name: Additional full review checks
+        if: github.event_name == 'workflow_dispatch' && steps.plan.outputs.mode == 'full'
         working-directory: base
         run: |
-          python3 scripts/check_submission.py --regress
           python3 formal/external/check_tammes.py
           python3 formal/check_curvature.py
           python3 formal/check_m869.py
@@ -70,11 +95,19 @@ jobs:
           python3 test_accept.py
           python3 external/check_sources.py
           python3 check_guide_refs.py
+      - name: Archive reusable Lean modules
+        if: success() && steps.plan.outputs.lean == 'true' && !startsWith(steps.plan.outputs.mode, 'finish-')
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: lean-modules-${{ github.run_id }}-${{ github.run_attempt }}
+          path: base/logs/modules/
+          if-no-files-found: error
+          retention-days: 90
       - name: Archive status and proof digests
-        if: always()
+        if: always() && steps.plan.outputs.lean == 'true' && !startsWith(steps.plan.outputs.mode, 'finish-')
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: lean-report-${{ github.run_id }}-${{ github.run_attempt }}
           path: base/logs/submission.json
           if-no-files-found: warn
-          retention-days: 30
+          retention-days: 90

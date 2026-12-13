@@ -47,7 +47,18 @@ Linux 下可用 `python3`。M885 是已有的独立验收示例。日常开发�
 - [形式化说明](formal/11-形式化说明与题面复核.md) · [推荐声明类型](formal/12-Lean声明索引.md) · [原文及数值附件](论文全文/cert/)
 - [管理与发布手册](MAINTAINERS.md) · [来源及授权范围](NOTICE.md) · [CC BY-NC 4.0](LICENSE)
 
-运行 `python -X utf8 -B scripts/audit.py` 检查锁定的题面与依赖。维护者另可执行 `python -X utf8 -B scripts/check_submission.py --regress`，验收全部已有交付并试编译组合。只在 `formal/accept.py --finish-main` 或 `--finish-all` 真正通过时，才可分别声明主线或全文完成。
+### GitHub Actions 如何验收
+
+| 触发方式 | 检查范围 |
+|---|---|
+| 提交或更新证明 PR | 验收本次新增的任务或分区，核对定理类型和传递公理。引用已验收的分区时，从已登记的归档恢复编译产物。 |
+| 合并到 main | 核对审阅记录、PR 提交、源码摘要和登记表。普通合并不安装 Lean，也不重编旧证明。 |
+| 更新说明、认领登记或进度页 | 检查题面、任务卡、登记与页面数据的一致性，跳过 Lean。 |
+| 修改公共 Lean 接口 | 按实际导入关系复核受影响的证明。工具链或依赖锁变更可能影响全部任务。 |
+
+需要从源码独立复核时，打开 [Verify Lean submissions](https://github.com/Phat-137/spherical-configuration-ecology-I/actions/workflows/verify.yml)，选择 **Run workflow → main → full**。该模式从空的工程缓存验收所有已有证明，检查条件组合和专项结果，可能耗时较长。本地可在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --regress` 检查已有证明和条件组合。
+
+最终组装另选 `finish-main` 或 `finish-all`。它们只在所需任务齐全时恢复已核对的编译产物，再核验组合定理和传递公理。缺件时停止并列出缺失项。维护者可按[归档与组装说明](MAINTAINERS.md#归档与组装)处理。全量复核通过本身不等于最终定理已闭合。
 
 ## 项目归属
 

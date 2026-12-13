@@ -6,7 +6,7 @@
     "audit/coding-outputs.json": "ae8a4e7aa710e04b24dcca96cb50e4eeb262d2dd38096e926b27865953326d66",
     "formal/accept.py": "23a81eb53c7de3a88d2369ce794a8f1cf0bad97f5e33002b580dff9dc65bb3dd",
     "formal/bootstrap.py": "b5bdb9d14645e613caf90dd2792d358f3c666025a3afd7a5db35237f7e407817",
-    "formal/build_local.py": "091e12daffa8d6596ade1a4b4561fb571ff3d51a5f378066d7b51fb47f40842f",
+    "formal/build_local.py": "9761acc977d0c2ab5fc32e95d6db3c555346ca62ad4c70e36d4ec56b2da9a245",
     "formal/coding_map.py": "a6fe367805d19b4e113340e61c80e3699069f2cbeed866a2bc51a18dae8f3a8e",
     "formal/external/Tammes.lean": "a4667c61ab83417232209d988ff7d0ff2bc99b85724a7cc7a150594f404d3bfe",
     "formal/lake-manifest.json": "a850399fe13ae9847157f34cbb27c2d5f6e4e69d13e81326e5ba8d0dccb8f4d9",
@@ -513,6 +513,6 @@
     "formal/SphereTasks/Part8D.lean": "27ae6e4c3117ba07a34de235fb72f6ff158ae7e8ea826c41516e8263352632d3",
     "formal/SphereTasks/Part8E.lean": "2fdd4ee6a3d4cd4a2ec2b60b51cfb00c0adb1e797accb3bb5b9970a16c5ffbc2",
     "registry/partitions.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
-    "scripts/check_submission.py": "3dee813e939ddec35c84dda71bf6c5325d5cc8a959f9112d0f859096c9631a0a"
+    "scripts/check_submission.py": "380d667ec33e8eee64c201e858f476a7b3868ad335b27a69934efeb26327012f"
   }
 }
