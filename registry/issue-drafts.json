@@ -2080,11 +2080,6 @@
     "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M867.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n补充证明。若十四个候选集都有严格维数差，则与持续分组产生的局部满射矛盾。\n\n只在十四个严格不等式作为明示前提时给出排除结论。若有恒等的两边，取实际分组稳定的邻域，分支微分的秩在该邻域固定，局部满射和固定重标号会在相应候选集中给出同维子流形，违背严格上界。整个分支须满足七点几何限制。实际严格维数尚未确定，不能在验收时抹去前提。\n\n直接输入为 M851、M852、M854、M857、M866。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM867 (hM851 : M851) (hM852 : M852) (hM854 : M854) (hM857 : M857) (hM866 : M866) : M867\n```\n\n请交付 `formal/SphereProofs/M867.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M867`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
-    "id": "M868",
-    "title": "[M868] 八点二点条件的代数数表",
-    "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M868.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n以三位异或编号构造数表，用共轭对求行和与平方和，核对上限边数及二阶矩。\n\n将八个点的形式标号依次写成三位二进制串，按逐位异或分配七个非零差的取值。验证对称性、单位对角、全部非对角项的绝对界和上限、每行的和与平方和及上限边数。共轭两项成对消去根号，得到无序边二阶矩恰达框架下界。这里只要求一份数表，未声称它是球面构型的 Gram 矩阵。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM868 : M868\n```\n\n请交付 `formal/SphereProofs/M868.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M868`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
     "id": "M869",
     "title": "[M869] 二点表的有限阶勒让德和",
     "body": "**全文补充 · Lean 大数值证书**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M869.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n用二次域中的三项递推验证有限次勒让德总和，给出三至二百五十五次的精确下界。\n\n原数据位于 cert/extra/twopoint40.json，对应 twopoint40.py。交付含八个对角项及两个顺序的全部内积的勒让德和，零次为六十四，一次、二次为零。三至二百五十五次的最小值需以有理数给出并验证在第三次取到。结论不以浮点近似、抽查次数或数值零容差替代等式。\n\n直接输入为 M868。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM869 (hM868 : M868) : M869\n```\n\n请交付 `formal/SphereProofs/M869.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M869`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n[数值指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/07-大数值证书任务.md)要求分别记录数据复算、Lean 证明和全域覆盖。"

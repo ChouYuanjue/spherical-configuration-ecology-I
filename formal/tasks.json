@@ -37045,6 +37045,7 @@
         "SphereTasks.Part8C"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "以三位异或编号构造数表，用共轭对求行和与平方和，核对上限边数及二阶矩。",
@@ -37081,7 +37082,7 @@
       "definitions": {
         "pairTable": "SphereTasks/Part8C.lean#L231"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM868 : M868",
       "numeric": null
     },
