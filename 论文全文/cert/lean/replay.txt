@@ -1,4 +1,4 @@
-Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
 PASS ScalarChecks 5
 PASS DesignReduction 8
 PASS VerifiedSeven 4

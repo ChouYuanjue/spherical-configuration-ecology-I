@@ -141,12 +141,14 @@ def plan(a):
 def receipt_index():
     """Only artifacts pinned by reviewed records on the trusted base."""
     index = {}
+    toolchain = read(F/'lean-toolchain').strip()
+    interface = load(F/'tasks.json')['version']
     records = load(BASE/'registry/accepted.json')
     reports = {BASE/r['evidence'] for r in records.values() if r['scope']=='merged'}
     reports.update((BASE/'audit/partitions').glob('*.json'))
     for file in sorted(reports) + sorted(ARCHIVES.glob('*.json')):
         r = load(file)
-        if not r.get('archive'):
+        if not r.get('archive') or r.get('toolchain') != toolchain or r.get('interface') != interface:
             continue
         check(r['passed'] and not r['incremental'] and sorted(r['axiomAllowlist']) == sorted(accept.ALLOW),
               'Unverified archive '+str(file))

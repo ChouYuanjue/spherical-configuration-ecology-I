@@ -13,15 +13,15 @@ def require(ok, label):
         raise SystemExit("Review needed: " + label)
 
 require(sha256(paper.read_bytes()).hexdigest() ==
-        "2219c68ccddb57f138fa91d98717f4c98a1315e19fe01760e43b64f4ecca4e67",
+        "36543e006b5fd3099817646aeed33147cf940fc914f8d37eeb4bed9952a541c6",
         "manuscript changed")
 # The recorded digests cover all definitions used by the public propositions.
 # Normalize CRLF/LF and the optional UTF-8 BOM. The proof files may evolve separately.
 for name, digest in {
     "SphereSpace.lean": "a20744c7e4c6166bd959fd6909b6a170c25e98cc2260d219eda468968ab7235e",
     "SphereStatements.lean": "655cc2adce21aa46106db0618ce838d8267df0b63cc34d2a3afd7aed0f23abfb",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "757a2e293e78d0b657a08066e9c327e242cfc6ad6d1cfb5239aaae32e5059dd3",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "lake-manifest.json": "9d7eda66a858931fe89985219ccc8f30392d515e418f2dc4c23851835c7b6bdb",
 }.items():
     require(sha256(read(here / name).encode("utf-8")).hexdigest() == digest,
             name + " changed since semantic review")

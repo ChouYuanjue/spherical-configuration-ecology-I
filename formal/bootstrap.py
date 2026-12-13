@@ -34,6 +34,7 @@ def main():
     files=list(HERE.glob('Sphere*.lean'))
     for group in ['SphereChecks','SphereProofs','SphereTasks','SphereWork','external']:
         files+=list((HERE/group).rglob('*.lean'))
+    files+=list((HERE.parent/'论文全文/cert/lean').glob('*.lean'))
     modules=sorted({mod for f in files for mod in re.findall(r'(?m)^[ \t]*(?:(?:public|meta|private|all)[ \t]+)*import[ \t]+(Mathlib[\w.]*)',f.read_text(encoding='utf-8-sig'))}|set(args.extra))
     check(all(re.fullmatch(r'Mathlib(?:\.[A-Za-z0-9_]+)*',m) for m in modules),'Invalid mathlib import')
     if not args.check:

@@ -26,8 +26,8 @@ def call(*args):
 
 ver = call("lean", "--version")
 print(ver, flush=True)
-if "version 4.35.0" not in ver:
-    raise SystemExit("These sources and logs use Lean 4.35.0")
+if "version 4.36.0" not in ver:
+    raise SystemExit("These sources and logs use Lean 4.36.0")
 for name in ["ScalarChecks", "DesignReduction", "VerifiedSeven",
              "MomentBounds", "TreeSoundness","PairedMoments","CutBound","Plane"]:
     actual = call("lean", name + ".lean")

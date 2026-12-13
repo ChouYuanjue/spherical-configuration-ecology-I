@@ -26,11 +26,11 @@
 
 ## 构建与验收
 
-需要 Git、Python 3.10 以上和可使用 `lean`、`lake` 的 [Lean 安装环境](https://lean-lang.org/install/)。本地与 GitHub Actions 统一使用 **Lean 4.35.0**，版本由 [lean-toolchain](formal/lean-toolchain) 固定。Mathlib 依赖由 [lake-manifest.json](formal/lake-manifest.json) 锁定。首次准备需要联网，正常使用不要求特定盘符、不更新锁文件。
+需要 Git、Python 3.10 以上和可使用 `lean`、`lake` 的 [Lean 安装环境](https://lean-lang.org/install/)。本地与 GitHub Actions 统一使用 **Lean 4.36.0**，版本由 [lean-toolchain](formal/lean-toolchain) 固定。Mathlib 依赖由 [lake-manifest.json](formal/lake-manifest.json) 锁定。首次准备需要联网，正常使用不要求特定盘符、不更新锁文件。
 
 ```sh
 cd formal
-lean --version  # 应显示 4.35.0
+lean --version  # 应显示 4.36.0
 python -X utf8 -B bootstrap.py
 python -X utf8 -B bootstrap.py --check
 python -X utf8 -B accept.py M885
@@ -38,7 +38,7 @@ cd ..
 python -X utf8 -B scripts/check_submission.py --ids M885
 ```
 
-Linux 下可用 `python3`。M885 是已有的独立验收示例。日常开发用 `formal/accept.py`，提交前从根目录执行 `scripts/check_submission.py`，后者默认使用空的项目编译缓存并写出 `logs/submission.json`。预置依赖只取当前工程导入的 mathlib 模块。新增导入后重跑 `bootstrap.py`。依赖版本不一致时请使用新的检出目录。
+Linux 下可用 `python3`。M885 是已有的独立验收示例。日常开发用 `formal/accept.py`，提交前从根目录执行 `scripts/check_submission.py`，后者默认使用空的项目编译缓存并写出 `logs/submission.json`。预置依赖只取当前工程导入的 mathlib 模块。新增导入后重跑 `bootstrap.py`。从旧版升级时，先在仓库根目录同步主分支，将 `formal/.lake` 和 `formal/.crowd-cache` 移到工程外备份，再按上面的命令准备依赖。旧版的编译产物不能用于 4.36.0 验收。
 
 ## 核验范围
 
@@ -47,6 +47,8 @@ Linux 下可用 `python3`。M885 是已有的独立验收示例。日常开发�
 - [主定理逐句对照](formal/02-主定理逐句对照.md) · [数学接口审计](audit/MathReview.md) · [基线与复核记录](audit/Release.md)
 - [形式化说明](formal/11-形式化说明与题面复核.md) · [推荐声明类型](formal/12-Lean声明索引.md) · [原文及数值附件](论文全文/cert/)
 - [管理与发布手册](MAINTAINERS.md) · [来源及授权范围](NOTICE.md) · [CC BY-NC 4.0](LICENSE)
+
+论文附录的 8 份小型 Lean 检查使用同一套依赖。完成上述准备后，可在仓库根目录单独执行 `python -X utf8 -B 论文全文/cert/lean/check_lean.py formal/.lake/packages`。
 
 ### GitHub Actions 如何验收
 

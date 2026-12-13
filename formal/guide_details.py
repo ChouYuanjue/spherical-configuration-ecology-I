@@ -5,7 +5,7 @@ from make_tasks import ROOT, SOURCES, check, read, put
 from check_guide_refs import candidates, probe
 
 ORIGINAL='七点与八点球面完全单调能量的全局实现与几何分类.md'
-HASH='2219c68ccddb57f138fa91d98717f4c98a1315e19fe01760e43b64f4ecca4e67'
+HASH='36543e006b5fd3099817646aeed33147cf940fc914f8d37eeb4bed9952a541c6'
 API='12-Lean声明索引.md'
 GROUPS=('1289','15','34','678','Coding')
 

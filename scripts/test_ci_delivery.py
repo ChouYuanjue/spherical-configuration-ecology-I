@@ -36,6 +36,10 @@ class Routing(unittest.TestCase):
         with self.assertRaises(SystemExit):
             ci.verify_record('M146',row,report,{ci.proof('M146')})
 
+    def test_ignore_previous_toolchain(self):
+        with patch.object(ci, 'read', side_effect=lambda p: 'unrelated-version' if p.name == 'lean-toolchain' else p.read_text(encoding='utf8')):
+            self.assertEqual(ci.receipt_index(), {})
+
     def test_missing_archive(self):
         with patch.object(ci,'receipt_index',return_value={}):
             with self.assertRaisesRegex(SystemExit,'M881'):
