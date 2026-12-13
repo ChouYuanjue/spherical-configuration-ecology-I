@@ -3889,6 +3889,7 @@
         "SphereTasks.Part1TamBase"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -3929,7 +3930,7 @@
       "definitions": {
         "Attain": "SphereTasks/Part1TamBase.lean#L20"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM151 (hM150 : M150) : M151",
       "numeric": null
     },
@@ -7063,6 +7064,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -7125,7 +7127,7 @@
         "sevenPattern": "SphereTasks/Part1TamCases.lean#L12",
         "optSeven": "SphereTasks/Part5.lean#L210"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM190 (hM517 : M517) : M190",
       "numeric": null
     },
@@ -7158,6 +7160,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -7221,7 +7224,7 @@
         "Configuration": "SphereStatements.lean#L17",
         "sevenPattern": "SphereTasks/Part1TamCases.lean#L12"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM191 (hM517 : M517) (hM153 : M153) : M191",
       "numeric": null
     },
@@ -7252,6 +7255,7 @@
         "SphereTasks.Part1TamCases"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "codingSections": [
@@ -7310,7 +7314,7 @@
       "definitions": {
         "ReadCycle": "SphereTasks/Part1TamBase.lean#L38"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM192 (hM153 : M153) : M192",
       "numeric": null
     },
@@ -21244,6 +21248,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "将零和三角形上的三次极小化化为固定平方和后比较两个径向端点。",
@@ -21280,7 +21285,7 @@
       "definitions": {
         "Vec": "SphereTasks/Part1B.lean#L94"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM525 : M525",
       "numeric": null
     },
@@ -26527,6 +26532,7 @@
         "SphereTasks.Part5B"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "将八点编码的交替标号换成两层编号，按循环步距核验全部内积和接触值。",
@@ -26573,7 +26579,7 @@
         "antiprism": "SphereTasks/Common.lean#L68",
         "eightStepValue": "SphereTasks/Part5B.lean#L29"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM589 : M589",
       "numeric": null
     },
@@ -37278,6 +37284,7 @@
         "SphereTasks.Part8C"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "由两个代数高度验证八点参照的边表和框架谱，再按有序边证明中心化项抵消。",
@@ -37321,7 +37328,7 @@
         "cTriangles": "SphereTasks/Part8C.lean#L266",
         "cCentered": "SphereTasks/Part8C.lean#L258"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM871 : M871",
       "numeric": null
     },

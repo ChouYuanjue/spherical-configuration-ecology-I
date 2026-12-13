@@ -1,0 +1,63 @@
+{
+  "started": "2026-12-13T09:26:14.331663+00:00",
+  "passed": true,
+  "incremental": false,
+  "interface": "f8ce42c86831b44abee0693f5d56cc02a50d804ab9849ea0c594b96677a5f699",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "sha256": {
+    "formal/SphereProofs/M151.lean": "4326d908650b2998012d3a03707d673c38487213417b78d353332fde448afbb1",
+    "formal/SphereProofs/M190.lean": "79823adcd9751952678a21f48747056cafc183c04b85c06bba59f30a2eb3ff04",
+    "formal/SphereProofs/M191.lean": "4a65d51274f2b75d5eea6bb796e3b491b9e7b8c1ad4d9101560e7da84d56e492",
+    "formal/SphereProofs/M192.lean": "850b89d2340811c395c0e96c1c35cebb7574f638b9800a8701d76f4338aaa322",
+    "formal/SphereProofs/M525.lean": "5da6e79eea58ff0d250305615cac81b4302b0e341495a8e70d2988ae31b5a9e0",
+    "formal/SphereProofs/M589.lean": "054af798ff798d5d39f6732fdb212c5547598d4ca21851441a372ee7b9cb3e3d"
+  },
+  "base": "0a4af7393e91afc902ee066831393cb9304de798",
+  "candidate": "9aebb64cd91dabf29a0b3b642a54ef797cd46299",
+  "tasks": [
+    "M151",
+    "M190",
+    "M191",
+    "M192",
+    "M525",
+    "M589"
+  ],
+  "parts": [],
+  "head": "543864213afbcf12a3b1057beacde8d2e8c038d5",
+  "archive": {
+    "name": "lean-modules-49092523627-1",
+    "modules": {
+      "formal/SphereProofs/M151.lean": {
+        ".olean": "b356d1f4f552cd02d5b0d1d0ac567dd00334ba94e7a2a92bfc8f3b3767293bcb",
+        ".sha256": "3246bef8177c015932c229c3b917054eed1a1aad475e18f24f110ed541dff354"
+      },
+      "formal/SphereProofs/M190.lean": {
+        ".olean": "94a6427ee6d42b98bcfa58f7839a95b9bc1c9e8f97b89a690226835c71c7e6c6",
+        ".sha256": "5de69d791cafe06b74f5d56bdf1e12fca8040f692048263252daeec69d2f1da0"
+      },
+      "formal/SphereProofs/M191.lean": {
+        ".olean": "f3d471c3c56aaa7cb33ef126305c6bdfa168d5df430f79e7b1f3bf07e839050c",
+        ".sha256": "dc23e7dd64156a766a3593bd25609fb4c6ae2ed78b110fe3418c118754603383"
+      },
+      "formal/SphereProofs/M192.lean": {
+        ".olean": "9085d5c38458128a2869e8371ef0810627b027fb94aa94d40493ebc724dc5dcb",
+        ".sha256": "75db6c662e2c31af73c05e87b49a4f6a846a2fe32dcd8e5443bdea9da110017d"
+      },
+      "formal/SphereProofs/M525.lean": {
+        ".olean": "3eb8f1c21ea3b80cb958a3f908f50817be8d8a8d46ddd1e81db4c17aa5a59995",
+        ".sha256": "7d7640bdf792528522f3da2175b72532dcc945342e2214932aa538a0ab6b433a"
+      },
+      "formal/SphereProofs/M589.lean": {
+        ".olean": "58b4502147c9984e7dfed70754b7f2636e99b50dea54549058fbc9be6f3e78f3",
+        ".sha256": "71d301b5daa82b138cb41c800fb930d528bb21c564df268202a74c4ecffd9f04"
+      }
+    }
+  },
+  "axiomAllowlist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "elapsedSeconds": 25.73,
+  "maxChildKiB": 3649144
+}
