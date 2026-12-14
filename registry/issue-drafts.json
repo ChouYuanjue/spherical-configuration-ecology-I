@@ -5,16 +5,6 @@
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M103.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n补证一般构型扣除整体转动后的维数上界，并涵盖不能选满秩坐标架的构型。\n\n任取一对不平行的点，把第一点归到北极并把第二点的水平投影归到固定经线。这两个点只余一个参数，其余每点取两个球面坐标。由有限种标号和可数个避开坐标奇点的紧参数片覆盖，结合 shape_dist_le_iff 的距离界和 Lipschitz 像的维数上界。三点以上的互异条件保证存在所选点对。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM103 : M103\n```\n\n请交付 `formal/SphereProofs/M103.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M103`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
-    "id": "M104",
-    "title": "[M104] 单反射点群的固定点和唯一镜面",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M104.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n由单反射群的唯一非恒等元，读出镜面上的单点轨道以及垂直反射不可能共存。\n\n把标准竖直反射共轭回给定构型，求法向量。将轨道大小为一与在给定镜面内逐点等同，用每个点的代表索引唯一性计算固定点数。若又有垂直反射，其在第一法向量和第二法向量上的作用都可显式计算，因而不同于原反射和恒等映射，得到矛盾。\n\n直接输入为 M102。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM104 (hM102 : M102) : M104\n```\n\n请交付 `formal/SphereProofs/M104.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M104`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M105",
-    "title": "[M105] 八点的半转与完整群判别",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M105.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n逐个检查八点五种已实现群的半转，并由完整群确定两垂直镜面的轨道行。\n\n在五种标准群中显式选取半转，将轴变换回来。区分同阶的 D₂ 和 C₂ᵥ 时比较保向性或反射的有无，其余群用元素数或元素阶区分。另需证明三维半转不可能为恒等。推出完整群恰为 C₂ᵥ 时，给定五行析取必选择四二二这一行。不得假设八点无平凡群。\n\n直接输入为 M102。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM105 (hM102 : M102) : M105\n```\n\n请交付 `formal/SphereProofs/M105.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M105`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
     "id": "M106",
     "title": "[M106] 五边形双锥的孤立性",
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M106.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n补足五边形双锥行中极点和赤道轨道被群作用唯一确定的论证。\n\n固定五重轴，分析两点轨道和五点轨道在五重转动下的周期。两点只能为轴两端，五点形成同一纬线的正五边形，水平反射迫使高度为零。用绕轴转动消去相位，得每个这样的构型都与 bipyramid 全等。由单点集的维数和相对拓扑给出该行上界及孤立性，出现性另证。\n\n直接输入为 M102。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM106 (hM102 : M102) : M106\n```\n\n请交付 `formal/SphereProofs/M106.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M106`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
@@ -263,11 +253,6 @@
     "id": "M315",
     "title": "[M315] 半转或单固定点镜像下的三阶矩范围",
     "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M315.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n比较高度圆上的乘积极值，辨认半转分支的最低全等类。\n\n质心与平方和把高度限制在平面圆上，按相差三分之一周的三个余弦给出参数，显式求高度乘积的两端。证明三阶矩二次式在这段区间严格增加，认出下端两高度重合的构型，使用双角三角形唯一性恢复全等类。单固定点镜像用互补变换转回半转，只转移区间，不混淆两端等号。\n\n直接输入为 M311、M313、M314、M303、M320。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM315 (hM311 : M311) (hM313 : M313) (hM314 : M314) (hM303 : M303) (hM320 : M320) : M315\n```\n\n请交付 `formal/SphereProofs/M315.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M315`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M316",
-    "title": "[M316] 非手性七点设计的镜面",
-    "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M316.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n以奇循环的长度取反向对称的幂，确定镜面的固定点数。\n\n反向正交对称在七个标号上的置换必有奇长度循环。取对应奇数次幂仍反向，且固定一个球面点，限制到其垂直平面就是反射。固定点数为奇数，若仅一对在面外，法向二阶矩至多为二，若全部固定则为零。排除这两种可能后，余下的两个固定点数分别交给不同的矩估计。\n\n直接输入为 M303。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM316 (hM303 : M303) : M316\n```\n\n请交付 `formal/SphereProofs/M316.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M316`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
     "id": "M317",
@@ -975,11 +960,6 @@
     "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M595.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n补充证明正幂律的全局取等要求全等，将同一个置换传回几何商。\n\n以全局比较为输入。能量相等时先获得全局最低性，再核对文献中等号条件对点集的约束和刚性。以同一个标号验证所有内积，再用 Gram 判据转回全等类。不允许从族内的高度唯一性直接推出全空间的构型唯一性。\n\n直接输入为 M594、M101。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM595 (hM594 : M594) (hM101 : M101) : M595\n```\n\n请交付 `formal/SphereProofs/M595.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M595`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n请与同组协调[外部结果的接入](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/EXTERNAL.md)。"
   },
   {
-    "id": "M604",
-    "title": "[M604] 最小内积的五个中间闭区间",
-    "body": "**主线 · Lean 大数值证书**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M604.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n选最小边划分两组，按三角形类型分摊边项并验证五个中间闭区间。\n\n原证书位于 cert/seven/riesz 目录的五份 cert_slab_*.json 与 proof.py。交付最小内积介于负百分之九十九和负十分之九之间的严格下界。区间两端均包括，最小边存在并列时任选一条作为第一组。其余五点在结论中没有预先指定的位置，也不假设任何对称。\n\n直接输入为 M601。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM604 (hM601 : M601) : M604\n```\n\n请交付 `formal/SphereProofs/M604.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M604`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n[数值指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/07-大数值证书任务.md)要求分别记录数据复算、Lean 证明和全域覆盖。"
-  },
-  {
     "id": "M605",
     "title": "[M605] 近对跖区间的下界及等号约束",
     "body": "**主线 · Lean 大数值证书**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M605.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n在近对跖区间分解三种单边余量，确定等号强迫的内积关系。\n\n原证书位于 cert/seven/riesz/cert_cap_riesz2_D12.json 及 proof.py。交付最小内积位于负一至负百分之九十九闭区间时的非严格能量界和取等的全部边条件。等号应强制一对对跖点、跨组正交、其余边取正五边形两种内积。不可把第一组原本就对跖作为假设。\n\n直接输入为 M601。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM605 (hM601 : M601) : M605\n```\n\n请交付 `formal/SphereProofs/M605.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M605`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n[数值指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/07-大数值证书任务.md)要求分别记录数据复算、Lean 证明和全域覆盖。"
@@ -1083,11 +1063,6 @@
     "id": "M629",
     "title": "[M629] 有非平凡对称的低能构型化归为两类",
     "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M629.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n按对称元素素数阶分类，对单固定点反射在配对闭域重新取最低者，归并为两类。\n\n由大圆角距界和忠实有限群作用选素数阶元素。三重轴通过两三角环相位比较转为三固定点反射。若反射只固定一点，固定它和标号配对后在闭空间中取最低者，利用试验阈值排除碰撞，通过受限驻定和参照比较得到第二镜面及半转。结论允许更换竞争者，但不能增加其指定势能量。\n\n直接输入为 M628、M716、M444、M320、M401。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM629 (hM628 : M628) (hM716 : M716) (hM444 : M444) (hM320 : M320) (hM401 : M401) : M629\n```\n\n请交付 `formal/SphereProofs/M629.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M629`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M630",
-    "title": "[M630] 半转构型的三条投影直线与能量界",
-    "body": "**全文补充 · Lean 大数值证书**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M630.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n将三条投影直线的 Gram 条件转成平方损失界，在三个高度盒上排除半转。\n\n原证书位于 cert/seven/halfturn.cpp 与 witness.py。对最大内积不超过七点阈值的所有七点半转构型，只用两倍的半指数势交付严格大于预算的结论。半转轴、其他额外对称和标号均不预设，内积上界允许等号。阈值以原文精确有理数计，不能用较小的试验构型上界取代。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM630 : M630\n```\n\n请交付 `formal/SphereProofs/M630.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M630`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n[数值指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/07-大数值证书任务.md)要求分别记录数据复算、Lean 证明和全域覆盖。"
   },
   {
     "id": "M631",
@@ -1238,11 +1213,6 @@
     "id": "M724",
     "title": "[M724] 四固定点产生互补的垂直镜面",
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M724.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n合并全部覆盖输出，由驻点消角或同高能量矛盾，强制存在固定集互补的垂直反射。\n\n将任意给定反射变为标准坐标下的镜面，保存无互补垂直镜面的反证假设。对全域覆盖三种结果分别调用驻点判据、幂和比较或立方体邻域引理。进入驻点区域时核对三个角为零恰使两对镜像点全在第二镜面内，其余各点均被移动。最后用原坐标变换的逆变换恢复单位法向。\n\n直接输入为 M719、M720、M721、M722、M723。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM724 (hM719 : M719) (hM720 : M720) (hM721 : M721) (hM722 : M722) (hM723 : M723) : M724\n```\n\n请交付 `formal/SphereProofs/M724.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M724`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M725",
-    "title": "[M725] 互补固定点的子群轨道",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M725.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n由正交法向使两反射交换，逐点证明另一反射无固定地配对并数出四个二点轨道。\n\n先对任意一对具有互补固定点集的垂直镜面，用两法向正交证明反射交换。逐点证明恰有一个反射固定该点，另一反射将它送到同属原固定集合的另一点，得到四个二点轨道。本题对任意构型给出逐点交换性质，供下一题对指定镜面选取见证时使用，完整群可以严格更大。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM725 : M725\n```\n\n请交付 `formal/SphereProofs/M725.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M725`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
     "id": "M727",

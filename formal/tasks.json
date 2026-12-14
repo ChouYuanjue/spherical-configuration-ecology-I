@@ -804,6 +804,7 @@
         "SphereTasks.Part1A"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "由单反射群的唯一非恒等元，读出镜面上的单点轨道以及垂直反射不可能共存。",
@@ -856,7 +857,7 @@
       "definitions": {
         "SingleMirrorGeometry": "SphereStatements.lean#L271"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM104 (hM102 : M102) : M104",
       "numeric": null
     },
@@ -888,6 +889,7 @@
         "SphereTasks.Part1A"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "逐个检查八点五种已实现群的半转，并由完整群确定两垂直镜面的轨道行。",
@@ -940,7 +942,7 @@
       "definitions": {
         "EightGeometry": "SphereStatements.lean#L276"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM105 (hM102 : M102) : M105",
       "numeric": null
     },
@@ -10880,6 +10882,7 @@
         "SphereTasks.Part3"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "以奇循环的长度取反向对称的幂，确定镜面的固定点数。",
@@ -10921,7 +10924,7 @@
         "Mirror": "SphereStatements.lean#L121",
         "fixed": "SphereStatements.lean#L124"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM316 (hM303 : M303) : M316",
       "numeric": null
     },
@@ -27393,6 +27396,7 @@
         "SphereTasks.Part6"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "选最小边划分两组，按三角形类型分摊边项并验证五个中间闭区间。",
@@ -27450,7 +27454,7 @@
         "dot": "SphereStatements.lean#L33",
         "rieszTwo": "SphereTasks/Part6.lean#L9"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM604 (hM601 : M601) : M604",
       "numeric": {
         "group": "seven",
@@ -29555,6 +29559,7 @@
         "SphereTasks.Part6"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "将三条投影直线的 Gram 条件转成平方损失界，在三个高度盒上排除半转。",
@@ -29599,7 +29604,7 @@
         "dot": "SphereStatements.lean#L33",
         "softSeven": "SphereTasks/Part6.lean#L299"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM630 : M630",
       "numeric": {
         "group": "seven",
@@ -29685,7 +29690,7 @@
         "dot": "SphereStatements.lean#L33",
         "softSeven": "SphereTasks/Part6.lean#L299"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM631 : M631",
       "numeric": {
         "group": "seven",
@@ -32388,6 +32393,7 @@
         "SphereTasks.Part7"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 10.9"
       ],
@@ -32443,7 +32449,7 @@
         "OrbitSizes": "SphereStatements.lean#L57",
         "reflection": "SphereStatements.lean#L118"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM725 : M725",
       "numeric": null
     },
@@ -34496,7 +34502,7 @@
         "truncSq": "SphereTasks/Part8AB.lean#L137",
         "designArc": "SphereTasks/Part8AB.lean#L128"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM813 (hM811 : M811) : M813",
       "numeric": {
         "group": "restrictions",
@@ -37741,7 +37747,7 @@
       "definitions": {
         "cCertificate": "SphereTasks/Part8C.lean#L280"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM875 (hM871 : M871) (hM872 : M872) (hM873 : M873) : M875",
       "numeric": {
         "group": "extra",
