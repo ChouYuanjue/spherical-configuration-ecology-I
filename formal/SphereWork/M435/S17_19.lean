@@ -1,0 +1,25 @@
+import SphereWork.M435.C17
+
+namespace Sphere.Work.M435.S17_19
+
+open Sphere Sphere.Tasks Sphere.Work.M435 C17
+
+def tree : BTree := (.splitR 3221225472 (.pass0 318767104 2147483648) (.pass0 318767104 3221225472))
+
+theorem ok : treeCheck A_iv B_iv h_iv B_iv_cs dB_iv_cs Rb_iv_cs dRb_iv_cs s_iv thr tree 0 2147483648 2147483648 4294967296 0 2147483648 = true := by
+  decide +kernel
+
+theorem cover (hR_nn : ∀ t : ℝ, -1 ≤ t → 0 ≤ Rfn t)
+    {q r x : ℝ}
+    (hq : (0 : ℝ) ≤ D_nat * q ∧ D_nat * q ≤ 2147483648)
+    (hr : (2147483648 : ℝ) ≤ D_nat * r ∧ D_nat * r ≤ 4294967296)
+    (hx : (0 : ℝ) ≤ D_nat * x ∧ D_nat * x ≤ 2147483648)
+    (hqr : q ≤ r) :
+    (remSum8 kVal (-39 / 50) (13 / 50) - Rfn (-1)) / 6 <
+      (Rfn (Real.sqrt q) + Rfn (-Real.sqrt q) + (Rfn (Real.sqrt r) + Rfn (-Real.sqrt r))) / 2 +
+        Rfn (max (13 / 50) (gapBase q r x - Real.sqrt (q * r))) + antiSlope jVal / 1000 * (x - 1 / 3) :=
+  tree_covers hR_nn hR_eq hB_eq hge2B hdB_rel hRb_eq hge2R hdRb_nn hdRb_rel
+    hA hB hh hB_cs hdB_cs hRb_cs hdRb_cs hs hlhs_le tree 0 2147483648 2147483648 4294967296 0 2147483648 q r x
+    hq hr hx hqr ok
+
+end Sphere.Work.M435.S17_19
