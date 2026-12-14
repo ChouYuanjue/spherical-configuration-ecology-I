@@ -1,0 +1,25 @@
+import SphereWork.M438.C06
+
+namespace Sphere.Work.M438.S06_00
+
+open Sphere.Tasks Sphere.Work.M438 Sphere.Work.M438.C06
+
+def tree : BTree := (.splitX 160000 (.splitQ 161632 (.splitR 161632 .leaf (.splitX 80000 .leaf (.splitQ 81904 .leaf .leaf))) (.splitR 161632 (.splitX 80000 .leaf (.splitQ 241360 .leaf (.splitR 81904 .leaf .leaf))) .leaf)) (.splitQ 161632 (.splitR 161632 (.splitX 240000 (.splitQ 81904 .leaf (.splitR 81904 .leaf (.splitX 200000 .leaf .leaf))) (.splitQ 81904 .leaf (.splitR 81904 .leaf (.splitX 280000 (.splitQ 121768 .leaf (.splitR 121768 .leaf .leaf)) .leaf)))) (.splitX 240000 (.splitQ 81904 .leaf (.splitR 241360 (.splitX 200000 .leaf .leaf) (.splitX 200000 .leaf .leaf))) (.splitQ 81904 .leaf (.splitR 241360 (.splitX 280000 (.splitQ 121768 .leaf (.splitR 201496 (.splitX 260000 .leaf .leaf) (.splitX 260000 .leaf .leaf))) (.splitQ 121768 .leaf (.splitR 201496 (.splitX 300000 (.splitQ 141700 .leaf .leaf) .leaf) (.splitX 300000 (.splitQ 141700 .leaf .leaf) .leaf)))) (.splitX 280000 (.splitQ 121768 .leaf (.splitR 281224 .leaf .leaf)) (.splitQ 121768 .leaf (.splitR 281224 (.splitX 300000 .leaf .leaf) (.splitX 300000 .leaf .leaf)))))))) (.splitR 161632 (.splitX 240000 (.splitQ 241360 (.splitR 81904 .leaf (.splitX 200000 .leaf .leaf)) (.splitR 81904 .leaf (.splitX 200000 .leaf .leaf))) (.splitQ 241360 (.splitR 81904 .leaf (.splitX 280000 (.splitQ 201496 (.splitR 121768 .leaf (.splitX 260000 .leaf .leaf)) (.splitR 121768 .leaf (.splitX 260000 .leaf .leaf))) (.splitQ 201496 (.splitR 121768 .leaf (.splitX 300000 (.splitQ 181564 .leaf .leaf) .leaf)) (.splitR 121768 .leaf (.splitX 300000 (.splitQ 221428 .leaf .leaf) .leaf))))) (.splitR 81904 .leaf (.splitX 280000 (.splitQ 281224 (.splitR 121768 .leaf .leaf) (.splitR 121768 .leaf .leaf)) (.splitQ 281224 (.splitR 121768 .leaf (.splitX 300000 .leaf .leaf)) (.splitR 121768 .leaf (.splitX 300000 .leaf .leaf))))))) (.splitX 240000 (.splitQ 241360 (.splitR 241360 .leaf .leaf) .leaf) (.splitQ 241360 (.splitR 241360 (.splitX 280000 (.splitQ 201496 (.splitR 201496 (.splitX 260000 .leaf (.splitQ 181564 .leaf .leaf)) (.splitX 260000 .leaf .leaf)) (.splitR 201496 (.splitX 260000 .leaf .leaf) .leaf)) (.splitQ 201496 (.splitR 201496 (.splitX 300000 (.splitQ 181564 (.splitR 181564 .leaf .leaf) (.splitR 181564 .leaf .leaf)) (.splitQ 181564 (.splitR 181564 .leaf .leaf) (.splitR 181564 .leaf (.splitX 310000 .leaf .leaf)))) (.splitX 300000 (.splitQ 181564 .leaf (.splitR 221428 .leaf .leaf)) (.splitQ 181564 (.splitR 221428 (.splitX 310000 .leaf .leaf) (.splitX 310000 .leaf .leaf)) (.splitR 221428 (.splitX 310000 .leaf .leaf) (.splitX 310000 .leaf .leaf))))) (.splitR 201496 (.splitX 300000 (.splitQ 221428 (.splitR 181564 .leaf .leaf) (.splitR 181564 .leaf .leaf)) (.splitQ 221428 (.splitR 181564 (.splitX 310000 .leaf .leaf) (.splitX 310000 .leaf .leaf)) (.splitR 181564 (.splitX 310000 .leaf .leaf) (.splitX 310000 .leaf .leaf)))) (.splitX 300000 (.splitQ 221428 .leaf .leaf) (.splitQ 221428 (.splitR 221428 (.splitX 310000 .leaf .leaf) (.splitX 310000 .leaf .leaf)) (.splitR 221428 (.splitX 310000 .leaf .leaf) (.splitX 310000 .leaf .leaf))))))) (.splitX 280000 (.splitQ 201496 (.splitR 281224 .leaf .leaf) .leaf) (.splitQ 201496 (.splitR 281224 (.splitX 300000 (.splitQ 181564 .leaf .leaf) (.splitQ 181564 .leaf (.splitR 261292 (.splitX 310000 .leaf .leaf) .leaf))) (.splitX 300000 .leaf (.splitQ 181564 .leaf .leaf))) (.splitR 281224 (.splitX 300000 .leaf (.splitQ 221428 (.splitR 261292 (.splitX 310000 .leaf .leaf) .leaf) .leaf)) (.splitX 300000 .leaf .leaf))))) (.splitR 241360 (.splitX 280000 (.splitQ 281224 (.splitR 201496 .leaf .leaf) .leaf) (.splitQ 281224 (.splitR 201496 (.splitX 300000 (.splitQ 261292 .leaf .leaf) (.splitQ 261292 (.splitR 181564 .leaf (.splitX 310000 .leaf .leaf)) (.splitR 181564 .leaf .leaf))) (.splitX 300000 .leaf (.splitQ 261292 (.splitR 221428 (.splitX 310000 .leaf .leaf) .leaf) (.splitR 221428 .leaf .leaf)))) (.splitR 201496 (.splitX 300000 .leaf (.splitQ 301156 (.splitR 181564 .leaf .leaf) .leaf)) (.splitX 300000 .leaf .leaf)))) (.splitX 280000 .leaf (.splitQ 281224 (.splitR 281224 (.splitX 300000 .leaf .leaf) .leaf) .leaf))))))))
+
+theorem ok : treeCheck A_iv B_iv h_iv s_iv thr false tree 2176 321088 2176 321088 0 320000 = true := by
+  decide +kernel
+
+theorem cover (hR_nn : ∀ t : ℝ, -1 ≤ t → 0 ≤ remPower 6 (3 / 4) (aQ : ℝ) (bQ : ℝ) t)
+    (q r x : ℝ)
+    (hq : (2176 : ℝ) ≤ D_nat * q ∧ D_nat * q ≤ 321088)
+    (hr : (2176 : ℝ) ≤ D_nat * r ∧ D_nat * r ≤ 321088)
+    (hx : (0 : ℝ) ≤ D_nat * x ∧ D_nat * x ≤ 320000) :
+    remSum8 6 (aQ : ℝ) (bQ : ℝ) / 4 <
+      (remPower 6 (3 / 4) (aQ : ℝ) (bQ : ℝ) (1 - 2 * q) +
+       remPower 6 (3 / 4) (aQ : ℝ) (bQ : ℝ) (1 - 2 * r)) / 2 +
+      2 * remPower 6 (3 / 4) (aQ : ℝ) (bQ : ℝ) (gapBase q r x + Real.sqrt (q * r)) +
+      2 * remPower 6 (3 / 4) (aQ : ℝ) (bQ : ℝ) (gapBase q r x - Real.sqrt (q * r)) +
+      (sQ : ℝ) * (x - 1 / 2) :=
+  tree_covers hR_nn hR_eq hA hB hh hs thr_le tree 2176 321088 2176 321088 0 320000 q r x hq hr hx ok
+
+end Sphere.Work.M438.S06_00
