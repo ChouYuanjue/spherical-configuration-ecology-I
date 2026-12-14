@@ -34427,7 +34427,7 @@
         "truncSq": "SphereTasks/Part8AB.lean#L137",
         "designArc": "SphereTasks/Part8AB.lean#L128"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM812 (hM811 : M811) : M812",
       "numeric": {
         "group": "restrictions",
@@ -34462,6 +34462,7 @@
         "SphereTasks.Part8AB"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "在其余参数区间固定边的上下界，按阈值分段验证有限个二次式的下界。",
@@ -34504,7 +34505,7 @@
         "truncSq": "SphereTasks/Part8AB.lean#L137",
         "designArc": "SphereTasks/Part8AB.lean#L128"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM813 (hM811 : M811) : M813",
       "numeric": {
         "group": "restrictions",
