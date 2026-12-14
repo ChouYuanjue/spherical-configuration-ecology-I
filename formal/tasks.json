@@ -27489,6 +27489,7 @@
         "SphereTasks.Part6"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "在近对跖区间分解三种单边余量，确定等号强迫的内积关系。",
@@ -27539,7 +27540,7 @@
         "rieszTwo": "SphereTasks/Part6.lean#L9",
         "pentEqualities": "SphereTasks/Part6.lean#L54"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM605 (hM601 : M601) : M605",
       "numeric": {
         "group": "seven",

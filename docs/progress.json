@@ -8800,21 +8800,26 @@
       "kind": "Lean 大数值证书",
       "coding": false,
       "external": false,
-      "state": "已认领",
+      "state": "已验收",
       "issue": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/244",
-      "claim": {
-        "owner": "qq290637843",
-        "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/244#issuecomment-7681619350",
-        "scope": "全题"
-      },
+      "claim": {},
       "inputs": [
         "M601"
       ],
       "users": [
         "M606"
       ],
-      "review": {},
-      "card": "formal/任务卡/M605.md"
+      "review": {
+        "scope": "merged",
+        "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/565",
+        "reviewer": "Phat-137",
+        "commit": "cc9edc7849657e5971dc66c0e80586c04790942f",
+        "evidence": "audit/reports/cc9edc7849657e5971dc66c0e80586c04790942f.json",
+        "digest": "d48fc8ce52ecfb26499a6004951318bc24d8c1951ce9768dcbb005154cc12695",
+        "author": "qq290637843"
+      },
+      "card": "formal/任务卡/M605.md",
+      "lines": 16
     },
     {
       "id": "M606",
