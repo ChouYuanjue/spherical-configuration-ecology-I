@@ -27,6 +27,8 @@ for k in big:
         groups[k] = files+[k+'Meta',k]
 
 def restore():
+    if part == "shared":
+        return
     for group, modules in groups.items():
         if group != 'shared' and part != 'final':
             continue
@@ -69,4 +71,3 @@ else:
             dest = target/part/rel
             dest.parent.mkdir(exist_ok=True,parents=True)
             shutil.copyfile(b.CACHE/rel,dest)
-
