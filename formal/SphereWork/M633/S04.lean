@@ -1,0 +1,20 @@
+import SphereWork.M633.TreeCore
+
+namespace Sphere.Work.M633
+
+def tree_S04 : CTree := (CTree.split 1 (CTree.split 2 CTree.geom (CTree.split 0 CTree.geom (CTree.split 1 CTree.geom (CTree.split 2 CTree.geom (CTree.hess (CTree.split 0 (CTree.split 2 CTree.geom (CTree.split 1 CTree.geom (CTree.split 0 (CTree.leaf 1839 0 0) (CTree.leaf 1227 0 0)))) (CTree.split 2 (CTree.split 1 CTree.geom (CTree.split 0 (CTree.split 2 CTree.geom (CTree.leaf 1665 0 0)) (CTree.split 2 (CTree.leaf 1752 0 0) (CTree.leaf 0 0 0)))) (CTree.hess (CTree.split 1 (CTree.leaf 1685 0 0) (CTree.leaf 486 0 0)))))))))) (CTree.split 2 (CTree.split 0 CTree.geom (CTree.split 1 (CTree.split 2 CTree.ord CTree.geom) CTree.ord)) (CTree.split 0 (CTree.split 1 (CTree.split 2 CTree.geom (CTree.hess (CTree.split 0 (CTree.split 2 CTree.geom (CTree.split 1 CTree.geom (CTree.leaf 1065 0 0))) (CTree.split 2 (CTree.split 1 CTree.geom (CTree.split 0 CTree.geom (CTree.leaf 0 0 0))) (CTree.split 1 (CTree.split 0 CTree.geom (CTree.leaf 0 0 0)) (CTree.split 0 (CTree.leaf 0 0 0) (CTree.leaf 0 0 0))))))) (CTree.hess (CTree.split 2 (CTree.split 0 (CTree.split 1 CTree.geom CTree.ord) (CTree.split 1 (CTree.split 2 CTree.ord (CTree.split 1 (CTree.leaf 0 0 3734) CTree.ord)) CTree.ord)) (CTree.split 0 (CTree.split 2 (CTree.split 1 (CTree.split 0 CTree.geom (CTree.leaf 0 0 0)) (CTree.leaf 0 0 1016)) (CTree.split 1 (CTree.split 0 (CTree.leaf 0 0 0) (CTree.leaf 0 0 0)) (CTree.split 0 (CTree.leaf 0 0 0) (CTree.leaf 0 0 0)))) (CTree.split 2 (CTree.split 1 (CTree.split 0 (CTree.leaf 0 0 0) (CTree.leaf 0 0 0)) (CTree.split 0 (CTree.leaf 0 0 0) (CTree.leaf 0 0 0))) (CTree.split 1 (CTree.split 0 (CTree.leaf 0 0 0) (CTree.leaf 0 0 0)) (CTree.split 0 (CTree.leaf 0 0 0) (CTree.leaf 0 0 0)))))))) (CTree.split 1 (CTree.split 2 (CTree.hess (CTree.split 0 (CTree.split 1 CTree.geom (CTree.split 2 CTree.geom (CTree.split 0 (CTree.leaf 1856 0 0) (CTree.split 1 (CTree.leaf 1588 0 0) (CTree.leaf 0 0 0))))) (CTree.split 1 (CTree.split 2 CTree.geom (CTree.split 0 (CTree.split 2 CTree.geom (CTree.leaf 1678 0 0)) (CTree.split 2 (CTree.leaf 1764 0 0) (CTree.leaf 1105 0 0)))) (CTree.split 2 (CTree.split 1 (CTree.split 0 CTree.geom (CTree.leaf 0 0 3456)) CTree.ord) (CTree.split 0 (CTree.split 1 (CTree.leaf 0 0 0) (CTree.leaf 0 0 0)) (CTree.split 1 (CTree.leaf 0 0 0) (CTree.leaf 0 0 0))))))) (CTree.hess (CTree.split 0 (CTree.split 2 (CTree.split 1 (CTree.split 0 (CTree.leaf 1852 0 0) (CTree.leaf 1241 0 0)) (CTree.split 0 (CTree.leaf 0 0 0) (CTree.leaf 0 0 0))) (CTree.split 1 (CTree.split 0 (CTree.leaf 0 0 0) (CTree.leaf 0 0 0)) (CTree.leaf 0 0 0))) (CTree.split 2 (CTree.split 1 (CTree.split 0 (CTree.leaf 0 0 0) (CTree.leaf 0 0 0)) (CTree.split 0 (CTree.leaf 0 0 0) (CTree.leaf 0 0 0))) (CTree.split 1 (CTree.split 0 (CTree.leaf 0 0 0) (CTree.leaf 0 0 0)) (CTree.split 0 (CTree.leaf 0 0 0) (CTree.leaf 0 0 0))))))) (CTree.hess (CTree.split 2 (CTree.split 0 (CTree.split 1 (CTree.split 2 CTree.ord (CTree.split 1 (CTree.leaf 0 0 0) CTree.ord)) CTree.ord) (CTree.split 1 (CTree.split 2 CTree.ord (CTree.split 0 (CTree.leaf 0 0 0) (CTree.leaf 0 0 0))) CTree.ord)) (CTree.split 0 (CTree.hess (CTree.split 1 (CTree.split 2 (CTree.leaf 0 0 0) (CTree.leaf 0 0 0)) (CTree.split 2 (CTree.leaf 0 0 0) (CTree.leaf 0 0 0)))) (CTree.hess (CTree.split 2 (CTree.split 1 (CTree.leaf 0 0 0) (CTree.leaf 0 0 0)) (CTree.split 1 (CTree.leaf 0 0 0) (CTree.leaf 0 0 0)))))))))))
+
+private def H_S04 : HMat := evalFullH (boxBall 2 16) (boxBall 2 8) (boxBall 2 8)
+
+private theorem ok_S04 : checkCTree 2 16 2 8 2 8 H_S04 tree_S04 = true := by
+  decide +kernel
+
+theorem sound_S04 {x : ℝ × ℝ × ℝ} (hx : InUBox 2 16 2 8 2 8 x)
+    (ho01 : x.1 ≤ x.2.1) (ho12 : x.2.1 ≤ x.2.2) (hgram : 0 ≤ gramJ2R.v x) :
+    F_j2r.v x < 0 :=
+  checkCTree_sound tree_S04 (by decide) (by decide) (by decide) ok_S04
+    (fun y hy => evalFullH_sound (inBall_boxBall (by decide) hy.1.1 hy.1.2)
+      (inBall_boxBall (by decide) hy.2.1.1 hy.2.1.2) (inBall_boxBall (by decide) hy.2.2.1 hy.2.2.2))
+    hx ho01 ho12 hgram
+
+end Sphere.Work.M633
