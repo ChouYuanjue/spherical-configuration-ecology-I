@@ -2462,6 +2462,7 @@
         "SphereTasks.Part1B"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "最大三行子式控制基坐标及单位方程偏导，避免换基时分母退化。",
@@ -2508,7 +2509,7 @@
         "vGram": "SphereTasks/Part1B.lean#L71",
         "Vec": "SphereTasks/Part1B.lean#L94"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM131 : M131",
       "numeric": null
     },
@@ -2536,6 +2537,7 @@
         "SphereTasks.Part1B"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "求两锚平面投影及法向长度，把相邻边的根式符号统一到每个点。",
@@ -2583,7 +2585,7 @@
         "Vec": "SphereTasks/Part1B.lean#L94",
         "Sign": "SphereStatements.lean#L69"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM132 : M132",
       "numeric": null
     },
@@ -2611,6 +2613,7 @@
         "SphereTasks.Part1B"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "固定仿射依赖空间后作凸极小化，用沿全一矩阵方向的扰动降秩。",
@@ -2650,7 +2653,7 @@
         "beforeContact": "SphereTasks/Part1B.lean#L140",
         "galeCost": "SphereTasks/Part1B.lean#L137"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM133 : M133",
       "numeric": null
     },
@@ -2816,6 +2819,7 @@
         "SphereTasks.Part1B"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "用三条独立方向的共点直线识别成对叉积速度的正交补。",
@@ -2857,7 +2861,7 @@
         "Tangent": "SphereTasks/Common.lean#L38",
         "pairVelocity": "SphereTasks/Part1B.lean#L180"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM136 : M136",
       "numeric": null
     },
@@ -3242,6 +3246,7 @@
         "SphereTasks.Part1B"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "对加权框架求逆，核对列和、权重关系及第二组点的凸组合表达。",
@@ -3288,7 +3293,7 @@
         "blockCoeff": "SphereTasks/Part1B.lean#L235",
         "weightedFrame": "SphereTasks/Part1B.lean#L232"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM142 (hM141 : M141) : M142",
       "numeric": null
     },
@@ -3607,6 +3612,7 @@
         "SphereTasks.Part1B"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "用单零特征值时的伴随外积公式判定支撑内核一维且有正向量。",
@@ -3643,7 +3649,7 @@
       "definitions": {
         "Vec": "SphereTasks/Part1B.lean#L94"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM147 (hM138 : M138) : M147",
       "numeric": null
     },
@@ -3671,6 +3677,7 @@
         "SphereTasks.Part1B"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "从低秩矩阵的核取指定维数的零和子空间，完成外层比较的反向构造。",
@@ -3709,7 +3716,7 @@
         "Vec": "SphereTasks/Part1B.lean#L94",
         "galeFeasible": "SphereTasks/Part1B.lean#L134"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM148 (hM133 : M133) : M148",
       "numeric": null
     },
@@ -8726,6 +8733,7 @@
         "SphereTasks.Part2"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "以固定构型的全部比较半空间描述共存与面，沿两个指数的连线求可行区间。",
@@ -8774,7 +8782,7 @@
         "Minimum": "SphereStatements.lean#L29",
         "dot": "SphereStatements.lean#L33"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM216 (hM203 : M203) : M216",
       "numeric": null
     },
@@ -8803,6 +8811,7 @@
         "SphereTasks.Part2"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "对有限族积分约束作凸分离，再用概率测度空间的紧性同时满足全族下界。",
@@ -8847,7 +8856,7 @@
       "definitions": {
         "ProbOn": "SphereTasks/Part2.lean#L165"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM217 : M217",
       "numeric": null
     },
@@ -14244,6 +14253,7 @@
         "SphereTasks.Part4"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "将各节点的 Taylor 余项积分延至共同上端，再合并有符号权重。",
@@ -14280,7 +14290,7 @@
       "definitions": {
         "truncPower": "SphereTasks/Part4.lean#L32"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM403 : M403",
       "numeric": null
     },
@@ -16825,6 +16835,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "二十次在中心方形验 Hessian 正定，再核验外部的支撑界。",
@@ -16875,7 +16886,7 @@
         }
       ],
       "definitions": {},
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM436 : M436",
       "numeric": {
         "group": "exclude",
@@ -17062,7 +17073,7 @@
         "remSum8": "SphereTasks/Part4.lean#L366",
         "gapBase": "SphereTasks/Part4.lean#L367"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM438 (hM407 : M407) : M438",
       "numeric": {
         "group": "exclude",
@@ -17095,6 +17106,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "在中心验三维 Hessian 正定，为镜像高阶比较建立支撑不等式。",
@@ -17139,7 +17151,7 @@
       "definitions": {
         "gapBase": "SphereTasks/Part4.lean#L367"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM439 : M439",
       "numeric": {
         "group": "exclude",
@@ -17832,6 +17844,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "分别核验同侧环和异侧外围五域，缩小三角环候选高度范围。",
@@ -17871,7 +17884,7 @@
         "triangles7": "SphereTasks/Part3.lean#L175",
         "ring7": "SphereTasks/Part3.lean#L178"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM448 (hM405 : M405) (hM121 : M121) (hM122 : M122) : M448",
       "numeric": {
         "group": "exclude",
@@ -17906,6 +17919,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "逐盒组合两个驻点方程，以统一正方向导数排除四条边带。",
@@ -17949,7 +17963,7 @@
         "wideRingBox": "SphereTasks/Part4.lean#L471",
         "ringStationary": "SphereTasks/Part4.lean#L473"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM449 (hM401 : M401) : M449",
       "numeric": {
         "group": "exclude",
@@ -18400,6 +18414,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "将正积分项压至三个重心，分别验一次矩与两个折点的不等式。",
@@ -18439,7 +18454,7 @@
         }
       ],
       "definitions": {},
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM455 : M455",
       "numeric": null
     },
@@ -27280,6 +27295,7 @@
         "SphereTasks.Part6"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "对六排列平均核计数，用多项式余量证明无极负内积时的严格能量下界。",
@@ -27337,7 +27353,7 @@
         "dot": "SphereStatements.lean#L33",
         "rieszTwo": "SphereTasks/Part6.lean#L9"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM603 (hM601 : M601) : M603",
       "numeric": {
         "group": "seven",
@@ -27429,7 +27445,7 @@
         "dot": "SphereStatements.lean#L33",
         "rieszTwo": "SphereTasks/Part6.lean#L9"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM604 (hM601 : M601) : M604",
       "numeric": {
         "group": "seven",
@@ -27514,7 +27530,7 @@
         "rieszTwo": "SphereTasks/Part6.lean#L9",
         "pentEqualities": "SphereTasks/Part6.lean#L54"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM605 (hM601 : M601) : M605",
       "numeric": {
         "group": "seven",
@@ -29835,7 +29851,7 @@
         "MaxLe": "SphereTasks/Common.lean#L21",
         "sevenCut": "SphereTasks/Part6.lean#L300"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM633 (hM602 : M602) : M633",
       "numeric": {
         "group": "seven",
@@ -35774,6 +35790,7 @@
         "SphereTasks.Part8E"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "定理 B.1"
       ],
@@ -35826,7 +35843,7 @@
         "Energy": "SphereStatements.lean#L26",
         "dot": "SphereStatements.lean#L33"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM830 (hM811 : M811) (hM814 : M814) : M830",
       "numeric": null
     },

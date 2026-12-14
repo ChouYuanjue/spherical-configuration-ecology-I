@@ -85,29 +85,9 @@
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M130.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n补充证明指数截面和小旋转构成局部坐标，供同类型近点唯一表示。\n\n取逐点切空间中与全部旋转速度垂直的子空间。满秩保证三个旋转方向独立。证明逐点指数映射配合原点附近的旋转给出局部参数，原点附近任一构型都能表示且小旋转下表示唯一。旋转的接近程度以其在单位球上的最大位移控制，不能把远处的有限稳定子也纳入唯一性。\n\n直接输入为 M129。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM130 (hM129 : M129) : M130\n```\n\n请交付 `formal/SphereProofs/M130.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M130`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
-    "id": "M131",
-    "title": "[M131] 三个基向量与坐标的统一界",
-    "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M131.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n最大三行子式控制基坐标及单位方程偏导，避免换基时分母退化。\n\n用三个原始点作为基底，保证解单位方程时总有一个坐标导数足够大。在所有三行子式中选取绝对值最大者，用柯西比内公式比较框架矩阵行列式。以克拉默法则控制替换行给出的各系数，把单位向量与其展开式取内积，至少一项绝对值不小于三分之一。允许多个子式并列最大。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM131 : M131\n```\n\n请交付 `formal/SphereProofs/M131.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M131`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M132",
-    "title": "[M132] 两个点决定的投影与法向符号",
-    "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M132.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n求两锚平面投影及法向长度，把相邻边的根式符号统一到每个点。\n\n确定两个线性无关的单位向量，求解二阶格拉姆线性方程得到每个点的平面投影。余量为垂直平面的一维法向分量，统一选择一个法向后，每个点的全部入射边必须使用同一个正负号。平方根的非负性须由单位长度证明，余量为零时允许任一符号，改变法向使全部符号同时翻转。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM132 : M132\n```\n\n请交付 `formal/SphereProofs/M132.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M132`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M133",
-    "title": "[M133] 仿射依赖空间固定时的凸极小化",
-    "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M133.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n固定仿射依赖空间后作凸极小化，用沿全一矩阵方向的扰动降秩。\n\n在垂直于全一向量的指定子空间上要求矩阵消失，固定对角为一。对连续至碰撞的严格凸递增势直接用紧性，奇异势用发散性把有限次水平集限制到碰撞以外。严格凸性给解唯一。若秩为目标维数加一，沿原矩阵减全一矩阵的方向稍作移动，保持半正定并严格减小能量。须先假定存在有限能量可行点。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM133 : M133\n```\n\n请交付 `formal/SphereProofs/M133.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M133`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
     "id": "M134",
     "title": "[M134] 驻点由仿射依赖唯一确定",
     "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M134.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n将应力迹压到核中一个方向，得到固定仿射依赖下的唯一性和置换判据。\n\n驻点未必是原能量极小点，固定仿射依赖后仍能用严格凸性比较。证明应力矩阵消去点坐标，全一向量的应力二次型严格正。将全一向量投影到格拉姆核，核中其余方向都被竞争矩阵消去，迹只剩非负一项。最后将同一比较应用于同时置换行列的矩阵，得到两种稳定子相等。\n\n直接输入为 M201、M202。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM134 (hM201 : M201) (hM202 : M202) : M134\n```\n\n请交付 `formal/SphereProofs/M134.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M134`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M136",
-    "title": "[M136] 中心化切空间的成对速度生成元",
-    "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M136.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n用三条独立方向的共点直线识别成对叉积速度的正交补。\n\n中心化要求速度之和为零，单点变分不再可用。取两个点的叉积及其相反向量验证切向和中心化。若切向量垂直全部这类速度，则任意两个独立方向对应的仿射直线相交，三个独立方向保证共点。其余点各选两个辅助方向，所得垂直补恰为质心微分的伴随像。对跖点的零速度不影响张成。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM136 : M136\n```\n\n请交付 `formal/SphereProofs/M136.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M136`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
     "id": "M137",
@@ -133,21 +113,6 @@
     "id": "M141",
     "title": "[M141] 两组四点的严格正重心坐标",
     "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M141.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n对跨组矩阵三阶主块应用对角占优，构造两组各自的严格正重心。\n\n跨组内积取负后，任一三阶主块都严格行对角占优。把对角归一化后展开逆矩阵的诺伊曼级数，得到逐项非负且对角严格正。原矩阵由三维点分解，秩不超过三，故恰为三。将核向量末分量置一再求其余分量，并对转置重复论证，分别得到两组严格正且和为一的重心坐标。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM141 : M141\n```\n\n请交付 `formal/SphereProofs/M141.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M141`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M142",
-    "title": "[M142] 加权框架与凸组合",
-    "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M142.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n对加权框架求逆，核对列和、权重关系及第二组点的凸组合表达。\n\n把第二组的每个点恢复为第一组经加权框架逆变换所得四点的凸组合。利用正权与满秩证明加权框架可逆，直接展开系数矩阵，分别用两组重心等于零核对每列和为一及左乘权重的关系。最后将框架作用到所求线性组合，得到原点像。非对角内积等于上界时允许相应系数为零。\n\n直接输入为 M141。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM142 (hM141 : M141) : M142\n```\n\n请交付 `formal/SphereProofs/M142.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M142`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M147",
-    "title": "[M147] 正依赖的伴随矩阵判据",
-    "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M147.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n用单零特征值时的伴随外积公式判定支撑内核一维且有正向量。\n\n把支撑内核恰为一维且存在严格正向量的条件化为有限行列式检验。列矩阵与其格拉姆矩阵的核相同，若核维数至少二则全部余子式为零。单零特征值时伴随矩阵是核方向的外积乘以其余正特征值之积，逐项正等价于生成向量各坐标同号。只有一列时依然使用零阶行列式为一的约定。\n\n直接输入为 M138。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM147 (hM138 : M138) : M147\n```\n\n请交付 `formal/SphereProofs/M147.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M147`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M148",
-    "title": "[M148] 低秩矩阵与仿射依赖子空间",
-    "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M148.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n从低秩矩阵的核取指定维数的零和子空间，完成外层比较的反向构造。\n\n要把固定仿射依赖的极小化与全部低秩矩阵比较，需证明相反方向的可行性。由秩与核的维数和先估计核的维数，再在核上加入坐标和为零的线性条件，最多损失一维。取所需维数的子空间并使用原矩阵作为竞争者。结合前面的降秩结果即可比较两层优化的最小值，包含秩严格较小的情形。\n\n直接输入为 M133。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM148 (hM133 : M133) : M148\n```\n\n请交付 `formal/SphereProofs/M148.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M148`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
     "id": "M200",
@@ -228,16 +193,6 @@
     "id": "M215",
     "title": "[M215] 稠密集指定指数的非退化实现",
     "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M215.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n将指定节点求积用于全部竞争者，并把接触余量传给新极小者的二次变分。\n\n先将全部谱支点并集的假设化成一个具有 s 个指数的实现谱，再应用带指定组的严格接触。由内积差的逐项非负性得全局极小，用曲率增加和满秩推出非退化。空的指定集合也必须覆盖，有理指数仅为稠密集的特例。计数只限制额外节点，不得把指定组算入上界。\n\n直接输入为 M213、M214、M126、M129、M128、M201。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM215 (hM213 : M213) (hM214 : M214) (hM126 : M126) (hM129 : M129) (hM128 : M128) (hM201 : M201) : M215\n```\n\n请交付 `formal/SphereProofs/M215.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M215`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M216",
-    "title": "[M216] 共存、实现谱的面与两支点区间",
-    "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M216.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n以固定构型的全部比较半空间描述共存与面，沿两个指数的连线求可行区间。\n\n将混合势的点对比较写成关于权重的仿射不等式，证明固定 X 的可行权重是闭区间或空集，竞争者与之并列的条件定义一个面。重点处理斜率零、端点权重以及不同竞争者可取等。交集允许不可数多条不等式，不能只验证某个网格中的竞争构型。\n\n直接输入为 M203。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM216 (hM203 : M203) : M216\n```\n\n请交付 `formal/SphereProofs/M216.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M216`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M217",
-    "title": "[M217] 同时满足任意多条积分下界",
-    "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M217.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n对有限族积分约束作凸分离，再用概率测度空间的紧性同时满足全族下界。\n\n在紧度量空间上的概率测度中用弱紧性把无限约束化到任意有限子族。对有限子族，把连续函数值的向量取凸包，用严格分离得到非负法向量并归一。反向把有限平均的下界传回概率测度。指标集不要求紧或可数，符号和等号须与下游极小极大公式一致。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM217 : M217\n```\n\n请交付 `formal/SphereProofs/M217.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M217`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
     "id": "M218",
@@ -475,11 +430,6 @@
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M402.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n给共同速度与竞争构型的逐次检验加权求和，否定极小性。\n\n固定一个切向速度和一张带非负权重的竞争构型表。把第零行起的逐次不等式分别乘以移位级数中对应阶导数的系数，再交换有限求和，常数项因点数相同消去。严格一行给出严格正和；极小者的一阶变分为零，所有带权能量差非正，矛盾。允许空竞争表或零速度，但不能随次数重选数据。\n\n直接输入为 M401、M126。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM402 (hM401 : M401) (hM126 : M126) : M402\n```\n\n请交付 `formal/SphereProofs/M402.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M402`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
-    "id": "M403",
-    "title": "[M403] 带符号权重的截断幂公式",
-    "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M403.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n将各节点的 Taylor 余项积分延至共同上端，再合并有符号权重。\n\n对每个节点单独使用带积分余项的 Taylor 等式，把积分区间补至共同右端点，节点右侧利用截断幂为零。再按实权重作有限求和，交换积分并核对各阶阶乘。常数项取全部权重之和，重节点允许多次出现。这里使用全实轴光滑延拓表示闭区间上的测试函数，应用奇异势时只须在实际节点区间作延拓。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM403 : M403\n```\n\n请交付 `formal/SphereProofs/M403.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M403`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
     "id": "M405",
     "title": "[M405] 两个参照的内积与重数",
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M405.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n计数三角环与反棱柱的内积重数，确定比较所需低阶矩。\n\n将两种构型的能量分别按极点、同环和跨环边计重，利用相对角确定跨环两种余弦值。三角环允许两个任意有符号高度，正方反棱柱取平方高度；即使若干数值重合仍按原边的重数求和。另在指定高度核对七点二设计及八点三设计，验证正方反棱柱最大内积在规定范围内等于平方高度。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM405 : M405\n```\n\n请交付 `formal/SphereProofs/M405.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M405`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
@@ -595,11 +545,6 @@
     "body": "**主线 · Lean 大数值证书**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M435.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n按高度平方和相邻间隙二分，检验对跖分支前十六个次数。\n\n采用固定的两个插值节点，在每个间隙中分配两端高度对两极的余项各半份，邻边用异号高度下界及右截断余项。对四至十九次逐项核对 cert/exclude/antipode.cpp 中的斜率。间隙不小于半周直接用线性项，其余在三维闭立方体上用高度平方凸切线和余弦界，保留两极间已单计的固定边。\n\n直接输入为 M407。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM435 (hM407 : M407) : M435\n```\n\n请交付 `formal/SphereProofs/M435.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M435`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n[数值指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/07-大数值证书任务.md)要求分别记录数据复算、Lean 证明和全域覆盖。"
   },
   {
-    "id": "M436",
-    "title": "[M436] 对跖构型二十次的支撑不等式",
-    "body": "**主线 · Lean 大数值证书**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M436.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n二十次在中心方形验 Hessian 正定，再核验外部的支撑界。\n\n将两个端点的纬度绝对值平均后取正弦，用凸性同时控制相邻边和至较近极点的边。在三分之一处函数及梯度都为零，先按 cert/exclude/antipode.cpp 对中心小方形证明 Hessian 正定，再对其余闭矩形逐域给直接或一阶下界。角间隙超过半周时线性项单独足够，故总式是非严格比较。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM436 : M436\n```\n\n请交付 `formal/SphereProofs/M436.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M436`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n[数值指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/07-大数值证书任务.md)要求分别记录数据复算、Lean 证明和全域覆盖。"
-  },
-  {
     "id": "M437",
     "title": "[M437] 八点中排除对跖点对",
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M437.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n累加六个间隙的贡献并延伸十二条实际边，排除对跖最低者。\n\n以对跖点为两极，余六点按方位排序并允许零间隙。有限阶把六项比较相加，核验插值多项式三个非常数系数非负。高阶若有绝对高度至少二分之一则用单边优势，否则选六条邻边及六条到较近极点的边，二十次归一化和至少十二。用实际十二条边延伸尾部，配合三设计最低前三阶排除正谱极小性。\n\n直接输入为 M435、M436、M427、M405、M402、M121、M122。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM437 (hM435 : M435) (hM436 : M436) (hM427 : M427) (hM405 : M405) (hM402 : M402) (hM121 : M121) (hM122 : M122) : M437\n```\n\n请交付 `formal/SphereProofs/M437.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M437`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
@@ -608,11 +553,6 @@
     "id": "M438",
     "title": "[M438] 无固定点镜面的有限阶支撑",
     "body": "**主线 · Lean 大数值证书**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M438.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n逐阶读取插值节点和斜率，用含平方因子的余项核验镜像边。\n\n对每个四至二十三次幂，先选一对插值节点、共同斜率及最低高度平方，证明较小高度可由单边排除。余下两高度及间隙按 cert/exclude/mirror.cpp 做闭域检验。相邻两对之间有四条边，两种内积各计两次，内部两条边各分一半。利用平方因子的余项公式控制接触附近误差，并核对三个正系数。\n\n直接输入为 M407。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM438 (hM407 : M407) : M438\n```\n\n请交付 `formal/SphereProofs/M438.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M438`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n[数值指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/07-大数值证书任务.md)要求分别记录数据复算、Lean 证明和全域覆盖。"
-  },
-  {
-    "id": "M439",
-    "title": "[M439] 无固定点镜面的二十四次支撑",
-    "body": "**主线 · Lean 大数值证书**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M439.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n在中心验三维 Hessian 正定，为镜像高阶比较建立支撑不等式。\n\n二十四次起只保留每对内部边及相邻同侧边。按 cert/exclude/mirror.cpp 先在两个高度平方均为三分之一、间隙为半个单位的中心核对值与梯度消失，利用中心邻域上的正定 Hessian 处理等号。其余区间用向外取整证明统一下界，超过半周的间隙由线性项直接处理。下限零点二六本身包含在闭域。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM439 : M439\n```\n\n请交付 `formal/SphereProofs/M439.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M439`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n[数值指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/07-大数值证书任务.md)要求分别记录数据复算、Lean 证明和全域覆盖。"
   },
   {
     "id": "M440",
@@ -655,16 +595,6 @@
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M447.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n用最大边的两个四圈确定全部保层、换层对称及八点轨道。\n\n将高阶旋转构型的全局最低性限制到全部反棱柱高度，按族内唯一性排除零高和两个区间端点。此时最大边严格限制在每层的四条相邻边，两个连通分支的质心给出不变轴。分别枚举保层的八个平面对称和交换层的另八个变换，核对正是审定旋转反射群及一个八点轨道。两层交换还保证轨道传递。\n\n直接输入为 M445、M446、M405、M102。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM447 (hM445 : M445) (hM446 : M446) (hM405 : M405) (hM102 : M102) : M447\n```\n\n请交付 `formal/SphereProofs/M447.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M447`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
-    "id": "M448",
-    "title": "[M448] 七点两三角环的同侧和外围排除",
-    "body": "**主线 · Lean 大数值证书**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M448.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n分别核验同侧环和异侧外围五域，缩小三角环候选高度范围。\n\n先将同侧环换到南侧得到共同能量下界，异侧则固定北半球高度为第一参数。按 cert/exclude/latitudes.py 在同侧方形和异侧四个外围矩形上用区间底数下界验证三至五十九次。六十次起只需三条达到阈值的实际边，另用底数比值延伸。闭边界都交给排除，内部保留严格开区间并允许交换两环。\n\n直接输入为 M405、M121、M122。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM448 (hM405 : M405) (hM121 : M121) (hM122 : M122) : M448\n```\n\n请交付 `formal/SphereProofs/M448.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M448`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n[数值指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/07-大数值证书任务.md)要求分别记录数据复算、Lean 证明和全域覆盖。"
-  },
-  {
-    "id": "M449",
-    "title": "[M449] 三角环驻点的高度矩形",
-    "body": "**主线 · Lean 大数值证书**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M449.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n逐盒组合两个驻点方程，以统一正方向导数排除四条边带。\n\n在初步矩形内分别对两高度求导，将六种边按共同方向系数组合。依据 cert/exclude/force.py 核对四个外围闭条带的整数方向，零阶由质心精确式验证，正次数逐项估计至某一正项同时取得数值与底数优势，从此尾部同号。只排除矩形以外和四条边界，不把附加网格的留存盒当作已实现构型。\n\n直接输入为 M401。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM449 (hM401 : M401) : M449\n```\n\n请交付 `formal/SphereProofs/M449.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M449`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n[数值指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/07-大数值证书任务.md)要求分别记录数据复算、Lean 证明和全域覆盖。"
-  },
-  {
     "id": "M450",
     "title": "[M450] 三角环高度的精确左端",
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M450.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n比较跨环最大内积与环高，借驻点方程将左界提升到三次根。\n\n在初始小区间用三次式严格递减和端点异号确定唯一根。比较跨环最大内积与北环高度，按两种次序对导数函数使用凸组合，再将两个驻点方程的系数归并。cert/exclude/convexity.py 中的三个小区间给系数符号，须用闭端点复核。只由必要驻点条件推出严格左界，不能断言根本身为有限谱极小点。\n\n直接输入为 M202、M201。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM450 (hM202 : M202) (hM201 : M201) : M450\n```\n\n请交付 `formal/SphereProofs/M450.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M450`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
@@ -683,11 +613,6 @@
     "id": "M454",
     "title": "[M454] 消去最高跨轨道内积和较大高度",
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M454.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n比较两区间的导数均值并消去最高内积，排除较大平方高度。\n\n同时处理内部角度驻点及镜面对称端点的反证。由两区间上二阶导数的均值比较推出半宽差大于两倍中心距，再由高度方程推导严格高度范围。相减后配成最高内积项消失的线性组合，内部为零，端点非正。较大高度用长度一的子区间及 Jensen 不等式与跨轨道上界比较，直接排除。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM454 : M454\n```\n\n请交付 `formal/SphereProofs/M454.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M454`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M455",
-    "title": "[M455] 三原子与均匀测度的凸序比较",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M455.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n将正积分项压至三个重心，分别验一次矩与两个折点的不等式。\n\n将极限角度的三个正区间各用重心代替，核对总质量相同，按第二高度的凹性在两端证明一次矩差严格正。截断一次函数的差在相邻原子之间为凹，只有落在负积分区间内的两个断点需要计算。分别按中心距与第一个原子绝对值、第二个原子与半宽的大小分支，清分母前核对严格正性。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM455 : M455\n```\n\n请交付 `formal/SphereProofs/M455.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M455`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
     "id": "M456",
@@ -1073,11 +998,6 @@
     "id": "M595",
     "title": "[M595] 八点正 Riesz 指数的等号构型",
     "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M595.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n补充证明正幂律的全局取等要求全等，将同一个置换传回几何商。\n\n以全局比较为输入。能量相等时先获得全局最低性，再核对文献中等号条件对点集的约束和刚性。以同一个标号验证所有内积，再用 Gram 判据转回全等类。不允许从族内的高度唯一性直接推出全空间的构型唯一性。\n\n直接输入为 M594、M101。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM595 (hM594 : M594) (hM101 : M101) : M595\n```\n\n请交付 `formal/SphereProofs/M595.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M595`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n请与同组协调[外部结果的接入](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/EXTERNAL.md)。"
-  },
-  {
-    "id": "M603",
-    "title": "[M603] 没有极负内积时的逆平方严格下界",
-    "body": "**主线 · Lean 大数值证书**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M603.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n对六排列平均核计数，用多项式余量证明无极负内积时的严格能量下界。\n\n原证书位于 cert/seven/riesz/cert_case1_riesz2.json，核验入口为同目录的 proof.py。交付七点互异且全部内积不小于负十分之九时的逆平方弦长能量下界，保留有理严格余量。本题能量按二十一条无序边计一次，不能改用后文分岔计算时放大两倍的基础核。\n\n直接输入为 M601。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM603 (hM601 : M601) : M603\n```\n\n请交付 `formal/SphereProofs/M603.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M603`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n[数值指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/07-大数值证书任务.md)要求分别记录数据复算、Lean 证明和全域覆盖。"
   },
   {
     "id": "M604",
@@ -1498,11 +1418,6 @@
     "id": "M829",
     "title": "[M829] 跨越阈值的混合谱积分判据",
     "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M829.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n对最大边以外的边使用 Jensen 不等式，积分得到跨越指数阈值的混合谱判据。\n\n从最大边中单独取出一条，其余边的和用质心平方非负估计。对余下各边应用 Jensen 不等式，再由导数递增性把选定边的内积降到给定阈值。对正谱逐项积分并利用指数平移恒等式，把所得严格差与参考构型的归一化能量比较。此处仅保证充分性，不要求所有支点都超过同一指数。\n\n直接输入为 M201、M202。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM829 (hM201 : M201) (hM202 : M202) : M829\n```\n\n请交付 `formal/SphereProofs/M829.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M829`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M830",
-    "title": "[M830] 闭区间测试函数及三阶导数的最小值",
-    "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M830.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n补证闭区间三阶导数的处理，说明积分中用其最小值作常数下界的依据。\n\n在两个端点以三阶 Taylor 多项式衔接三次连续可微延拓。闭区间具有唯一微分性质，故区间内三阶导数与延拓一致。用紧性取到最小值，再代入弧上的比较。零点的二阶导数取右侧导数，只需参数弧在零点的右邻域上取值合法。最后还需核对三阶矩差本身的二阶导数严格正。\n\n直接输入为 M811、M814。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM830 (hM811 : M811) (hM814 : M814) : M830\n```\n\n请交付 `formal/SphereProofs/M830.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M830`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
     "id": "M851",

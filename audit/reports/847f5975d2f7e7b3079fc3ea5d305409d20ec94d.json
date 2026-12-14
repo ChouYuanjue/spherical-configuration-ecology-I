@@ -1,0 +1,38 @@
+{
+  "started": "2026-12-14T01:33:09.559021+00:00",
+  "passed": true,
+  "incremental": false,
+  "interface": "f8ce42c86831b44abee0693f5d56cc02a50d804ab9849ea0c594b96677a5f699",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "sha256": {
+    "formal/SphereProofs/M448.lean": "7078c611c57a8bd5dd8cec658d881da5b95c5070bb01f9158b34a132eb5b2b6a",
+    "formal/SphereWork/M448/Trees.lean": "b21ac0dac8f4353e299b53b73c590fbc0c6153e5600d358adf42953abdc13497"
+  },
+  "base": "447b6568d7aeadcadd8b2ae931b97a50fb1277fd",
+  "candidate": "847f5975d2f7e7b3079fc3ea5d305409d20ec94d",
+  "tasks": [
+    "M448"
+  ],
+  "parts": [],
+  "head": "bb46e62cc66b233af9fc1513d33116f7ef80c71e",
+  "archive": {
+    "name": "lean-modules-49192343837-1",
+    "modules": {
+      "formal/SphereProofs/M448.lean": {
+        ".olean": "417217ec6c2557d989f5dbb4e76c203191e6985594ca77697a200a61db51793c",
+        ".sha256": "30a7ee0b63e7e48f1cc1692946c7b78ef47ba156c658e320e7de060325e7f076"
+      },
+      "formal/SphereWork/M448/Trees.lean": {
+        ".olean": "40875e2165d3a7dcf94417670c21d660367c8818e7f10fa33c34ce2a7a04f52e",
+        ".sha256": "b561b6d6880ec5785359cfd2f3979a54ed63c627535253c6f8c26e6fcfb1c9d3"
+      }
+    }
+  },
+  "axiomAllowlist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "elapsedSeconds": 95.16,
+  "maxChildKiB": 3649152
+}
