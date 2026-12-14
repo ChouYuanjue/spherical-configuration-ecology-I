@@ -8492,6 +8492,7 @@
         "SphereTasks.Part2"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "从多份实现谱中收集足够多个不同支点，得到能用于下一次求积的有限谱。",
@@ -8535,7 +8536,7 @@
         "dot": "SphereStatements.lean#L33",
         "mixture": "SphereTasks/Part2.lean#L98"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM213 (hM203 : M203) (hM210 : M210) : M213",
       "numeric": null
     },
@@ -9472,6 +9473,7 @@
         "SphereTasks.Part2"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "定理 3.6"
       ],
@@ -9523,7 +9525,7 @@
         "InnerValues": "SphereStatements.lean#L188",
         "RivalAverage": "SphereTasks/Part2.lean#L216"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM226 (hM224 : M224) (hM225 : M225) : M226",
       "numeric": null
     },
@@ -14089,6 +14091,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "把移位指数级数在谱下积分，统一给出原势和导数的系数。",
@@ -14138,7 +14141,7 @@
       "definitions": {
         "Spectrum": "SphereTasks/Common.lean#L29"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM401 (hM201 : M201) (hM202 : M202) : M401",
       "numeric": null
     },
@@ -17024,6 +17027,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "逐阶读取插值节点和斜率，用含平方因子的余项核验镜像边。",
@@ -17073,7 +17077,7 @@
         "remSum8": "SphereTasks/Part4.lean#L366",
         "gapBase": "SphereTasks/Part4.lean#L367"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM438 (hM407 : M407) : M438",
       "numeric": {
         "group": "exclude",
@@ -19516,6 +19520,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "在固定子空间将组和化为单边微分的倍数，处理所有边值互异的特例。",
@@ -19559,7 +19564,7 @@
         "InnerValues": "SphereStatements.lean#L188",
         "Trivial": "SphereStatements.lean#L52"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM503 (hM129 : M129) (hM130 : M130) : M503",
       "numeric": null
     },
@@ -29594,7 +29599,7 @@
         "dot": "SphereStatements.lean#L33",
         "softSeven": "SphereTasks/Part6.lean#L299"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM630 : M630",
       "numeric": {
         "group": "seven",
@@ -35711,6 +35716,7 @@
         "SphereTasks.Part8E"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "推论 A.2"
       ],
@@ -35760,7 +35766,7 @@
         "marginA": "SphereTasks/Part8AB.lean#L81",
         "Laplace": "SphereTasks/Part2.lean#L12"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM829 (hM201 : M201) (hM202 : M202) : M829",
       "numeric": null
     },
@@ -35871,6 +35877,7 @@
         "SphereTasks.Part8C"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "从解析参数域剔除偶然出现的等距零集，使实际分组在开稠密集上可识别。",
@@ -35910,7 +35917,7 @@
         "edgeAnalyticFamily": "SphereTasks/Part8C.lean#L32",
         "stableGrouping": "SphereTasks/Part8C.lean#L42"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM851 : M851",
       "numeric": null
     },
