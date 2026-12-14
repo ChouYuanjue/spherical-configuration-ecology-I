@@ -1,0 +1,171 @@
+name: M605 split verification
+on:
+  push:
+    branches: [ci/m605-stripes]
+permissions:
+  contents: read
+  actions: read
+env:
+  PYTHONUTF8: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+  SPHERE_JOBS: '1'
+  SPHERE_TIMEOUT: '5400'
+  PR_HEAD_SHA: cc9edc7849657e5971dc66c0e80586c04790942f
+jobs:
+  shared:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    env:
+      PART: shared
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          path: control
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          path: base
+          ref: a7e6f06fe9ceb34b2c23aaeb1c0f5bf0f3656b99
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          path: proposal
+          ref: cc9edc7849657e5971dc66c0e80586c04790942f
+          persist-credentials: false
+      - name: Install pinned Lean and fetch locked dependencies
+        working-directory: base/formal
+        run: |
+          mkdir -p "$RUNNER_TEMP/lean"
+          curl -fsSL --retry 3 https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst -o "$RUNNER_TEMP/lean.tar.zst"
+          echo "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  $RUNNER_TEMP/lean.tar.zst" | sha256sum --check -
+          tar -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP/lean" --strip-components=1
+          echo "$RUNNER_TEMP/lean/bin" >> "$GITHUB_PATH"
+          export PATH="$RUNNER_TEMP/lean/bin:$PATH"
+          python3 bootstrap.py
+      - name: Verify pinned inputs and Lean targets
+        working-directory: base
+        run: |
+          cp ../control/scripts/m605_runner.py scripts/
+          sed -i 's/"scripts\/ci_delivery.py", "run"/"scripts\/m605_runner.py"/' scripts/monitor_lean.py
+          grep -q m605_runner scripts/monitor_lean.py
+          python3 -u scripts/monitor_lean.py
+          if [ "$PART" != final ]; then mkdir -p ../export && cp -r "logs/parts/$PART" ../export/; fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: m605-${{ env.PART }}
+          path: export/
+          if-no-files-found: error
+          retention-days: 30
+  stripes:
+    needs: shared
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [SA0, SB0, SG00, SG01, SG02, SG1, SG2, SG3, SG4, SG5, SG6, SG7, A, B, Min]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    env:
+      PART: ${{ matrix.part }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          path: control
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          path: base
+          ref: a7e6f06fe9ceb34b2c23aaeb1c0f5bf0f3656b99
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          path: proposal
+          ref: cc9edc7849657e5971dc66c0e80586c04790942f
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          pattern: m605-shared
+          path: base/logs/parts
+          merge-multiple: true
+      - name: Install pinned Lean and fetch locked dependencies
+        working-directory: base/formal
+        run: |
+          mkdir -p "$RUNNER_TEMP/lean"
+          curl -fsSL --retry 3 https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst -o "$RUNNER_TEMP/lean.tar.zst"
+          echo "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  $RUNNER_TEMP/lean.tar.zst" | sha256sum --check -
+          tar -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP/lean" --strip-components=1
+          echo "$RUNNER_TEMP/lean/bin" >> "$GITHUB_PATH"
+          export PATH="$RUNNER_TEMP/lean/bin:$PATH"
+          python3 bootstrap.py
+      - name: Verify pinned inputs and Lean targets
+        working-directory: base
+        run: |
+          cp ../control/scripts/m605_runner.py scripts/
+          sed -i 's/"scripts\/ci_delivery.py", "run"/"scripts\/m605_runner.py"/' scripts/monitor_lean.py
+          grep -q m605_runner scripts/monitor_lean.py
+          python3 -u scripts/monitor_lean.py
+          if [ "$PART" != final ]; then mkdir -p ../export && cp -r "logs/parts/$PART" ../export/; fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: m605-${{ env.PART }}
+          path: export/
+          if-no-files-found: error
+          retention-days: 30
+  final:
+    needs: [shared, stripes]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    env:
+      PART: final
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          path: control
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          path: base
+          ref: a7e6f06fe9ceb34b2c23aaeb1c0f5bf0f3656b99
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          path: proposal
+          ref: cc9edc7849657e5971dc66c0e80586c04790942f
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          pattern: m605-*
+          path: base/logs/parts
+          merge-multiple: true
+      - name: Install pinned Lean and fetch locked dependencies
+        working-directory: base/formal
+        run: |
+          mkdir -p "$RUNNER_TEMP/lean"
+          curl -fsSL --retry 3 https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst -o "$RUNNER_TEMP/lean.tar.zst"
+          echo "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  $RUNNER_TEMP/lean.tar.zst" | sha256sum --check -
+          tar -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP/lean" --strip-components=1
+          echo "$RUNNER_TEMP/lean/bin" >> "$GITHUB_PATH"
+          export PATH="$RUNNER_TEMP/lean/bin:$PATH"
+          python3 bootstrap.py
+      - name: Verify pinned inputs and Lean targets
+        working-directory: base
+        run: |
+          cp ../control/scripts/m605_runner.py scripts/
+          sed -i 's/"scripts\/ci_delivery.py", "run"/"scripts\/m605_runner.py"/' scripts/monitor_lean.py
+          grep -q m605_runner scripts/monitor_lean.py
+          python3 -u scripts/monitor_lean.py
+          if [ "$PART" != final ]; then mkdir -p ../export && cp -r "logs/parts/$PART" ../export/; fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: lean-modules-${{ github.run_id }}-${{ github.run_attempt }}
+          path: base/logs/modules/
+          if-no-files-found: error
+          retention-days: 90
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: lean-report-${{ github.run_id }}-${{ github.run_attempt }}
+          path: base/logs/submission.json
+          if-no-files-found: error
+          retention-days: 90
