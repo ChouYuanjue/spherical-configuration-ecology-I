@@ -29813,6 +29813,7 @@
         "SphereTasks.Part6"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "引理 9.5"
       ],
@@ -29862,7 +29863,7 @@
         "MaxLe": "SphereTasks/Common.lean#L21",
         "sevenCut": "SphereTasks/Part6.lean#L300"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM633 (hM602 : M602) : M633",
       "numeric": {
         "group": "seven",

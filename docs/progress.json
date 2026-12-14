@@ -9508,13 +9508,9 @@
       "kind": "Lean 大数值证书",
       "coding": false,
       "external": false,
-      "state": "已认领",
+      "state": "已验收",
       "issue": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/377",
-      "claim": {
-        "owner": "qq290637843",
-        "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/377#issuecomment-7685273314",
-        "scope": "全题"
-      },
+      "claim": {},
       "inputs": [
         "M602"
       ],
@@ -9522,8 +9518,17 @@
         "M634",
         "M863"
       ],
-      "review": {},
-      "card": "formal/任务卡/M633.md"
+      "review": {
+        "scope": "merged",
+        "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/585",
+        "reviewer": "Phat-137",
+        "commit": "1863f6ab64e4656a60de58a98851aca2c4314da7",
+        "evidence": "audit/reports/1863f6ab64e4656a60de58a98851aca2c4314da7.json",
+        "digest": "ef091a3cad1733739a5c8fbace364e10e95ccb022bdb749fd8ea6d7ab013f3a0",
+        "author": "qq290637843"
+      },
+      "card": "formal/任务卡/M633.md",
+      "lines": 201
     },
     {
       "id": "M634",
