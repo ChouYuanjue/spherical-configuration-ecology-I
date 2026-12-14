@@ -1,0 +1,19 @@
+import SphereWork.M604.Slab2_SB0_Data
+
+namespace Sphere.Work.M604
+
+private def S2_SB0_cqs7_0 : List Mon4 := [⟨6, 2, 0, 524078444411768086961320200⟩, ⟨6, 2, 1, -444402795545798796351645000⟩, ⟨6, 2, 2, 299341962420365252868480000⟩, ⟨6, 3, 0, 295828769342335826887290000⟩, ⟨6, 3, 1, -266214225411785012281920000⟩, ⟨6, 4, 0, 225108611940016942929792000⟩, ⟨7, 1, 0, 249589275875776798405844400⟩, ⟨7, 1, 1, -89269957401754701486915000⟩, ⟨7, 1, 2, 112833061217366434264320000⟩, ⟨7, 2, 0, 246304259113459160624010000⟩, ⟨7, 2, 1, 120498635017363637994960000⟩, ⟨7, 3, 0, 82779157569275497249920000⟩]
+private def S2_SB0_cqs7_1 : List Mon4 := [⟨8, 0, 0, 217207279309251186960404400⟩, ⟨8, 0, 1, 39303601412083884455580000⟩, ⟨8, 0, 2, 159036330154725688304640000⟩, ⟨8, 1, 0, 56957199425361000625860000⟩, ⟨8, 1, 1, 0⟩, ⟨8, 2, 0, 0⟩, ⟨9, 0, 0, 334771345695182781222337500⟩, ⟨10, 0, 0, 168708285931633400598896250⟩]
+def S2_SB0_cqs7_qs : List (List Mon4) := [S2_SB0_cqs7_0, S2_SB0_cqs7_1]
+
+private theorem S2_SB0_R7_rb_ok :
+    rowBatchOK S2_SB0_W S2_SB0_Bs S2_SB0_dk 49 ((S2_SB0_Ms.drop 49).take 7) ((S2_SB0_Bs.drop 49).take 7) = true := by decide +kernel
+
+lemma S2_SB0_R7_rows :
+    ∀ i, 49 ≤ i → i < 56 → rowOK S2_SB0_W (S2_SB0_Ms.getD i []) (S2_SB0_Bs.getD i []) S2_SB0_Bs S2_SB0_dk i = true :=
+  rowBatchSlice_sound (by decide) (by decide) S2_SB0_R7_rb_ok
+
+lemma S2_SB0_R7_poly :
+    eqS (symUpperSlice 49 7 S2_SB0_Z S2_SB0_Ms) (toSTreeM S2_SB0_cqs7_qs) = true := by decide +kernel
+
+end Sphere.Work.M604
