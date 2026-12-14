@@ -1,0 +1,18 @@
+import SphereWork.M631.TreeCore
+
+namespace Sphere.Work.M631
+
+open Sphere Sphere.Tasks
+
+private def tree_S141 : TangTree :=
+  (.split 1 (13349083856204) (.capcyc [4, 3, 2, 1, 4] ![6875432582858, 7542494506904, 7542494506904, 6848374222492, 6875432582858, 6875432582858, 13927012297983, 7542494506904, 6848374222492, 6848374222492]) (.capcyc [4, 3, 2, 1, 4] ![6875432582858, 7542494506904, 7542494506904, 6839033955277, 6875432582858, 6875432582858, 14001454084055, 7542494506904, 6839033955277, 6839033955277]))
+
+private theorem ok_S141 : checkTangTree 1 (13169697568951) (13214544140764) (13304237284391) (13393930428017) tree_S141 = true := by
+  decide +kernel
+
+theorem sound_S141 {b0 b1 : ℝ} {φ : Fin 5 → ℝ}
+    (hin : InBox (13169697568951) (13214544140764) (13304237284391) (13393930428017) b0 b1) (hvc : ValidMirrorConfig 1 b0 b1 φ) :
+    sevenBudget < orbitEnergy 1 b0 b1 φ :=
+  checkTangTree_sound tree_S141 ok_S141 hin hvc
+
+end Sphere.Work.M631
