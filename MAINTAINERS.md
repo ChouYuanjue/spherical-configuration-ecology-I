@@ -83,3 +83,9 @@ python3 scripts/ci_delivery.py run
 3. 仅在确认改动后运行 `python -X utf8 -B scripts/audit.py --freeze` 更新受保护文件清单，再完整跑回归。清单用于发现意外漂移，信任来源仍为经过审阅的基线提交。
 4. 进入 `formal`，以 `python -X utf8 -B accept.py --finish-main` 和 `python -X utf8 -B accept.py --finish-all` 分别从源码完成主线与全文的最终绑定。日常组装优先采用上方的归档模式。试编译或分区通过不足以宣称最终完成。
 5. 在干净 Git 检出中运行 `python -X utf8 -B scripts/release.py` 生成带 SHA-256 文件清单的离线源码包。源码包不含依赖仓库、工具链、构建缓存或私有工作记录。
+
+### 大数值任务并行验收
+
+每个重型任务单独提交一个 PR。不同 PR 自动分配到独立 Runner 并行执行。同一 PR 含大数值证书或其分区时，全部模块逐个编译，普通 PR 最多同时编译两个模块。单个 Lean 进程限时 90 分钟，整个作业限时 330 分钟。
+
+在 Actions 的 Verify selected Lean targets 日志中查看内存采样峰值和 OOM 事件增量。采样覆盖整个作业所在的控制组，包含文件缓存。主机计数可能包含其他进程。运行器中断时以最后一次采样为准。

@@ -28,12 +28,12 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-24.04
-    timeout-minutes: 100
+    timeout-minutes: 330
     env:
       PYTHONUTF8: '1'
       PYTHONDONTWRITEBYTECODE: '1'
       SPHERE_JOBS: '2'
-      SPHERE_TIMEOUT: '2100'
+      SPHERE_TIMEOUT: '5400'
     steps:
       - name: Check out trusted baseline
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
@@ -101,7 +101,7 @@ jobs:
         working-directory: base
         env:
           PR_HEAD_SHA: ${{ github.event.pull_request.head.sha || env.REVIEW_HEAD }}
-        run: python3 scripts/ci_delivery.py run
+        run: python3 -u scripts/monitor_lean.py
       - name: Additional full review checks
         if: github.event_name == 'workflow_dispatch' && steps.plan.outputs.mode == 'full'
         working-directory: base

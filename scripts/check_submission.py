@@ -128,6 +128,11 @@ def main():
             jobs={}
         check(all(k in db for k in ids) and all(k in parts for k in partial),'Unknown task or partition')
         check(len(set(ids))==len(ids) and len(set(partial))==len(partial),'Duplicate request')
+        selected = set(ids) | {parts[x]['task'] for x in partial}
+        heavy = sorted(k for k in selected if '证书' in db[k]['tag'])
+        if heavy:
+            os.environ['SPHERE_JOBS'] = '1'
+        print('Lean workers:', os.getenv('SPHERE_JOBS', '2'), 'heavy:', heavy, flush=True)
         rec.update(tasks=ids,parts=partial)
         if a.proposal:rec['head']=os.getenv('PR_HEAD_SHA') or rec['candidate']
         files=dependencies(['SphereProofs.'+k for k in ids]+['SphereWork.'+parts[x]['task']+'.'+x for x in partial])
