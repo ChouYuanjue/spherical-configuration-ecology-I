@@ -99,7 +99,12 @@ def main():
         state=('已验收' if k in done else '已认领' if k in claims else '可认领' if k in issues else '待开放')
         rows.append(dict(id=k,title=t['title'],part=t['part'],core=t['main'],kind=t['tag'],coding='codingSections' in t,external='文献' in t['recognition'] or k in {'M593','M594','M595','M636','M637','M638'},state=state,issue=issues.get(k,''),claim=claims.get(k,{}),inputs=t['inputs'],users=t['users'],review=done.get(k,{}),card='formal/任务卡/'+k+'.md'))
         if k in done:
-            rows[-1]['lines']=len(read('formal/'+t['proof']).splitlines())
+            files={'formal/'+t['proof']}
+            if done[k]['scope']=='merged':
+                report=load(done[k]['evidence'])
+                files.update(path for path in report['sha256']
+                             if path.startswith('formal/SphereWork/'+k+'/') and path.endswith('.lean'))
+            rows[-1]['lines']=sum(len(read(path).splitlines()) for path in files)
     data={'version':db['version'],'tasks':rows}
     save('docs/progress.json',dump(data),x.check)
     save('docs/index.html',read('scripts/page.template').replace('@@DATA@@',json.dumps(data,ensure_ascii=False).replace('<',r'\u003c')),x.check)

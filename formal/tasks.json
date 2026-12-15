@@ -14720,6 +14720,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "由球冠与边均值互换构造插值下界，再用底数比较覆盖尾部。",
@@ -14761,7 +14762,7 @@
         "ring7": "SphereTasks/Part3.lean#L178",
         "qEight": "SphereTasks/Part4.lean#L55"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM409 (hM405 : M405) (hM407 : M407) (hM408 : M408) (hM121 : M121) (hM122 : M122) : M409",
       "numeric": {
         "group": "exclude",
@@ -16760,6 +16761,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "按高度平方和相邻间隙二分，检验对跖分支前十六个次数。",
@@ -16808,7 +16810,7 @@
         "gapBase": "SphereTasks/Part4.lean#L367",
         "antiSlope": "SphereTasks/Part4.lean#L368"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM435 (hM407 : M407) : M435",
       "numeric": {
         "group": "exclude",
@@ -21145,6 +21147,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 8.1"
       ],
@@ -21208,7 +21211,7 @@
         "sevenCoef": "SphereTasks/Part5.lean#L271",
         "codeM": "SphereTasks/Part5.lean#L197"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM523 (hM517 : M517) : M523",
       "numeric": {
         "group": "near",
@@ -22290,6 +22293,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 8.1"
       ],
@@ -22346,7 +22350,7 @@
         "eightSigma": "SphereTasks/Part5.lean#L383",
         "eightAlpha": "SphereTasks/Part5.lean#L381"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM536 (hM535 : M535) : M536",
       "numeric": {
         "group": "near",
@@ -24281,6 +24285,7 @@
         "SphereTasks.Part5"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "对去旋转的十三维对数二次型作极化与主元消去，检验严格正定。",
@@ -24333,7 +24338,7 @@
         "antiprism": "SphereTasks/Common.lean#L68",
         "logHeight": "SphereTasks/Part5.lean#L635"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM559 (hM125 : M125) (hM558 : M558) : M559",
       "numeric": {
         "group": "near",
@@ -29639,6 +29644,7 @@
         "SphereTasks.Part6"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "按两个镜像对的相邻关系列角差约束，使用切线和运输下界排除三固定点镜面。",
@@ -29691,7 +29697,7 @@
         "dot": "SphereStatements.lean#L33",
         "softSeven": "SphereTasks/Part6.lean#L299"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM631 : M631",
       "numeric": {
         "group": "seven",
@@ -30460,6 +30466,7 @@
         "SphereTasks.Part7"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "用十一种平方高度和归一化尾阶筛选参照，有限次以凸切线和减去阈值项作严格比较。",
@@ -30502,7 +30509,7 @@
         "shiftSum": "SphereTasks/Common.lean#L26",
         "antiprism": "SphereTasks/Common.lean#L68"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM703 (hM701 : M701) : M703",
       "numeric": {
         "group": "restrictions",
@@ -34390,6 +34397,7 @@
         "SphereTasks.Part8AB"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "在靠近零的参数片上用二阶导数证明截断平方差的下界，处理活动边改变的阈值。",
@@ -34427,7 +34435,7 @@
         "truncSq": "SphereTasks/Part8AB.lean#L137",
         "designArc": "SphereTasks/Part8AB.lean#L128"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM812 (hM811 : M811) : M812",
       "numeric": {
         "group": "restrictions",
@@ -37617,6 +37625,7 @@
         "SphereTasks.Part8C"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "将系数矩阵限制到角向矩核，利用取值和内部偏导方程的增广秩排除二至四阶的证书。",
@@ -37669,7 +37678,7 @@
       "definitions": {
         "cCertificate": "SphereTasks/Part8C.lean#L280"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM874 (hM871 : M871) (hM872 : M872) : M874",
       "numeric": {
         "group": "extra",
@@ -37706,6 +37715,7 @@
         "SphereTasks.Part8C"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "重建退化三角形的单侧导数和整数测试行，用非负对偶组合排除五、六阶完整权重族。",
@@ -37750,7 +37760,7 @@
       "definitions": {
         "cCertificate": "SphereTasks/Part8C.lean#L280"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM875 (hM871 : M871) (hM872 : M872) (hM873 : M873) : M875",
       "numeric": {
         "group": "extra",
