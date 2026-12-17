@@ -187,7 +187,7 @@ lemma intersect_triangles_zero_counts {X : Points 7}
     rw [endpoints_mkEdge, endpoints_mkEdge] at hp
     have hdmem : d ∈ ({a, e} : Finset (Fin 7)) := by rw [← hp]; simp
     simp only [Finset.mem_insert, Finset.mem_singleton] at hdmem
-    tauto
+    exact hdmem.elim (fun hda => had hda.symm) hde
   -- row ab: zero only at de
   have hrow_ab : ((completeEdgeSet ({a, d, e} : Finset (Fin 7))).filter
       (fun f => Recovery.cCount (badFinset X) (mkEdge a b hab) f = 0)) =
@@ -253,7 +253,7 @@ lemma intersect_triangles_zero_counts {X : Points 7}
     rw [endpoints_mkEdge, endpoints_mkEdge] at hp
     have hbmem : b ∈ ({a, c} : Finset (Fin 7)) := by rw [← hp]; simp
     simp only [Finset.mem_insert, Finset.mem_singleton] at hbmem
-    tauto
+    exact hbmem.elim (fun hba => hab hba.symm) hbc
   have hcol_ad : ((completeEdgeSet ({a, b, c} : Finset (Fin 7))).filter
       (fun g => Recovery.cCount (badFinset X) g (mkEdge a d had) = 0)) =
       ({mkEdge b c hbc} : Finset (ChordIndex 7)) := by
