@@ -716,6 +716,7 @@
         "SphereTasks.Part1A"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "补证一般构型扣除整体转动后的维数上界，并涵盖不能选满秩坐标架的构型。",
@@ -774,7 +775,7 @@
         "Shapes": "SphereStatements.lean#L90",
         "Points": "SphereSpace.lean#L11"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM103 : M103",
       "numeric": null
     },
@@ -973,6 +974,7 @@
         "SphereTasks.Part1A"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "补足五边形双锥行中极点和赤道轨道被群作用唯一确定的论证。",
@@ -1032,7 +1034,7 @@
         "UpperDim": "SphereTasks/Common.lean#L63",
         "IsolatedD5h": "SphereStatements.lean#L100"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM106 (hM102 : M102) : M106",
       "numeric": null
     },
@@ -1112,7 +1114,7 @@
         "Cs": "SphereStatements.lean#L72",
         "C2": "SphereStatements.lean#L73"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM107 (hM102 : M102) : M107",
       "numeric": null
     },
@@ -1186,7 +1188,7 @@
         "D2": "SphereStatements.lean#L78",
         "D2d": "SphereStatements.lean#L84"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM108 (hM102 : M102) : M108",
       "numeric": null
     },
@@ -1218,6 +1220,7 @@
         "SphereTasks.Part1A"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "把高阶轴的两个例外结论转为参数化，给出双三角环和正方反棱柱的维数上界。",
@@ -1272,7 +1275,7 @@
         "C3v": "SphereStatements.lean#L76",
         "D4d": "SphereStatements.lean#L82"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM109 (hM102 : M102) : M109",
       "numeric": null
     },
@@ -1304,6 +1307,7 @@
         "SphereTasks.Part1A"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "用有限个置换的 Gram 差排除局部新增对称，再固定标号识别同类型参数。",
@@ -1343,7 +1347,7 @@
         "FullRank": "SphereTasks/Common.lean#L15",
         "HasType": "SphereStatements.lean#L87"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM110 (hM101 : M101) (hM102 : M102) : M110",
       "numeric": null
     },
@@ -1429,7 +1433,7 @@
         "TypeDim": "SphereTasks/Part1C.lean#L7",
         "Cs": "SphereStatements.lean#L72"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM111 (hM101 : M101) (hM102 : M102) (hM107 : M107) : M111",
       "numeric": null
     },
@@ -1517,7 +1521,7 @@
         "C2v": "SphereStatements.lean#L74",
         "C1": "SphereStatements.lean#L71"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM112 (hM101 : M101) (hM102 : M102) (hM103 : M103) (hM108 : M108) : M112",
       "numeric": null
     },
@@ -1871,7 +1875,7 @@
         "Energy": "SphereStatements.lean#L26",
         "dot": "SphereStatements.lean#L33"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM123 : M123",
       "numeric": null
     },
@@ -1903,6 +1907,7 @@
         "SphereTasks.Part1B"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "补充证明指数余项在环境坐标任意固定阶导数下的阶乘控制。",
@@ -1944,7 +1949,7 @@
         "UnitPoints": "SphereTasks/Common.lean#L14",
         "expTailEnergy": "SphereTasks/Part1B.lean#L42"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM124 : M124",
       "numeric": null
     },
@@ -2231,6 +2236,7 @@
         "SphereTasks.Part2"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "将应力比较延伸到高维单纯形，用严格凸性及秩矛盾排除平面极小者。",
@@ -2269,7 +2275,7 @@
         "Realizable": "SphereStatements.lean#L35",
         "FullRank": "SphereTasks/Common.lean#L15"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM128 (hM127 : M127) (hM201 : M201) (hM202 : M202) : M128",
       "numeric": null
     },
@@ -2441,7 +2447,7 @@
         "O": "SphereSpace.lean#L12",
         "onSlice": "SphereTasks/Part1B.lean#L99"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM130 (hM129 : M129) : M130",
       "numeric": null
     },
@@ -2732,7 +2738,7 @@
         "vGram": "SphereTasks/Part1B.lean#L71",
         "galeCost": "SphereTasks/Part1B.lean#L137"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM134 (hM201 : M201) (hM202 : M202) : M134",
       "numeric": null
     },
@@ -2938,7 +2944,7 @@
         "moment": "SphereTasks/Common.lean#L25",
         "contactWeights": "SphereTasks/Part1B.lean#L191"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM137 (hM136 : M136) : M137",
       "numeric": null
     },
@@ -3010,7 +3016,7 @@
         "Centered": "SphereTasks/Common.lean#L16",
         "contactWeights": "SphereTasks/Part1B.lean#L191"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM138 (hM130 : M130) (hM137 : M137) : M138",
       "numeric": null
     },
@@ -3080,7 +3086,7 @@
         "MaxLe": "SphereTasks/Common.lean#L21",
         "contactWeights": "SphereTasks/Part1B.lean#L191"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM139 (hM136 : M136) : M139",
       "numeric": null
     },
@@ -7416,7 +7422,7 @@
       "definitions": {
         "Admissible": "SphereStatements.lean#L20"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM200 : M200",
       "numeric": null
     },
@@ -7523,7 +7529,7 @@
         "PosMeasure": "SphereTasks/Part2.lean#L13",
         "Laplace": "SphereTasks/Part2.lean#L12"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM201 (hM200 : M200) (hM202 : M202) : M201",
       "numeric": null
     },
@@ -7814,7 +7820,7 @@
         "Spectrum": "SphereTasks/Common.lean#L29",
         "dot": "SphereStatements.lean#L33"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM204 (hM201 : M201) (hM203 : M203) (hM410 : M410) (hM401 : M401) : M204",
       "numeric": null
     },
@@ -7928,6 +7934,7 @@
         "SphereTasks.Part2"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "将零点计数分别应用到合流指数和与允许求导的指数积分，写出消去算子。",
@@ -7976,7 +7983,7 @@
         "diffFactors": "SphereTasks/Part2.lean#L52",
         "Laplace": "SphereTasks/Part2.lean#L12"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM206 (hM205 : M205) (hM202 : M202) : M206",
       "numeric": null
     },
@@ -8188,7 +8195,7 @@
         "Contact": "SphereTasks/Part2.lean#L101",
         "Laplace": "SphereTasks/Part2.lean#L12"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM209 (hM206 : M206) (hM207 : M207) (hM208 : M208) (hM202 : M202) (hM205 : M205) : M209",
       "numeric": null
     },
@@ -8222,6 +8229,7 @@
         "SphereTasks.Part2"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 3.1"
       ],
@@ -8280,7 +8288,7 @@
         "dot": "SphereStatements.lean#L33",
         "mixture": "SphereTasks/Part2.lean#L98"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM210 (hM209 : M209) (hM203 : M203) : M210",
       "numeric": null
     },
@@ -8623,7 +8631,7 @@
         "Contact": "SphereTasks/Part2.lean#L101",
         "mixture": "SphereTasks/Part2.lean#L98"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM214 (hM205 : M205) (hM206 : M206) (hM207 : M207) (hM208 : M208) : M214",
       "numeric": null
     },
@@ -9076,7 +9084,7 @@
       "definitions": {
         "Spectrum": "SphereTasks/Common.lean#L29"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM220 (hM201 : M201) (hM202 : M202) (hM219 : M219) : M220",
       "numeric": null
     },
@@ -9223,7 +9231,7 @@
         "RivalAverage": "SphereTasks/Part2.lean#L216",
         "InnerValues": "SphereStatements.lean#L188"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM222 (hM205 : M205) (hM206 : M206) (hM228 : M228) (hM221 : M221) : M222",
       "numeric": null
     },
@@ -9300,7 +9308,7 @@
         "gap": "SphereTasks/Part2.lean#L167",
         "AtLeastNodes": "SphereTasks/Part2.lean#L17"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM223 (hM205 : M205) (hM206 : M206) (hM228 : M228) (hM221 : M221) : M223",
       "numeric": null
     },
@@ -9331,6 +9339,7 @@
         "SphereTasks.Part2"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "将严格比较失败转为共同平均竞争者，再由大指数极限约束最高内积及其重数。",
@@ -9375,7 +9384,7 @@
         "maxDot": "SphereTasks/Common.lean#L24",
         "gap": "SphereTasks/Part2.lean#L167"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM224 (hM210 : M210) (hM217 : M217) : M224",
       "numeric": null
     },
@@ -9459,7 +9468,7 @@
         "RivalAverage": "SphereTasks/Part2.lean#L216",
         "InnerValues": "SphereStatements.lean#L188"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM225 (hM205 : M205) (hM206 : M206) (hM228 : M228) : M225",
       "numeric": null
     },
@@ -10497,7 +10506,7 @@
         "E": "SphereSpace.lean#L10",
         "Gram7": "SphereTasks/Part3.lean#L109"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM310 (hM309 : M309) (hM129 : M129) (hM130 : M130) (hM101 : M101) : M310",
       "numeric": null
     },
@@ -10572,7 +10581,7 @@
         "hasHalf7": "SphereTasks/Part3.lean#L121",
         "dGram": "SphereTasks/Part3.lean#L14"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM311 (hM303 : M303) (hM121 : M121) : M311",
       "numeric": null
     },
@@ -10725,7 +10734,7 @@
         "halfHeights": "SphereTasks/Part3.lean#L134",
         "shape": "SphereSpace.lean#L53"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM313 (hM303 : M303) : M313",
       "numeric": null
     },
@@ -10827,6 +10836,7 @@
         "SphereTasks.Part3"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "比较高度圆上的乘积极值，辨认半转分支的最低全等类。",
@@ -10869,7 +10879,7 @@
         "shape": "SphereSpace.lean#L53",
         "reference7": "SphereStatements.lean#L244"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM315 (hM311 : M311) (hM313 : M313) (hM314 : M314) (hM303 : M303) (hM320 : M320) : M315",
       "numeric": null
     },
@@ -11011,7 +11021,7 @@
         "cubeNorm": "SphereTasks/Part3.lean#L15",
         "shape": "SphereSpace.lean#L53"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM317 (hM303 : M303) : M317",
       "numeric": null
     },
@@ -11041,6 +11051,7 @@
         "SphereTasks.Part3"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "定理 4.3"
       ],
@@ -11091,7 +11102,7 @@
         "cubeNorm": "SphereTasks/Part3.lean#L15",
         "shape": "SphereSpace.lean#L53"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM318 (hM315 : M315) (hM316 : M316) (hM317 : M317) : M318",
       "numeric": null
     },
@@ -11285,6 +11296,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "从行矩及异行乘积排除孤点及度数至少三的点、三角形及四边形。",
@@ -11325,7 +11337,7 @@
         "qRef": "SphereTasks/Part3.lean#L192",
         "negativeEdge": "SphereTasks/Part3.lean#L202"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM321 (hM302 : M302) (hM303 : M303) (hM320 : M320) : M321",
       "numeric": null
     },
@@ -11561,7 +11573,7 @@
         "qRef": "SphereTasks/Part3.lean#L192",
         "nearRef": "SphereTasks/Part3.lean#L222"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM324 (hM321 : M321) (hM302 : M302) (hM320 : M320) : M324",
       "numeric": {
         "group": "seven",
@@ -11956,7 +11968,7 @@
         "nodeCoeff": "SphereTasks/Part3.lean#L268",
         "nodeDeriv": "SphereTasks/Part3.lean#L270"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM329 : M329",
       "numeric": null
     },
@@ -12462,6 +12474,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "选取最大四点组，按列长、投影号及两层平方和规范标号。",
@@ -12509,7 +12522,7 @@
         "bestLayers": "SphereTasks/Part3.lean#L325",
         "betaSum": "SphereTasks/Part3.lean#L322"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM336 (hM307 : M307) (hM335 : M335) : M336",
       "numeric": null
     },
@@ -12769,6 +12782,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "将混合二阶矩与十六个跨层点积放在共同水平坐标中比较。",
@@ -12817,7 +12831,7 @@
         "center4": "SphereTasks/Part3.lean#L78",
         "flat4": "SphereTasks/Part3.lean#L363"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM340 (hM307 : M307) (hM335 : M335) : M340",
       "numeric": null
     },
@@ -12893,7 +12907,7 @@
         "capped8": "SphereTasks/Part3.lean#L304",
         "bestHeight": "SphereTasks/Part3.lean#L302"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM341 (hM336 : M336) (hM337 : M337) (hM338 : M338) (hM339 : M339) (hM340 : M340) : M341",
       "numeric": {
         "group": "mirror",
@@ -12977,7 +12991,7 @@
         "capped8": "SphereTasks/Part3.lean#L304",
         "bestHeight": "SphereTasks/Part3.lean#L302"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM342 (hM336 : M336) (hM337 : M337) (hM338 : M338) (hM339 : M339) (hM340 : M340) : M342",
       "numeric": {
         "group": "mirror",
@@ -13013,6 +13027,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "以两长列的最小特征值控制短列水平投影，迭代至二次估计。",
@@ -13052,7 +13067,7 @@
         "beta4": "SphereTasks/Part3.lean#L321",
         "flat4": "SphereTasks/Part3.lean#L363"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM343 (hM307 : M307) : M343",
       "numeric": null
     },
@@ -13129,7 +13144,7 @@
         "Sign": "SphereStatements.lean#L69",
         "flat4": "SphereTasks/Part3.lean#L363"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM344 (hM343 : M343) (hM307 : M307) : M344",
       "numeric": null
     },
@@ -13269,7 +13284,7 @@
         "bestHeight": "SphereTasks/Part3.lean#L302",
         "Squares": "SphereStatements.lean#L202"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM346 (hM336 : M336) (hM338 : M338) (hM307 : M307) : M346",
       "numeric": null
     },
@@ -13436,7 +13451,7 @@
         "fixed": "SphereStatements.lean#L124",
         "Perpendicular": "SphereStatements.lean#L127"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM348 (hM102 : M102) : M348",
       "numeric": null
     },
@@ -13522,7 +13537,7 @@
         "MaxLe": "SphereTasks/Common.lean#L21",
         "moment": "SphereTasks/Common.lean#L25"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM349 (hM347 : M347) (hM348 : M348) (hM122 : M122) : M349",
       "numeric": null
     },
@@ -14972,7 +14987,7 @@
         "E": "SphereSpace.lean#L10",
         "MaxLt": "SphereTasks/Common.lean#L22"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM411 (hM410 : M410) (hM126 : M126) (hM202 : M202) (hM201 : M201) : M411",
       "numeric": null
     },
@@ -15055,7 +15070,7 @@
         "shiftSum": "SphereTasks/Common.lean#L26",
         "qEight": "SphereTasks/Part4.lean#L55"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM412 (hM408 : M408) (hM405 : M405) (hM121 : M121) (hM122 : M122) : M412",
       "numeric": {
         "group": "mirror",
@@ -15244,6 +15259,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 5.4"
       ],
@@ -15304,7 +15320,7 @@
         "MaxLt": "SphereTasks/Common.lean#L22",
         "meanBelow": "SphereTasks/Part4.lean#L100"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM415 (hM412 : M412) (hM413 : M413) (hM414 : M414) (hM201 : M201) (hM122 : M122) (hM405 : M405) : M415",
       "numeric": null
     },
@@ -15890,6 +15906,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 5.5"
       ],
@@ -15943,7 +15960,7 @@
         "shiftSum": "SphereTasks/Common.lean#L26",
         "shape": "SphereSpace.lean#L53"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM423 (hM405 : M405) (hM416 : M416) (hM421 : M421) (hM422 : M422) (hM121 : M121) (hM122 : M122) : M423",
       "numeric": null
     },
@@ -15972,6 +15989,7 @@
         "SphereTasks.Part4"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "推论 5.6"
       ],
@@ -16012,7 +16030,7 @@
         "UniqueMin": "SphereTasks/Common.lean#L35",
         "antiprism": "SphereTasks/Common.lean#L68"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM424 (hM416 : M416) (hM423 : M423) : M424",
       "numeric": null
     },
@@ -16045,6 +16063,7 @@
         "SphereTasks.Part4"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "推论 5.7"
       ],
@@ -16090,7 +16109,7 @@
         "antiprism": "SphereTasks/Common.lean#L68",
         "shape": "SphereSpace.lean#L53"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM425 (hM420 : M420) (hM421 : M421) (hM422 : M422) (hM416 : M416) (hM122 : M122) : M425",
       "numeric": null
     },
@@ -16126,6 +16145,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "引理 5.8"
       ],
@@ -16172,7 +16192,7 @@
         "sharedH": "SphereTasks/Part4.lean#L179",
         "Realizable": "SphereStatements.lean#L35"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM426 (hM348 : M348) (hM402 : M402) (hM405 : M405) (hM416 : M416) (hM423 : M423) : M426",
       "numeric": null
     },
@@ -16611,7 +16631,7 @@
         "Sign": "SphereStatements.lean#L69",
         "angleDot": "SphereTasks/Part4.lean#L335"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM432 : M432",
       "numeric": null,
       "referenceCheck": "python -X utf8 -B ../论文全文/cert/check.py mirror"
@@ -16642,6 +16662,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "把正五边形的插值式转到 Fourier 基，估计前三个非常数系数。",
@@ -16679,7 +16700,7 @@
         "cubicAt": "SphereTasks/Part4.lean#L83",
         "expPot": "SphereTasks/Common.lean#L28"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM433 (hM407 : M407) : M433",
       "numeric": null
     },
@@ -16769,7 +16790,7 @@
         "dot": "SphereStatements.lean#L33",
         "shape": "SphereSpace.lean#L53"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM434 (hM433 : M433) (hM407 : M407) (hM201 : M201) : M434",
       "numeric": null
     },
@@ -17040,7 +17061,7 @@
         "qEight": "SphereTasks/Part4.lean#L55",
         "Realizable": "SphereStatements.lean#L35"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM437 (hM435 : M435) (hM436 : M436) (hM427 : M427) (hM405 : M405) (hM402 : M402) (hM121 : M121) (hM122 : M122) : M437",
       "numeric": null
     },
@@ -17369,7 +17390,7 @@
         "Realizable": "SphereStatements.lean#L35",
         "rotOrder": "SphereTasks/Part4.lean#L418"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM441 (hM410 : M410) : M441",
       "numeric": null
     },
@@ -17545,7 +17566,7 @@
         "triangles7": "SphereTasks/Part3.lean#L175",
         "doubleSquares": "SphereTasks/Part4.lean#L421"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM443 (hM441 : M441) (hM437 : M437) : M443",
       "numeric": null
     },
@@ -17618,7 +17639,7 @@
         "crossRing": "SphereTasks/Part4.lean#L444",
         "Spectrum": "SphereTasks/Common.lean#L29"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM444 (hM406 : M406) (hM201 : M201) (hM202 : M202) : M444",
       "numeric": null
     },
@@ -17771,7 +17792,7 @@
         "sqMin": "SphereTasks/Part3.lean#L428",
         "squareEnergy": "SphereTasks/Part4.lean#L56"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM446 (hM405 : M405) (hM406 : M406) (hM201 : M201) (hM202 : M202) : M446",
       "numeric": null
     },
@@ -18090,7 +18111,7 @@
         "ringBox": "SphereTasks/Part4.lean#L470",
         "ringStationary": "SphereTasks/Part4.lean#L473"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM450 (hM202 : M202) (hM201 : M201) : M450",
       "numeric": null,
       "referenceCheck": "python -X utf8 -B ../论文全文/cert/check.py exclude"
@@ -18357,7 +18378,7 @@
         "s4Equations": "SphereTasks/Part4.lean#L524",
         "s4Average": "SphereTasks/Part4.lean#L520"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM453 (hM125 : M125) : M453",
       "numeric": null
     },
@@ -18433,7 +18454,7 @@
         "s4Average": "SphereTasks/Part4.lean#L520",
         "s4Difference": "SphereTasks/Part4.lean#L538"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM454 : M454",
       "numeric": null
     },
@@ -18577,7 +18598,7 @@
         "s4Param": "SphereTasks/Part4.lean#L522",
         "s4Difference": "SphereTasks/Part4.lean#L538"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM456 (hM455 : M455) : M456",
       "numeric": null
     },
@@ -18665,7 +18686,7 @@
         "twoS4": "SphereTasks/Part4.lean#L516",
         "s4Cost": "SphereTasks/Part4.lean#L519"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM457 (hM453 : M453) (hM454 : M454) (hM456 : M456) (hM125 : M125) : M457",
       "numeric": null
     },
@@ -18740,7 +18761,7 @@
         "containsD2": "SphereTasks/Part4.lean#L577",
         "twoParity": "SphereTasks/Part4.lean#L579"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM458 (hM437 : M437) (hM201 : M201) (hM202 : M202) : M458",
       "numeric": null
     },
@@ -18821,7 +18842,7 @@
         "dot": "SphereStatements.lean#L33",
         "expPot": "SphereTasks/Common.lean#L28"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM459 (hM406 : M406) (hM205 : M205) : M459",
       "numeric": null
     },
@@ -19452,7 +19473,7 @@
         "onSlice": "SphereTasks/Part1B.lean#L99",
         "shape": "SphereSpace.lean#L53"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM501 (hM101 : M101) (hM102 : M102) (hM110 : M110) (hM130 : M130) : M501",
       "numeric": null
     },
@@ -20978,7 +20999,7 @@
         "Rotational": "SphereTasks/Common.lean#L39",
         "codeGrowth": "SphereTasks/Part5.lean#L214"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM520 (hM517 : M517) (hM130 : M130) (hM146 : M146) : M520",
       "numeric": null
     },
@@ -21062,7 +21083,7 @@
         "optSeven": "SphereTasks/Part5.lean#L210",
         "sevenForce": "SphereTasks/Part5.lean#L253"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM521 (hM517 : M517) (hM125 : M125) : M521",
       "numeric": {
         "group": "near",
@@ -21150,7 +21171,7 @@
         "shape": "SphereSpace.lean#L53",
         "gapPoints": "SphereTasks/Part5.lean#L203"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM522 (hM518 : M518) (hM520 : M520) (hM521 : M521) : M522",
       "numeric": null
     },
@@ -21338,7 +21359,7 @@
         "codeM": "SphereTasks/Part5.lean#L197",
         "sevenXi": "SphereTasks/Part5.lean#L280"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM524 (hM523 : M523) : M524",
       "numeric": {
         "group": "near",
@@ -22192,7 +22213,7 @@
         "codeQ": "SphereTasks/Part5.lean#L198",
         "contact8Rank": "SphereTasks/Part5.lean#L357"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM534 (hM130 : M130) (hM146 : M146) (hM519 : M519) : M534",
       "numeric": null,
       "referenceCheck": "python -X utf8 -B ../论文全文/cert/check.py near"
@@ -22298,7 +22319,7 @@
         "xyz": "SphereStatements.lean#L63",
         "oddCurvature": "SphereTasks/Part5.lean#L388"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM535 (hM125 : M125) (hM534 : M534) : M535",
       "numeric": null,
       "referenceCheck": "python -X utf8 -B ../论文全文/cert/check.py near"
@@ -23298,7 +23319,7 @@
         "codeQ": "SphereTasks/Part5.lean#L198",
         "quarticData": "SphereTasks/Part5.lean#L523"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM546 (hM536 : M536) : M546",
       "numeric": {
         "group": "near",
@@ -23711,7 +23732,7 @@
         "codeQ": "SphereTasks/Part5.lean#L198",
         "EdgeRank": "SphereTasks/Common.lean#L56"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM551 (hM534 : M534) : M551",
       "numeric": null
     },
@@ -23748,6 +23769,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 8.1"
       ],
@@ -23810,7 +23832,7 @@
         "OpenPart": "SphereTasks/Common.lean#L59",
         "D4d": "SphereStatements.lean#L82"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM552 (hM109 : M109) (hM505 : M505) (hM507 : M507) (hM536 : M536) (hM539 : M539) (hM543 : M543) (hM551 : M551) : M552",
       "numeric": null
     },
@@ -23847,6 +23869,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 8.1"
       ],
@@ -23901,7 +23924,7 @@
         "OpenPart": "SphereTasks/Common.lean#L59",
         "D2": "SphereStatements.lean#L78"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM553 (hM108 : M108) (hM505 : M505) (hM507 : M507) (hM536 : M536) (hM539 : M539) (hM543 : M543) (hM550 : M550) : M553",
       "numeric": null
     },
@@ -23938,6 +23961,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 8.1"
       ],
@@ -23992,7 +24016,7 @@
         "OpenPart": "SphereTasks/Common.lean#L59",
         "C2v": "SphereStatements.lean#L74"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM554 (hM108 : M108) (hM505 : M505) (hM507 : M507) (hM536 : M536) (hM539 : M539) (hM543 : M543) (hM550 : M550) : M554",
       "numeric": null
     },
@@ -24028,6 +24052,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 8.1"
       ],
@@ -24077,7 +24102,7 @@
         "OpenPart": "SphereTasks/Common.lean#L59",
         "C2": "SphereStatements.lean#L73"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM555 (hM107 : M107) (hM505 : M505) (hM507 : M507) (hM541 : M541) (hM544 : M544) (hM550 : M550) : M555",
       "numeric": null
     },
@@ -24249,6 +24274,7 @@
         "SphereTasks.Part5"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "求对数高度根并用防碰撞和编码比较确定正幂律高度的两个极限。",
@@ -24294,7 +24320,7 @@
         "rieszNormal": "SphereTasks/Part5.lean#L636",
         "antiprism": "SphereTasks/Common.lean#L68"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM558 (hM519 : M519) (hM557 : M557) : M558",
       "numeric": null
     },
@@ -24677,7 +24703,7 @@
         "shape": "SphereSpace.lean#L53",
         "antiprism": "SphereTasks/Common.lean#L68"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM563 (hM121 : M121) (hM122 : M122) (hM333 : M333) (hM422 : M422) (hM561 : M561) : M563",
       "numeric": null
     },
@@ -24786,6 +24812,7 @@
         "SphereTasks.Part5"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "定理 8.2"
       ],
@@ -24824,7 +24851,7 @@
         "expPot": "SphereTasks/Common.lean#L28",
         "antiprism": "SphereTasks/Common.lean#L68"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM565 (hM556 : M556) (hM564 : M564) : M565",
       "numeric": null
     },
@@ -25135,7 +25162,7 @@
         "Squares": "SphereStatements.lean#L202",
         "shape": "SphereSpace.lean#L53"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM569 (hM121 : M121) (hM122 : M122) (hM124 : M124) (hM347 : M347) (hM351 : M351) : M569",
       "numeric": null
     },
@@ -25281,7 +25308,7 @@
         "shape": "SphereSpace.lean#L53",
         "cubeRep": "SphereTasks/Part5.lean#L754"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM571 (hM569 : M569) (hM570 : M570) : M571",
       "numeric": null
     },
@@ -25315,6 +25342,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "按立方体符号函数展开速度，计算十二边总秩和两组行差加框架的联合秩。",
@@ -25356,7 +25384,7 @@
         "cubeRep": "SphereTasks/Part5.lean#L754",
         "cubeSigns": "SphereTasks/Part5.lean#L751"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM572 (hM129 : M129) : M572",
       "numeric": null
     },
@@ -25869,6 +25897,7 @@
         "SphereTasks.Part5"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "定理 8.4"
       ],
@@ -25917,7 +25946,7 @@
         "moment": "SphereTasks/Common.lean#L25",
         "AsZ": "SphereTasks/Part3.lean#L442"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM579 (hM122 : M122) (hM351 : M351) (hM578 : M578) : M579",
       "numeric": null
     },
@@ -27771,7 +27800,7 @@
         "OpenPart": "SphereTasks/Common.lean#L59",
         "D5h": "SphereStatements.lean#L80"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM607 (hM106 : M106) (hM606 : M606) (hM211 : M211) : M607",
       "numeric": null
     },
@@ -27929,7 +27958,7 @@
         "bipyramid": "SphereTasks/Common.lean#L71",
         "Nondegenerate": "SphereTasks/Common.lean#L51"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM609 (hM608 : M608) (hM125 : M125) (hM130 : M130) : M609",
       "numeric": null,
       "referenceCheck": "python -X utf8 -B ../论文全文/cert/check.py seven"
@@ -28015,7 +28044,7 @@
         "invOne": "SphereTasks/Part6.lean#L10",
         "inPentSlice": "SphereTasks/Part6.lean#L93"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM610 (hM125 : M125) (hM129 : M129) (hM130 : M130) : M610",
       "numeric": null,
       "referenceCheck": "python -X utf8 -B ../论文全文/cert/check.py seven"
@@ -28046,6 +28075,7 @@
         "SphereTasks.Part6"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "刻画两个不变量的实际可行域，分别计算边界和内部的平面原像数。",
@@ -28103,7 +28133,7 @@
       "definitions": {
         "pentInvariant": "SphereTasks/Part6.lean#L111"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM611 : M611",
       "numeric": null
     },
@@ -29990,7 +30020,7 @@
         "EdgeRank": "SphereTasks/Common.lean#L56",
         "InnerValues": "SphereStatements.lean#L188"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM634 (hM633 : M633) : M634",
       "numeric": null
     },
@@ -30479,7 +30509,7 @@
         "signedHeights": "SphereTasks/Part7.lean#L20",
         "MaxLt": "SphereTasks/Common.lean#L22"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM702 (hM410 : M410) (hM437 : M437) (hM466 : M466) : M702",
       "numeric": null
     },
@@ -30647,7 +30677,7 @@
         "shape": "SphereSpace.lean#L53",
         "signedHeights": "SphereTasks/Part7.lean#L20"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM704 (hM702 : M702) (hM703 : M703) (hM121 : M121) (hM122 : M122) (hM402 : M402) (hM416 : M416) : M704",
       "numeric": null
     },
@@ -30730,7 +30760,7 @@
         "rimRadius": "SphereTasks/Part7.lean#L9",
         "planeForce": "SphereTasks/Part7.lean#L62"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM705 : M705",
       "numeric": null,
       "referenceCheck": "python -X utf8 -B ../论文全文/cert/lean/check_lean.py .lake/packages"
@@ -30812,7 +30842,7 @@
         "signedHeights": "SphereTasks/Part7.lean#L20",
         "fourStationary": "SphereTasks/Part7.lean#L22"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM706 (hM701 : M701) (hM202 : M202) (hM201 : M201) : M706",
       "numeric": null
     },
@@ -30893,7 +30923,7 @@
         "signedHeights": "SphereTasks/Part7.lean#L20",
         "fourStationary": "SphereTasks/Part7.lean#L22"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM707 (hM701 : M701) (hM705 : M705) (hM401 : M401) : M707",
       "numeric": null
     },
@@ -31143,7 +31173,7 @@
         "sortedSeven": "SphereTasks/Part7.lean#L112",
         "pairedCritical": "SphereTasks/Part7.lean#L109"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM710 : M710",
       "numeric": null
     },
@@ -31229,7 +31259,7 @@
         "oneFixed": "SphereTasks/Part7.lean#L104",
         "pairedCritical": "SphereTasks/Part7.lean#L109"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM711 : M711",
       "numeric": null
     },
@@ -31325,7 +31355,7 @@
         "reference7": "SphereStatements.lean#L244",
         "sevenRegion": "SphereTasks/Part7.lean#L123"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM712 (hM320 : M320) (hM711 : M711) (hM430 : M430) (hM432 : M432) : M712",
       "numeric": {
         "group": "mirror",
@@ -31417,7 +31447,7 @@
         "pairedCritical": "SphereTasks/Part7.lean#L109",
         "oneFixed": "SphereTasks/Part7.lean#L104"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM713 (hM711 : M711) : M713",
       "numeric": null
     },
@@ -31512,7 +31542,7 @@
         "pairedCritical": "SphereTasks/Part7.lean#L109",
         "oneFixed": "SphereTasks/Part7.lean#L104"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM714 (hM711 : M711) : M714",
       "numeric": {
         "group": "mirror",
@@ -31607,7 +31637,7 @@
         "Energy": "SphereStatements.lean#L26",
         "dot": "SphereStatements.lean#L33"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM715 : M715",
       "numeric": {
         "group": "mirror",
@@ -31900,6 +31930,7 @@
         "SphereTasks.Part7"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "引理 10.14",
         "引理 10.15"
@@ -31969,7 +32000,7 @@
         "mirrorCritical8": "SphereTasks/Part7.lean#L189",
         "compareFromFive": "SphereTasks/Part7.lean#L203"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM719 (hM126 : M126) (hM415 : M415) (hM426 : M426) (hM211 : M211) : M719",
       "numeric": null
     },
@@ -32045,7 +32076,7 @@
         "fourFixed": "SphereTasks/Part7.lean#L221",
         "fourAngles": "SphereTasks/Part7.lean#L227"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM720 (hM415 : M415) : M720",
       "numeric": null
     },
@@ -32145,7 +32176,7 @@
         "fourFixed": "SphereTasks/Part7.lean#L221",
         "mirrorCritical8": "SphereTasks/Part7.lean#L189"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM721 (hM202 : M202) (hM401 : M401) (hM201 : M201) : M721",
       "numeric": {
         "group": "mirror",
@@ -32237,7 +32268,7 @@
         "shiftSum": "SphereTasks/Common.lean#L26",
         "antiprism": "SphereTasks/Common.lean#L68"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM722 : M722",
       "numeric": null
     },
@@ -32325,7 +32356,7 @@
         "antiprism": "SphereTasks/Common.lean#L68",
         "innerHeight": "SphereTasks/Part7.lean#L200"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM723 (hM428 : M428) (hM429 : M429) (hM430 : M430) (hM431 : M431) (hM432 : M432) : M723",
       "numeric": {
         "group": "mirror",
@@ -32778,7 +32809,7 @@
         "shiftSum": "SphereTasks/Common.lean#L26",
         "antiprism": "SphereTasks/Common.lean#L68"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM728 (hM427 : M427) : M728",
       "numeric": {
         "group": "mirror",
@@ -32880,7 +32911,7 @@
         "twoFixed": "SphereTasks/Part7.lean#L335",
         "twoNarrow": "SphereTasks/Part7.lean#L340"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM729 (hM428 : M428) (hM429 : M429) (hM430 : M430) (hM431 : M431) (hM432 : M432) : M729",
       "numeric": {
         "group": "mirror",
@@ -32981,7 +33012,7 @@
         "twoMid": "SphereTasks/Part7.lean#L345",
         "twoHigh": "SphereTasks/Part7.lean#L355"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM730 (hM428 : M428) (hM429 : M429) (hM430 : M430) (hM431 : M431) : M730",
       "numeric": {
         "group": "mirror",
@@ -33014,6 +33045,7 @@
         "SphereTasks.Part7"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "用两个镜像对的内部边和同侧边联立消元，将最大内积低端的坐标界解析收紧。",
@@ -33053,7 +33085,7 @@
         "MaxLe": "SphereTasks/Common.lean#L21",
         "twoLow": "SphereTasks/Part7.lean#L383"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM731 : M731",
       "numeric": null
     },
@@ -33164,7 +33196,7 @@
         "MaxLe": "SphereTasks/Common.lean#L21",
         "mirrorCritical8": "SphereTasks/Part7.lean#L189"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM732 (hM202 : M202) (hM401 : M401) (hM201 : M201) : M732",
       "numeric": {
         "group": "mirror",
@@ -33273,7 +33305,7 @@
         "twoMid": "SphereTasks/Part7.lean#L345",
         "mirrorCritical8": "SphereTasks/Part7.lean#L189"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM733 (hM202 : M202) (hM401 : M401) (hM201 : M201) : M733",
       "numeric": {
         "group": "mirror",
@@ -33381,7 +33413,7 @@
         "shiftSum": "SphereTasks/Common.lean#L26",
         "antiprism": "SphereTasks/Common.lean#L68"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM734 (hM416 : M416) (hM423 : M423) (hM426 : M426) (hM428 : M428) : M734",
       "numeric": null
     },
@@ -33781,7 +33813,7 @@
         "countAtLeast": "SphereTasks/Part8AB.lean#L41",
         "shiftSum": "SphereTasks/Common.lean#L26"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM803 (hM121 : M121) (hM122 : M122) (hM407 : M407) : M803",
       "numeric": null
     },
@@ -33868,7 +33900,7 @@
         "MaxLe": "SphereTasks/Common.lean#L21",
         "shape": "SphereSpace.lean#L53"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM804 (hM101 : M101) : M804",
       "numeric": null
     },
@@ -33955,7 +33987,7 @@
         "MaxLe": "SphereTasks/Common.lean#L21",
         "shape": "SphereSpace.lean#L53"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM805 (hM101 : M101) : M805",
       "numeric": null
     },
@@ -34132,7 +34164,7 @@
         "mixedA": "SphereTasks/Part8AB.lean#L80",
         "P8bound": "SphereTasks/Part8AB.lean#L64"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM807 (hM804 : M804) (hM805 : M805) (hM806 : M806) (hM202 : M202) (hM829 : M829) : M807",
       "numeric": null
     },
@@ -34410,7 +34442,7 @@
         "designArc": "SphereTasks/Part8AB.lean#L128",
         "reference7": "SphereStatements.lean#L244"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM811 (hM101 : M101) (hM320 : M320) : M811",
       "numeric": null
     },
@@ -34652,7 +34684,7 @@
         "Energy": "SphereStatements.lean#L26",
         "dot": "SphereStatements.lean#L33"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM814 (hM811 : M811) (hM812 : M812) (hM813 : M813) (hM403 : M403) (hM121 : M121) (hM122 : M122) : M814",
       "numeric": null
     },
@@ -35281,7 +35313,7 @@
         "centerRange": "SphereTasks/Part8AB.lean#L226",
         "tailDerivative": "SphereTasks/Part8AB.lean#L229"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM822 (hM821 : M821) : M822",
       "numeric": null
     },
@@ -35350,7 +35382,7 @@
         "centerRange": "SphereTasks/Part8AB.lean#L226",
         "tailDerivative": "SphereTasks/Part8AB.lean#L229"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM823 (hM821 : M821) (hM822 : M822) : M823",
       "numeric": null
     },
@@ -35627,6 +35659,7 @@
         "SphereTasks.Part8AB"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "定理 B.4"
       ],
@@ -35668,7 +35701,7 @@
         "signedHeights": "SphereTasks/Part7.lean#L20",
         "jointQ": "SphereTasks/Part3.lean#L429"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM827 (hM701 : M701) : M827",
       "numeric": null
     },
@@ -35744,7 +35777,7 @@
         "moment": "SphereTasks/Common.lean#L25",
         "AsZ": "SphereTasks/Part3.lean#L442"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM828 (hM827 : M827) (hM351 : M351) (hM122 : M122) : M828",
       "numeric": null
     },
@@ -36059,7 +36092,7 @@
         "gramEdges": "SphereTasks/Part8C.lean#L15",
         "gramTangent": "SphereTasks/Part8C.lean#L19"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM852 (hM125 : M125) (hM129 : M129) (hM130 : M130) : M852",
       "numeric": null
     },
@@ -36085,6 +36118,7 @@
         "SphereTasks.Part8C"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "按投影矩阵在各组内的行和反复细分，以稳定时的组指示向量确定最粗细分。",
@@ -36125,7 +36159,7 @@
         "preservesClasses": "SphereTasks/Part8C.lean#L29",
         "constantOnEdges": "SphereTasks/Part8C.lean#L22"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM853 : M853",
       "numeric": null
     },
@@ -36214,7 +36248,7 @@
         "Tangent": "SphereTasks/Common.lean#L38",
         "edgeVelocity": "SphereTasks/Part8C.lean#L16"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM854 (hM852 : M852) (hM130 : M130) : M854",
       "numeric": null
     },
@@ -36291,7 +36325,7 @@
         "outerSeven": "SphereTasks/Part8C.lean#L89",
         "outerRank": "SphereTasks/Part8C.lean#L92"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM855 : M855",
       "numeric": null
     },
@@ -36600,7 +36634,7 @@
         "Tangent": "SphereTasks/Common.lean#L38",
         "edgeVelocity": "SphereTasks/Part8C.lean#L16"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM859 (hM855 : M855) : M859",
       "numeric": null
     },
@@ -36743,7 +36777,7 @@
         "repeatedEdges": "SphereTasks/Part8C.lean#L102",
         "gramEdges": "SphereTasks/Part8C.lean#L15"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM861 (hM852 : M852) (hM855 : M855) : M861",
       "numeric": null
     },
@@ -37037,7 +37071,7 @@
         "edgeClasses": "SphereTasks/Part8C.lean#L25",
         "tangentRank7": "SphereTasks/Part8C.lean#L105"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM865 (hM129 : M129) : M865",
       "numeric": null
     },
@@ -37566,7 +37600,7 @@
         "cCertificate": "SphereTasks/Part8C.lean#L280",
         "Centered": "SphereTasks/Common.lean#L16"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM872 (hM602 : M602) (hM871 : M871) (hM122 : M122) : M872",
       "numeric": null
     },
@@ -37637,7 +37671,7 @@
         "cReference": "SphereTasks/Part8C.lean#L289",
         "cPoly": "SphereTasks/Part8C.lean#L255"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM873 (hM871 : M871) (hM872 : M872) : M873",
       "numeric": null
     },
