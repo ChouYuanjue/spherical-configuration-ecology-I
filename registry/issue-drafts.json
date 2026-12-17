@@ -50,24 +50,9 @@
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M452.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n在有效闭矩形内求正谱严格凸性，并由极点内积分布确定完整群。\n\n由旋转轨道选出北极和交错三角环，若另有五阶旋转则双锥完整群排除三阶。先用逐次能量比较定位，再以两高度驻点方程收紧到严格矩形。在 a 不小于指定代数根的闭矩形上对幂级数逐项求导，方向曲率为正推出严格凸性和固定势下的唯一性。按内积分布识别极点及两环，排除其他点群，结论只针对有三阶旋转的分支。\n\n直接输入为 M443、M444、M448、M449、M450、M451、M402、M401、M442。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM452 (hM443 : M443) (hM444 : M444) (hM448 : M448) (hM449 : M449) (hM450 : M450) (hM451 : M451) (hM402 : M402) (hM401 : M401) (hM442 : M442) : M452\n```\n\n请交付 `formal/SphereProofs/M452.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M452`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
-    "id": "M461",
-    "title": "[M461] 有限保向子群的三种低阶可能",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M461.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n用满秩证明完整群有限，再由半转交换性列出低阶保向子群。\n\n满秩保证保持全部标号的正交变换只能是恒等，完整群因而忠实作用在有限集合上。将有限阶保向变换写成绕轴旋转，用适当幂把原始旋角化成标准旋角。若不存在高阶旋转，每个非恒等元都是半转，元素自逆使群交换。两半转交换迫使轴相同或垂直，两个垂直轴又给第三轴，三种保向子群即穷尽。\n\n直接输入为 M411。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM461 (hM411 : M411) : M461\n```\n\n请交付 `formal/SphereProofs/M461.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M461`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M462",
-    "title": "[M462] 平凡保向子群的反向扩张",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M462.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n在保向子群平凡时区分反演和镜面，再按固定数列轨道。\n\n反向元素构成一个陪集，保向子群平凡时至多一个反向元素，其平方为恒等。中心反演被七点奇数性和八点对跖排除分别否定。仅剩平面反射，七点镜面固定五点以上将回到双锥，与保向子群平凡矛盾；八点用镜面固定点数定理。最后逐一把面上单点及面外点对写入完整群轨道表。\n\n直接输入为 M434、M437、M440、M102。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM462 (hM434 : M434) (hM437 : M437) (hM440 : M440) (hM102 : M102) : M462\n```\n\n请交付 `formal/SphereProofs/M462.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M462`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
     "id": "M463",
     "title": "[M463] 单一半转轴的反向扩张",
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M463.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n按唯一轴上作用区分反向扩张，排除反演和四重旋转反射。\n\n每个反向元素都保持唯一半转轴。若逐点保持此轴，水平部分为反射，与半转相乘给垂直镜面。若反转此轴，水平部分为旋转，平方只可能为恒等或半转；前者导致中心反演，后者使完整群为四重旋转反射群。七点按轨道奇偶性排除，八点用驻点定理。无反向扩张时直接数轴上点及半转点对。\n\n直接输入为 M457、M126、M202、M437、M201。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM463 (hM457 : M457) (hM126 : M126) (hM202 : M202) (hM437 : M437) (hM201 : M201) : M463\n```\n\n请交付 `formal/SphereProofs/M463.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M463`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M465",
-    "title": "[M465] 三条半转轴的正规化与轨道",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M465.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n正规化三个半转轴，按轴置换及轨道奇偶性确定二面体扩张。\n\n在二面体旋转群作用下轨道均长二或四，故七点不可能。八点已有两个相反符号的非退化轨道。正规化该旋转群的反向变换必须置换三条轴，其置换平方恒等。恒等置换引入中心反演，换位则符号乘积为正，分别保持两轨道。将交换轴的反射与旋转群合并并选取标准坐标，辨认完整群及两个四点轨道。\n\n直接输入为 M458、M437。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM465 (hM458 : M458) (hM437 : M437) : M465\n```\n\n请交付 `formal/SphereProofs/M465.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M465`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
     "id": "M504",
@@ -113,11 +98,6 @@
     "id": "M529",
     "title": "[M529] 七点两支的有限罚项与唯一性",
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M529.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n按活跃行数与核上曲率延拓两种七点最低类，确定临界等号归属。\n\n分别在中心的九条活跃边和镜面顶点的十一条活跃边上核对微分秩、正乘子及约束切向海森矩阵。固定原指数和罚项系数，先取充分小的放宽量，再取充分大的有限罚项指数。用紧性及局部唯一性得到唯一全局全等类，核实完整群及轨道分拆。纯临界值归入中心，不声称阈值对指数一致。\n\n直接输入为 M501、M507、M509、M512、M521、M526、M527。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM529 (hM501 : M501) (hM507 : M507) (hM509 : M509) (hM512 : M512) (hM521 : M521) (hM526 : M526) (hM527 : M527) : M529\n```\n\n请交付 `formal/SphereProofs/M529.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M529`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M535",
-    "title": "[M535] 八点步距二乘子与奇方向的正曲率",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M535.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n求八点步距二的正乘子，计算半转奇方向及扭转方向的正曲率。\n\n沿统一平方高度变化求目标对步距二接触的乘子，用严格凸性和单调性判正。求约束切向二次型时须加入乘子乘边的二次变分。按循环移位分解，半转奇空间模旋转后只余二维，检查代表方向的曲率。扭转方向的正性可由双曲正切小于正自变量得到。有限求和参照 cert/near/near.py 的 exact8。\n\n直接输入为 M125、M534。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM535 (hM125 : M125) (hM534 : M534) : M535\n```\n\n请交付 `formal/SphereProofs/M535.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M535`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
     "id": "M537",

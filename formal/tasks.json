@@ -19004,6 +19004,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "用满秩证明完整群有限，再由半转交换性列出低阶保向子群。",
@@ -19047,7 +19048,7 @@
         "C2": "SphereStatements.lean#L73",
         "D2": "SphereStatements.lean#L78"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM461 (hM411 : M411) : M461",
       "numeric": null
     },
@@ -19081,6 +19082,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "在保向子群平凡时区分反演和镜面，再按固定数列轨道。",
@@ -19123,7 +19125,7 @@
         "Cs": "SphereStatements.lean#L72",
         "Trivial": "SphereStatements.lean#L52"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM462 (hM434 : M434) (hM437 : M437) (hM440 : M440) (hM102 : M102) : M462",
       "numeric": null
     },
@@ -19313,6 +19315,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "正规化三个半转轴，按轴置换及轨道奇偶性确定二面体扩张。",
@@ -19354,7 +19357,7 @@
         "HasType": "SphereStatements.lean#L87",
         "D2d": "SphereStatements.lean#L84"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM465 (hM458 : M458) (hM437 : M437) : M465",
       "numeric": null
     },
@@ -22309,6 +22312,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "求八点步距二的正乘子，计算半转奇方向及扭转方向的正曲率。",
@@ -22376,7 +22380,7 @@
         "xyz": "SphereStatements.lean#L63",
         "oddCurvature": "SphereTasks/Part5.lean#L388"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM535 (hM125 : M125) (hM534 : M534) : M535",
       "numeric": null,
       "referenceCheck": "python -X utf8 -B ../论文全文/cert/check.py near"

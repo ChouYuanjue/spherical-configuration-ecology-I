@@ -7101,21 +7101,26 @@
       "kind": "普通",
       "coding": false,
       "external": false,
-      "state": "已认领",
+      "state": "已验收",
       "issue": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/173",
-      "claim": {
-        "owner": "ChouYuanjue",
-        "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/173#issuecomment-7804150633",
-        "scope": "全题"
-      },
+      "claim": {},
       "inputs": [
         "M411"
       ],
       "users": [
         "M466"
       ],
-      "review": {},
-      "card": "formal/任务卡/M461.md"
+      "review": {
+        "scope": "merged",
+        "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/778",
+        "reviewer": "Phat-137",
+        "commit": "6f8c54d5dab33d0d3b47f66d6b3e50f72145973a",
+        "evidence": "audit/reports/6f8c54d5dab33d0d3b47f66d6b3e50f72145973a.json",
+        "digest": "bc0951c18228d03676e3d629f7a5ab8fab4b01749a21aee4e55670c727e7fc3f",
+        "author": "ChouYuanjue"
+      },
+      "card": "formal/任务卡/M461.md",
+      "lines": 753
     },
     {
       "id": "M462",
@@ -7125,13 +7130,9 @@
       "kind": "普通",
       "coding": false,
       "external": false,
-      "state": "已认领",
+      "state": "已验收",
       "issue": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/174",
-      "claim": {
-        "owner": "ChouYuanjue",
-        "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/174#issuecomment-7804153035",
-        "scope": "全题"
-      },
+      "claim": {},
       "inputs": [
         "M434",
         "M437",
@@ -7141,8 +7142,17 @@
       "users": [
         "M466"
       ],
-      "review": {},
-      "card": "formal/任务卡/M462.md"
+      "review": {
+        "scope": "merged",
+        "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/776",
+        "reviewer": "Phat-137",
+        "commit": "9a6847a617cd9cf62ee91d6c6f10c6f8a6dc3dc9",
+        "evidence": "audit/reports/9a6847a617cd9cf62ee91d6c6f10c6f8a6dc3dc9.json",
+        "digest": "c35a3c68086a33f02515dd52aca08b312e92acf72af076221e60157fbbea75ef",
+        "author": "ChouYuanjue"
+      },
+      "card": "formal/任务卡/M462.md",
+      "lines": 698
     },
     {
       "id": "M463",
@@ -7207,13 +7217,9 @@
       "kind": "普通",
       "coding": false,
       "external": false,
-      "state": "已认领",
+      "state": "已验收",
       "issue": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/177",
-      "claim": {
-        "owner": "ChouYuanjue",
-        "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/177#issuecomment-7804160071",
-        "scope": "全题"
-      },
+      "claim": {},
       "inputs": [
         "M458",
         "M437"
@@ -7221,8 +7227,17 @@
       "users": [
         "M466"
       ],
-      "review": {},
-      "card": "formal/任务卡/M465.md"
+      "review": {
+        "scope": "merged",
+        "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/777",
+        "reviewer": "Phat-137",
+        "commit": "6e9c9512f13a5d31035ab6646c8ff359f5918913",
+        "evidence": "audit/reports/6e9c9512f13a5d31035ab6646c8ff359f5918913.json",
+        "digest": "ed28b9f9d57792a1fa61e8b408394f8e273ad2f2cdf09414fa2400202183e979",
+        "author": "ChouYuanjue"
+      },
+      "card": "formal/任务卡/M465.md",
+      "lines": 1301
     },
     {
       "id": "M466",
@@ -8295,13 +8310,9 @@
       "kind": "普通",
       "coding": false,
       "external": false,
-      "state": "已认领",
+      "state": "已验收",
       "issue": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/207",
-      "claim": {
-        "owner": "ChouYuanjue",
-        "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/207#issuecomment-7802827615",
-        "scope": "全题"
-      },
+      "claim": {},
       "inputs": [
         "M125",
         "M534"
@@ -8315,8 +8326,17 @@
         "M547",
         "M549"
       ],
-      "review": {},
-      "card": "formal/任务卡/M535.md"
+      "review": {
+        "scope": "merged",
+        "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/779",
+        "reviewer": "Phat-137",
+        "commit": "38404d13dad4687bc3700ae5a2daa131f38dc755",
+        "evidence": "audit/reports/38404d13dad4687bc3700ae5a2daa131f38dc755.json",
+        "digest": "d11207c916d153a2aa7fe49ddd8d92e36d4ededab6cf367babdf9bd40d152695",
+        "author": "ChouYuanjue"
+      },
+      "card": "formal/任务卡/M535.md",
+      "lines": 808
     },
     {
       "id": "M536",
