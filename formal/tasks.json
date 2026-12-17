@@ -1986,6 +1986,7 @@
         "SphereTasks.Part1B"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "沿各点大圆运动逐边求两次导数，明确能量二次型的曲率项。",
@@ -2034,7 +2035,7 @@
         "firstVar": "SphereTasks/Common.lean#L42",
         "secondVar": "SphereTasks/Common.lean#L45"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM125 : M125",
       "numeric": null
     },
@@ -2073,6 +2074,7 @@
         "SphereTasks.Part1B"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "从最低性的弱比较得到逐点投影合力为零和二次变分非负。",
@@ -2114,7 +2116,7 @@
         "Tangent": "SphereTasks/Common.lean#L38",
         "secondVar": "SphereTasks/Common.lean#L45"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM126 (hM125 : M125) : M126",
       "numeric": null
     },
@@ -2144,6 +2146,7 @@
         "SphereTasks.Part1B"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "在公共法向代入任意系数列，推出应力半正定并消去原坐标。",
@@ -2190,7 +2193,7 @@
         "vStress": "SphereTasks/Part1B.lean#L74",
         "vGram": "SphereTasks/Part1B.lean#L71"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM127 (hM126 : M126) : M127",
       "numeric": null
     },
@@ -7576,6 +7579,7 @@
         "SphereTasks.Part2"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "将指数的多项式因子吸收到稍大指数中，逐阶求导并说明非零正谱给严格正值。",
@@ -7619,7 +7623,7 @@
         "Laplace": "SphereTasks/Part2.lean#L12",
         "expPot": "SphereTasks/Common.lean#L28"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM202 : M202",
       "numeric": null
     },
@@ -11186,6 +11190,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 4.5"
       ],
@@ -11235,7 +11240,7 @@
         "dGram": "SphereTasks/Part3.lean#L14",
         "activeRef": "SphereTasks/Part3.lean#L193"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM320 : M320",
       "numeric": null
     },
@@ -12289,6 +12294,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "以互补符号向量控制高度上界，数单边和边对求前两矩。",
@@ -12335,7 +12341,7 @@
         "fourMoment": "SphereTasks/Part3.lean#L301",
         "bestHeight": "SphereTasks/Part3.lean#L302"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM334 (hM301 : M301) : M334",
       "numeric": null
     },
@@ -12521,6 +12527,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "由组内配对界和水平 Gram 行列式为零得到单层约束。",
@@ -12559,7 +12566,7 @@
         "aLen": "SphereTasks/Part3.lean#L320",
         "beta4": "SphereTasks/Part3.lean#L321"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM337 (hM307 : M307) : M337",
       "numeric": null
     },
@@ -12593,6 +12600,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "比较两层二阶矩及换一、二点后的划分，限制跨层内积。",
@@ -12642,7 +12650,7 @@
         "aLen": "SphereTasks/Part3.lean#L320",
         "center4": "SphereTasks/Part3.lean#L78"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM338 (hM307 : M307) : M338",
       "numeric": null
     },
@@ -14182,6 +14190,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "命题 5.1"
       ],
@@ -14229,7 +14238,7 @@
         "combinedTest": "SphereTasks/Part4.lean#L23",
         "Realizable": "SphereStatements.lean#L35"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM402 (hM401 : M401) (hM126 : M126) : M402",
       "numeric": null
     },
@@ -14402,6 +14411,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "计数三角环与反棱柱的内积重数，确定比较所需低阶矩。",
@@ -14458,7 +14468,7 @@
         "sqMin": "SphereTasks/Part3.lean#L428",
         "MaxEq": "SphereTasks/Common.lean#L23"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM405 : M405",
       "numeric": null
     },
@@ -14488,6 +14498,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "由插值首项求差商均值，并对移动根求导以比较轨道能量。",
@@ -14533,7 +14544,7 @@
         "dividedSum": "SphereTasks/Part4.lean#L70",
         "movingPoly": "SphereTasks/Part4.lean#L72"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM406 : M406",
       "numeric": null
     },
@@ -14566,6 +14577,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "展开双节点 Hermite 余项，证明截断凸性及指数的严格接触。",
@@ -14613,7 +14625,7 @@
         "cubicAt": "SphereTasks/Part4.lean#L83",
         "expPot": "SphereTasks/Common.lean#L28"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM407 : M407",
       "numeric": null
     },
@@ -14646,6 +14658,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "去除三阶张量的迹，将球冠高度条件转成第三移位幂的增量。",
@@ -14685,7 +14698,7 @@
         "inCap": "SphereTasks/Part4.lean#L103",
         "shiftSum": "SphereTasks/Common.lean#L26"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM408 (hM121 : M121) (hM122 : M122) : M408",
       "numeric": null
     },
@@ -15308,6 +15321,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 5.5"
       ],
@@ -15355,7 +15369,7 @@
         "shiftSum": "SphereTasks/Common.lean#L26",
         "fourthShift": "SphereTasks/Part4.lean#L176"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM416 (hM405 : M405) : M416",
       "numeric": null
     },
@@ -15389,6 +15403,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "利用中心化框架的谱下界和三阶收缩估计二次型取值平方和。",
@@ -15431,7 +15446,7 @@
         "frameError": "SphereTasks/Common.lean#L19",
         "mixedBound": "SphereTasks/Part4.lean#L198"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM417 (hM304 : M304) (hM121 : M121) : M417",
       "numeric": null
     },
@@ -15464,6 +15479,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "正交分解四阶张量，再用对称平方的无迹投影改善普遍下界。",
@@ -15506,7 +15522,7 @@
         "frameContraction": "SphereTasks/Part4.lean#L207",
         "quadEnergy": "SphereTasks/Part4.lean#L192"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM418 (hM121 : M121) : M418",
       "numeric": null
     },
@@ -15537,6 +15553,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "比较框架与二次型平方的收缩，用平方切线控制四阶亏损。",
@@ -15580,7 +15597,7 @@
         "moment": "SphereTasks/Common.lean#L25",
         "mixedBound": "SphereTasks/Part4.lean#L198"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM419 (hM417 : M417) (hM418 : M418) : M419",
       "numeric": null
     },
@@ -15612,6 +15629,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "按框架误差和低阶矩偏差分域，给出两种加权的亏损上界。",
@@ -15654,7 +15672,7 @@
         "frameW": "SphereTasks/Part4.lean#L217",
         "moment": "SphereTasks/Common.lean#L25"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM420 (hM418 : M418) (hM419 : M419) : M420",
       "numeric": null
     },
@@ -15744,7 +15762,7 @@
         "shape": "SphereSpace.lean#L53",
         "squarePair": "SphereTasks/Part3.lean#L240"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM421 (hM416 : M416) (hM417 : M417) (hM418 : M418) (hM420 : M420) (hM326 : M326) (hM333 : M333) (hM122 : M122) : M421",
       "numeric": null
     },
@@ -27586,6 +27604,7 @@
         "SphereTasks.Part6"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 9.1"
       ],
@@ -27640,7 +27659,7 @@
         "UniqueMin": "SphereTasks/Common.lean#L35",
         "invOne": "SphereTasks/Part6.lean#L10"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM606 (hM603 : M603) (hM604 : M604) (hM605 : M605) : M606",
       "numeric": null
     },
@@ -30350,7 +30369,7 @@
         "moment": "SphereTasks/Common.lean#L25",
         "rimRadius": "SphereTasks/Part7.lean#L9"
       },
-      "recognition": "待交付",
+      "recognition": "已认领",
       "signature": "theorem verifiedM701 : M701",
       "numeric": null
     },
