@@ -1,0 +1,83 @@
+{
+  "started": "2026-12-17T17:16:00.214915+00:00",
+  "passed": true,
+  "incremental": false,
+  "interface": "f8ce42c86831b44abee0693f5d56cc02a50d804ab9849ea0c594b96677a5f699",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "sha256": {
+    "formal/SphereProofs/M814.lean": "da6d7f6a4356eb975ff7971fb3f4098d08cf0aa3986a6e83acfe12135420daf8",
+    "formal/SphereWork/M814/Arc.lean": "333c807fcca07b43e37b49dfa2718ac04aa730460aadc0fd34b0b6bc078147b5",
+    "formal/SphereWork/M814/Cubic.lean": "1ddc1253692f9a75f2299b66d6400d01f38767d2a808c2749620cb1dad67542f",
+    "formal/SphereWork/M814/Curvature.lean": "dd176f61661773bdb039b4c3d1fb1f2baf63d39dab8aca3e037c0a06cf5e84cc",
+    "formal/SphereWork/M814/Energy.lean": "8d2e0114defbdc923ef7d7d73d393fb82fb7549325cbc172b9796afc84205545",
+    "formal/SphereWork/M814/Gap.lean": "aa77f2d461dde4e97a5f9b0cacda68cbe905e0eeee1bf7db48ac29b2583575d0",
+    "formal/SphereWork/M814/Rotation.lean": "c466377139b6f592f78069b09abfa6cf8b19a9336745bb8485fb5d64a7198912",
+    "formal/SphereWork/M814/Shell.lean": "c0ad31ec6e6c606ca43365cc0d7bf574e94b14502adb9808bd965cfc598aa0b6",
+    "formal/SphereWork/M814/Smooth.lean": "a2677bcddd21afc4d23b2ab5ad84c3d5e0e133da8095eafaf66a4eca9d12d0fa",
+    "formal/SphereWork/M814/Symmetry.lean": "9a5ffa281b9300e7e1213c020b6f39e434ce0e0e212aaf9e366234c6975ae641",
+    "formal/SphereWork/M814/Taylor.lean": "dcec56d8b6a9401c273e2b7bee06afc2f7ee09ce702ebe2afa0f35b393c88f60"
+  },
+  "base": "097b432e3645497fa022ea2cdee3cd0e89df470e",
+  "candidate": "4574e4773f6ff7c0d9af141a9f8d90bf6fc3e41f",
+  "tasks": [
+    "M814"
+  ],
+  "parts": [],
+  "head": "53476bafec07896943fbf092c51495fa09cb2732",
+  "archive": {
+    "name": "lean-modules-50111245451-1",
+    "modules": {
+      "formal/SphereProofs/M814.lean": {
+        ".olean": "2a2e21edfd9f96772af570eb478bc50d8fed8e10e17b30bd014a63cd7b5dc285",
+        ".sha256": "08e621b540ec6689eca80a53088857577c78c834377ce2df3cbb0b0fd46879c1"
+      },
+      "formal/SphereWork/M814/Arc.lean": {
+        ".olean": "8c38f6828c084c4f755b36fea3eb9dfb9d14247f1acc4b63040f708b94e37ae9",
+        ".sha256": "c1740a8c7887e20e0b8ac647eaa08b70ee4484e7e23fcbcb853a74e9fe26dcd0"
+      },
+      "formal/SphereWork/M814/Cubic.lean": {
+        ".olean": "63a3dd01ed25c0f85cfe47dc3daa16d3873882e040f3d173e57e26d161a182d3",
+        ".sha256": "dac10e766101741c0868af1a95e0a20ab738b9dfdf13d08a5ac453cfd068a476"
+      },
+      "formal/SphereWork/M814/Curvature.lean": {
+        ".olean": "2fbe360b297941342f6eb81eeecd8026c0df5b7a8ce090fff8e1f7006cf6db74",
+        ".sha256": "1d8c938ec9193419d2ebfd998cfc015fc0f4be62ccb157261a8ca19110830950"
+      },
+      "formal/SphereWork/M814/Energy.lean": {
+        ".olean": "d8e2da6231418db573f23ebce4457db9f038f04d15ebc792fc79ac5944d75893",
+        ".sha256": "a990a3f9afd2123fe0a54073552fd97052c41fe79e2b08ee442a0b8a7c683280"
+      },
+      "formal/SphereWork/M814/Gap.lean": {
+        ".olean": "a335126dd6aa0f9a52a876685ac888c8218fea6c028886204a518a46abab0e7c",
+        ".sha256": "602847ebe9023109d9bbed5c8848f66d57db9c90b265c80c5d44491fd501a699"
+      },
+      "formal/SphereWork/M814/Rotation.lean": {
+        ".olean": "9f6a90650dbcd98028817cd4b636d168df6976db332c96acf7f1b929c9f2d605",
+        ".sha256": "d1dba15dd9859d58e34ae42cbd228e0ae3b35a5988607c527f547379465310fc"
+      },
+      "formal/SphereWork/M814/Shell.lean": {
+        ".olean": "4ec2520f0ac2caf9a5d20ac0a710004c6c2f76078111dcc5b64ff56d98ffcfff",
+        ".sha256": "19fa660f967430aa5f6fea9faa744a133b7a583369174384f63a9a45b3cf96e5"
+      },
+      "formal/SphereWork/M814/Smooth.lean": {
+        ".olean": "d3d06287d21345af9ce5b26fede165070a7644652a44d6300104ffc3d60dcf0f",
+        ".sha256": "e32cb0454c4b2aebd3b42b92e8455620a61a0b85878da98d81e54633b1697f91"
+      },
+      "formal/SphereWork/M814/Symmetry.lean": {
+        ".olean": "ee2eef5b2cbec49df74d30bcddf2f84493be5136eca8b6725fffc1f55ee403a1",
+        ".sha256": "6c6f3ab95272db3f37827eb413495189622f96d07bb1a2d11d69f9926a07e72d"
+      },
+      "formal/SphereWork/M814/Taylor.lean": {
+        ".olean": "c61633266040efd49a1900f3b508ebff9d0055e258aaa66d4289a805ef0ed45c",
+        ".sha256": "c2857f56a6800bc150bd96e4e13c996c17dc37db24a4b3f5f8ce106ff3a3c109"
+      }
+    }
+  },
+  "axiomAllowlist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "elapsedSeconds": 38.1,
+  "maxChildKiB": 3688784
+}

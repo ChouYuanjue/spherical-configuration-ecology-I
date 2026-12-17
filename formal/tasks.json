@@ -13128,6 +13128,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "由无迹部分的双角旋转和矩阵平方根估计匹配长列的距离。",
@@ -13174,7 +13175,7 @@
         "Sign": "SphereStatements.lean#L69",
         "flat4": "SphereTasks/Part3.lean#L363"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM344 (hM343 : M343) (hM307 : M307) : M344",
       "numeric": null
     },
@@ -23417,6 +23418,7 @@
         "SphereTasks.Part5"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "在两种混合比例下先合并原系数，再完成平方以检验四次项符号改变。",
@@ -23465,7 +23467,7 @@
         "codeQ": "SphereTasks/Part5.lean#L198",
         "quarticData": "SphereTasks/Part5.lean#L523"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM547 (hM535 : M535) : M547",
       "numeric": {
         "group": "near",
@@ -24507,6 +24509,7 @@
         "SphereTasks.Part5"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "加入正指数后对驻点高度求导，再用正幂参数实现越过对数高度的区间。",
@@ -24546,7 +24549,7 @@
         "Realizable": "SphereStatements.lean#L35",
         "antiprism": "SphereTasks/Common.lean#L68"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM560 (hM201 : M201) (hM556 : M556) (hM558 : M558) (hM559 : M559) : M560",
       "numeric": null
     },
@@ -25336,6 +25339,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "以单层八维坐标恢复邻边，再用水平无迹矩的两列独立排除非零极限扭角。",
@@ -25375,7 +25379,7 @@
         "shape": "SphereSpace.lean#L53",
         "cubeRep": "SphereTasks/Part5.lean#L754"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM571 (hM569 : M569) (hM570 : M570) : M571",
       "numeric": null
     },
@@ -33784,6 +33788,7 @@
         "SphereTasks.Part8AB"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "考察内部平衡的正交补分解，再检查立方体的变分方向，区分驻点和最低者。",
@@ -33833,7 +33838,7 @@
         "Energy": "SphereStatements.lean#L26",
         "dot": "SphereStatements.lean#L33"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM802 (hM801 : M801) (hM126 : M126) (hM201 : M201) (hM202 : M202) : M802",
       "numeric": null
     },
@@ -33936,6 +33941,7 @@
         "SphereTasks.Part8AB"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "命题 A.1"
       ],
@@ -33992,7 +33998,7 @@
         "MaxLe": "SphereTasks/Common.lean#L21",
         "shape": "SphereSpace.lean#L53"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM804 (hM101 : M101) : M804",
       "numeric": null
     },
@@ -34725,6 +34731,7 @@
         "SphereTasks.Part8AB"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "定理 B.1"
       ],
@@ -34778,7 +34785,7 @@
         "Energy": "SphereStatements.lean#L26",
         "dot": "SphereStatements.lean#L33"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM814 (hM811 : M811) (hM812 : M812) (hM813 : M813) (hM403 : M403) (hM121 : M121) (hM122 : M122) : M814",
       "numeric": null
     },
@@ -36843,6 +36850,7 @@
         "SphereTasks.Part8C"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "从三边和六边极小应力支撑恢复边邻接，迫使双边交换来自非平凡顶点置换。",
@@ -36882,7 +36890,7 @@
         "repeatedEdges": "SphereTasks/Part8C.lean#L102",
         "gramEdges": "SphereTasks/Part8C.lean#L15"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM861 (hM852 : M852) (hM855 : M855) : M861",
       "numeric": null
     },

@@ -1,0 +1,53 @@
+{
+  "started": "2026-12-17T17:03:38.170227+00:00",
+  "passed": true,
+  "incremental": false,
+  "interface": "f8ce42c86831b44abee0693f5d56cc02a50d804ab9849ea0c594b96677a5f699",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "sha256": {
+    "formal/SphereProofs/M344.lean": "d113bb895610ad89a5c86765ae14e296e92c2f285add3982ccdf00ecbe8c87c9",
+    "formal/SphereWork/M344/Core.lean": "15ba72a77a6f8e4006a519339901cd5c845aa7ee35982eb26a9053d9abfea3a5",
+    "formal/SphereWork/M344/Layers.lean": "6c02160ca995d82cece2a1380a37a6db0a8bfce76f1923a4c1fdb2c3a4de152a",
+    "formal/SphereWork/M344/Plane.lean": "203133c41d77b1d86887dfd7b9974f52b114bbc8475976fc2eb63dd46112a2e4",
+    "formal/SphereWork/M344/Scalar.lean": "7b8978b3cb8b7df1bc8285f422819075d756fb7f0d40cd1669b093075c191135"
+  },
+  "base": "097b432e3645497fa022ea2cdee3cd0e89df470e",
+  "candidate": "e231dc6fae58d66339acb69bb99f4016b9f942b0",
+  "tasks": [
+    "M344"
+  ],
+  "parts": [],
+  "head": "597ed23c41d4ef3f68596e722c1faa372029c8cc",
+  "archive": {
+    "name": "lean-modules-50108602156-1",
+    "modules": {
+      "formal/SphereProofs/M344.lean": {
+        ".olean": "2ee8306d945e4b49459663fcf376ad7cb39312a64171d20f1cc795b25b025186",
+        ".sha256": "09047f70359cd84a024cff78c76f9b9fe0282338c16a8aa75c5531f185e8fd0c"
+      },
+      "formal/SphereWork/M344/Core.lean": {
+        ".olean": "8b0224321a69d749b007d64220412ab57baca60fa3a8ee495016830047a2454f",
+        ".sha256": "579211dab931d17800c52c7e36417e2a68bf09945907113c311c424c69c51e71"
+      },
+      "formal/SphereWork/M344/Layers.lean": {
+        ".olean": "b8463a9058d959f94f722d586e60190ab8d1ebbcb136a9ca042e15048d29cc24",
+        ".sha256": "ebfbe4206fe120c38866eae839bb6ad3976168193e59c4dafbdd03df03fb97e1"
+      },
+      "formal/SphereWork/M344/Plane.lean": {
+        ".olean": "614fde696b0fc7b43c44aabf159996f957865ed85e12292cb43be5d8c3dfd7c4",
+        ".sha256": "4cba3215e02c6f09d78af550640580cc11fb4c9d97b97ceda8eef1594355bd1d"
+      },
+      "formal/SphereWork/M344/Scalar.lean": {
+        ".olean": "db68cbf6fe891f18e149ec16b6c7e74d29d5dfa5075a0abfdd91dea9274c8d0a",
+        ".sha256": "56bd5a381c73302cfa40ed7eff10fdd2c8de5b64ee2bae695f70c81712362286"
+      }
+    }
+  },
+  "axiomAllowlist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "elapsedSeconds": 65.47,
+  "maxChildKiB": 3629332
+}
