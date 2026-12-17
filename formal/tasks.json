@@ -34030,6 +34030,7 @@
         "SphereTasks.Part8AB"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "命题 A.1"
       ],
@@ -34086,7 +34087,7 @@
         "MaxLe": "SphereTasks/Common.lean#L21",
         "shape": "SphereSpace.lean#L53"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM805 (hM101 : M101) : M805",
       "numeric": null
     },

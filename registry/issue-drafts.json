@@ -365,11 +365,6 @@
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M734.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n区域三按第一组边均值选高度，用组内方差补偿高度修正并配方控制全部次数。\n\n把二十八条边按反棱柱极限的四类重数合并，利用均值和组内方差估计高度调整带来的代价。按正文逐阶处理五、六、七次并用递增性延至全部高次，前四次用共同高度判据，在第四次取得严格性。给定镜面缺少恰固定另两点的垂直镜面是严格性的必要反证条件，结论必须有同一实际竞争构型。\n\n直接输入为 M416、M423、M426、M428。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM734 (hM416 : M416) (hM423 : M423) (hM426 : M426) (hM428 : M428) : M734\n```\n\n请交付 `formal/SphereProofs/M734.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M734`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
-    "id": "M805",
-    "title": "[M805] 八点旋转反射和四固定点镜面的最优编码",
-    "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M805.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n在八点旋转反射及四固定点镜面两种约束下分别给出最大内积的下界与取等条件。\n\n四重旋转反射的两个轨道可用高度与相位描述，按内积上界逼出相对方向。四固定点时改用圆周间隔和投影限制，把等号化为同一高度解。需要证明参照恰含所列的两类操作及两个四点轨道，并由所有约束同时取等确定唯一性。检查 q 为根式端点。\n\n直接输入为 M101。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM805 (hM101 : M101) : M805\n```\n\n请交付 `formal/SphereProofs/M805.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M805`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
     "id": "M815",
     "title": "[M815] 两种矩罚项下的第二镜面",
     "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M815.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n将设计弧上的严格比较传至两种有限矩罚项，借局部唯一性证明第二镜面保持。\n\n先用参照构型和紧性将受限最低者定位到零端。以投影共同平移和中心化二阶矩变形证明五个矩坐标独立。将对称作用保留在局部截面上，应用多阶罚项的局部唯一性获得第二镜面和完整群。两个大系数可独立增大，不能偷偷限制其比值。\n\n直接输入为 M811、M814、M513、M514、M110、M201、M202。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM815 (hM811 : M811) (hM814 : M814) (hM513 : M513) (hM514 : M514) (hM110 : M110) (hM201 : M201) (hM202 : M202) : M815\n```\n\n请交付 `formal/SphereProofs/M815.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M815`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
