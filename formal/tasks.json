@@ -3108,6 +3108,7 @@
         "SphereTasks.Part1B"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "由两个共同邻点互为镜像得到基数上界，再给出四环对角内积关系。",
@@ -3149,7 +3150,7 @@
       "definitions": {
         "E": "SphereSpace.lean#L10"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM140 (hM132 : M132) : M140",
       "numeric": null
     },
@@ -3177,6 +3178,7 @@
         "SphereTasks.Part1B"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "对跨组矩阵三阶主块应用对角占优，构造两组各自的严格正重心。",
@@ -3221,7 +3223,7 @@
         "FullRank": "SphereTasks/Common.lean#L15",
         "baryCenter": "SphereTasks/Part1B.lean#L224"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM141 : M141",
       "numeric": null
     },
@@ -7848,6 +7850,7 @@
         "SphereTasks.Part2"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "对一阶因子逐次用 Rolle 定理，计入重零点，并在达到上界时确定符号。",
@@ -7890,7 +7893,7 @@
         "diffFactors": "SphereTasks/Part2.lean#L52",
         "ZeroBound": "SphereTasks/Part2.lean#L55"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM205 : M205",
       "numeric": null
     },
@@ -8002,6 +8005,7 @@
         "SphereTasks.Part2"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "从均值在每个方向上的严格不等式与紧性，得到只用稠密节点的凸包内点。",
@@ -8039,7 +8043,7 @@
         "AtLeastNodes": "SphereTasks/Part2.lean#L17",
         "ZeroBound": "SphereTasks/Part2.lean#L55"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM207 : M207",
       "numeric": null
     },
@@ -8312,6 +8316,7 @@
         "SphereTasks.Part2"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 3.1"
       ],
@@ -8381,7 +8386,7 @@
         "Minimum": "SphereStatements.lean#L29",
         "dot": "SphereStatements.lean#L33"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM211 (hM201 : M201) (hM203 : M203) (hM210 : M210) : M211",
       "numeric": null
     },
@@ -8652,6 +8657,7 @@
         "SphereTasks.Part2"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "定理 3.2"
       ],
@@ -8714,7 +8720,7 @@
         "mixture": "SphereTasks/Part2.lean#L98",
         "Nondegenerate": "SphereTasks/Common.lean#L51"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM215 (hM213 : M213) (hM214 : M214) (hM126 : M126) (hM129 : M129) (hM128 : M128) (hM201 : M201) : M215",
       "numeric": null
     },
@@ -8894,6 +8900,7 @@
         "SphereTasks.Part2"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "把力在内积节点上展开为正截断线性组合，代入梯度列形成驻点的必要条件。",
@@ -8930,7 +8937,7 @@
       "definitions": {
         "Spectrum": "SphereTasks/Common.lean#L29"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM218 (hM201 : M201) (hM202 : M202) : M218",
       "numeric": null
     },
@@ -8958,6 +8965,7 @@
         "SphereTasks.Part2"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "在一次多项式的商空间上构造自伴算子，从两端矩阵不等式得到两节点矩表示。",
@@ -8994,7 +9002,7 @@
       "definitions": {
         "momentCone": "SphereTasks/Part2.lean#L192"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM219 : M219",
       "numeric": null
     },
@@ -9099,6 +9107,7 @@
         "SphereTasks.Part2"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "引理 3.3"
       ],
@@ -9140,7 +9149,7 @@
         "CompactRivals": "SphereTasks/Part2.lean#L212",
         "Game": "SphereTasks/Part2.lean#L213"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM221 (hM217 : M217) : M221",
       "numeric": null
     },
@@ -9655,6 +9664,7 @@
         "SphereTasks.Part2"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "引理 3.4"
       ],
@@ -9711,7 +9721,7 @@
         "diffFactors": "SphereTasks/Part2.lean#L52",
         "ZeroBound": "SphereTasks/Part2.lean#L55"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM228 (hM205 : M205) : M228",
       "numeric": null
     },
@@ -10595,6 +10605,7 @@
         "SphereTasks.Part3"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "命题 4.2"
       ],
@@ -10644,7 +10655,7 @@
         "thirdZero": "SphereTasks/Part3.lean#L16",
         "cubeNorm": "SphereTasks/Part3.lean#L15"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM312 (hM303 : M303) (hM305 : M305) (hM306 : M306) (hM311 : M311) (hM121 : M121) : M312",
       "numeric": null
     },
@@ -14824,6 +14835,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "命题 5.2"
       ],
@@ -14879,7 +14891,7 @@
         "dot": "SphereStatements.lean#L33",
         "Configuration": "SphereStatements.lean#L17"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM410 (hM401 : M401) (hM402 : M402) (hM405 : M405) (hM409 : M409) : M410",
       "numeric": null
     },
@@ -19309,6 +19321,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 6.8"
       ],
@@ -19352,7 +19365,7 @@
       "definitions": {
         "Candidates": "SphereStatements.lean#L220"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM466 (hM442 : M442) (hM443 : M443) (hM447 : M447) (hM452 : M452) (hM461 : M461) (hM462 : M462) (hM463 : M463) (hM464 : M464) (hM465 : M465) : M466",
       "numeric": null
     },
@@ -21938,6 +21951,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 8.1"
       ],
@@ -21992,7 +22006,7 @@
         "OpenPart": "SphereTasks/Common.lean#L59",
         "C3v": "SphereStatements.lean#L76"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM532 (hM109 : M109) (hM505 : M505) (hM523 : M523) (hM530 : M530) : M532",
       "numeric": null
     },
@@ -22026,6 +22040,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 8.1"
       ],
@@ -22080,7 +22095,7 @@
         "OpenPart": "SphereTasks/Common.lean#L59",
         "Cs": "SphereStatements.lean#L72"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM533 (hM107 : M107) (hM505 : M505) (hM523 : M523) (hM531 : M531) : M533",
       "numeric": null
     },
