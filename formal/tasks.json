@@ -1833,6 +1833,7 @@
         "SphereTasks.Part1B"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "按球谐加法公式核对对角归一化，为勒让德多项式下界给出平方和。",
@@ -1879,7 +1880,7 @@
         "Energy": "SphereStatements.lean#L26",
         "dot": "SphereStatements.lean#L33"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM123 : M123",
       "numeric": null
     },
@@ -19161,6 +19162,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "按唯一轴上作用区分反向扩张，排除反演和四重旋转反射。",
@@ -19205,7 +19207,7 @@
         "C2v": "SphereStatements.lean#L74",
         "FullIsC2v": "SphereStatements.lean#L178"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM463 (hM457 : M457) (hM126 : M126) (hM202 : M202) (hM437 : M437) (hM201 : M201) : M463",
       "numeric": null
     },
@@ -34490,6 +34492,7 @@
         "SphereTasks.Part8AB"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "用设计的一阶和二阶矩解出镜面投影，核对参数取值范围及其全部端点。",
@@ -34533,7 +34536,7 @@
         "designArc": "SphereTasks/Part8AB.lean#L128",
         "reference7": "SphereStatements.lean#L244"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM811 (hM101 : M101) (hM320 : M320) : M811",
       "numeric": null
     },

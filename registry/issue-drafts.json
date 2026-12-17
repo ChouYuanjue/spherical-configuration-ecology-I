@@ -1,10 +1,5 @@
 [
   {
-    "id": "M123",
-    "title": "[M123] 勒让德核的平方和表示",
-    "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M123.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n按球谐加法公式核对对角归一化，为勒让德多项式下界给出平方和。\n\n为多项式下界建立不依赖点集的正定核。按三项递推固定一处取值为一的勒让德多项式，构造次数为给定整数的实球谐正交基，核的旋转不变性和对角积分确定归一化。先在任意两单位向量上给出加法恒等式，再对所有点对求和。基函数要能同时适用于全部点集，包含零次常数。\n\n直接输入为 无。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM123 : M123\n```\n\n请交付 `formal/SphereProofs/M123.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M123`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
     "id": "M324",
     "title": "[M324] 六类图的全域邻域覆盖",
     "body": "**主线 · Lean 大数值证书**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M324.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n列出六类图的根盒并按行矩收紧，证明唯一性邻域覆盖。\n\n度数和短圈限制把图分成六类，按连通分量的长度和路径或圈逐类覆盖，最后一类再按图自同构排序。用行和、平方和、斜率排序的割线估计与公共邻点乘积收紧，除数触零时只能用正上界。参照 cert/seven/search7.cpp 及 local7.py，非空终止叶须给出同一置换使全部二十一个误差满足闭半径。\n\n直接输入为 M321、M302、M320。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM324 (hM321 : M321) (hM302 : M302) (hM320 : M320) : M324\n```\n\n请交付 `formal/SphereProofs/M324.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M324`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。\n\n[数值指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/07-大数值证书任务.md)要求分别记录数据复算、Lean 证明和全域覆盖。"
@@ -48,11 +43,6 @@
     "id": "M452",
     "title": "[M452] 三重旋转七点最低者与严格凸性",
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M452.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n在有效闭矩形内求正谱严格凸性，并由极点内积分布确定完整群。\n\n由旋转轨道选出北极和交错三角环，若另有五阶旋转则双锥完整群排除三阶。先用逐次能量比较定位，再以两高度驻点方程收紧到严格矩形。在 a 不小于指定代数根的闭矩形上对幂级数逐项求导，方向曲率为正推出严格凸性和固定势下的唯一性。按内积分布识别极点及两环，排除其他点群，结论只针对有三阶旋转的分支。\n\n直接输入为 M443、M444、M448、M449、M450、M451、M402、M401、M442。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM452 (hM443 : M443) (hM444 : M444) (hM448 : M448) (hM449 : M449) (hM450 : M450) (hM451 : M451) (hM402 : M402) (hM401 : M401) (hM442 : M442) : M452\n```\n\n请交付 `formal/SphereProofs/M452.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M452`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M463",
-    "title": "[M463] 单一半转轴的反向扩张",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M463.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n按唯一轴上作用区分反向扩张，排除反演和四重旋转反射。\n\n每个反向元素都保持唯一半转轴。若逐点保持此轴，水平部分为反射，与半转相乘给垂直镜面。若反转此轴，水平部分为旋转，平方只可能为恒等或半转；前者导致中心反演，后者使完整群为四重旋转反射群。七点按轨道奇偶性排除，八点用驻点定理。无反向扩张时直接数轴上点及半转点对。\n\n直接输入为 M457、M126、M202、M437、M201。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM463 (hM457 : M457) (hM126 : M126) (hM202 : M202) (hM437 : M437) (hM201 : M201) : M463\n```\n\n请交付 `formal/SphereProofs/M463.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M463`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
     "id": "M504",
@@ -413,11 +403,6 @@
     "id": "M805",
     "title": "[M805] 八点旋转反射和四固定点镜面的最优编码",
     "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M805.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n在八点旋转反射及四固定点镜面两种约束下分别给出最大内积的下界与取等条件。\n\n四重旋转反射的两个轨道可用高度与相位描述，按内积上界逼出相对方向。四固定点时改用圆周间隔和投影限制，把等号化为同一高度解。需要证明参照恰含所列的两类操作及两个四点轨道，并由所有约束同时取等确定唯一性。检查 q 为根式端点。\n\n直接输入为 M101。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM805 (hM101 : M101) : M805\n```\n\n请交付 `formal/SphereProofs/M805.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M805`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M811",
-    "title": "[M811] 单固定点七点二设计的全部参数",
-    "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M811.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n用设计的一阶和二阶矩解出镜面投影，核对参数取值范围及其全部端点。\n\n固定镜面和固定点，先扣去三个平面投影的平均值。二阶矩给标准化后的两行正交且都在常向量的正交补中。识别等边三角形后恢复伸缩和平移，用循环重标与反射限制到闭角区间。验证所有高度都为实数且不同投影不会碰撞。核对零端与 reference7 是同一个几何形状。\n\n直接输入为 M101、M320。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM811 (hM101 : M101) (hM320 : M320) : M811\n```\n\n请交付 `formal/SphereProofs/M811.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M811`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
     "id": "M814",

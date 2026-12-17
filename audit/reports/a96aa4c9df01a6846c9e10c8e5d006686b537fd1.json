@@ -1,0 +1,48 @@
+{
+  "started": "2026-12-17T14:50:54.359338+00:00",
+  "passed": true,
+  "incremental": false,
+  "interface": "f8ce42c86831b44abee0693f5d56cc02a50d804ab9849ea0c594b96677a5f699",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "sha256": {
+    "formal/SphereProofs/M463.lean": "662ecf00b4f5ba88e9948a5040fe5761eccc5ea3ec2bc5c30d27bbeff0a4979e",
+    "formal/SphereWork/M463/Frame.lean": "1cf7efd57249941b4ecce784b30fcfd920cbc70ba1afd321f8807d89803c81a5",
+    "formal/SphereWork/M463/Kernel.lean": "b33fb3565b3c647cc4187e675fa3b4ed00393b57c08d139836dfeb9fbbb8751b",
+    "formal/SphereWork/M463/Orbits.lean": "61477aeff26f5870db3e29cf8b75a8ded4850d384f5b25f866399fde93f5922c"
+  },
+  "base": "e134132d3bd0057d1d6a42ddc1e3cd448a68a21a",
+  "candidate": "a96aa4c9df01a6846c9e10c8e5d006686b537fd1",
+  "tasks": [
+    "M463"
+  ],
+  "parts": [],
+  "head": "460fb178ee6e183ad1438908f9ef0048d839d553",
+  "archive": {
+    "name": "lean-modules-50080446412-1",
+    "modules": {
+      "formal/SphereProofs/M463.lean": {
+        ".olean": "0e0c01cc5b69c387f91e5a23e617c444e9a081d504d33c2691d8b109ba564c59",
+        ".sha256": "9656beaecebe16e857194df8f814f43c67d49edf606e1bb8f984ba2afebabd41"
+      },
+      "formal/SphereWork/M463/Frame.lean": {
+        ".olean": "2602d793c0cb85d70bf736b3c892ed571aeb9b2e8d3fc20671fc3cc3c41a00a4",
+        ".sha256": "94679fe36e40fc3b4074b9139dfa000e035260c87cdbc6daf805c461979aef1b"
+      },
+      "formal/SphereWork/M463/Kernel.lean": {
+        ".olean": "7330efdeddc762e8810b51a6ab258a0282d093f7940cc101734bacddc5e143a3",
+        ".sha256": "12a633d27c0159ae7a0f578a2b962b04743e3c21cb0c78778bb0cd653b86b0c1"
+      },
+      "formal/SphereWork/M463/Orbits.lean": {
+        ".olean": "7b48496ed35004f41bb1143e09b64730b7c54d27b0c9b59c82cd120dcd125096",
+        ".sha256": "33ccc26a5c5966acd80c1d54346bb1bae4fe1cfc9b7c0f100163a2d707cc8778"
+      }
+    }
+  },
+  "axiomAllowlist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "elapsedSeconds": 25.17,
+  "maxChildKiB": 3646620
+}
