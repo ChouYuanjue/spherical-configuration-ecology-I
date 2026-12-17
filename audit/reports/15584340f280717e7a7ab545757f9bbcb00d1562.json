@@ -1,0 +1,33 @@
+{
+  "started": "2026-12-17T10:58:22.373293+00:00",
+  "passed": true,
+  "incremental": false,
+  "interface": "f8ce42c86831b44abee0693f5d56cc02a50d804ab9849ea0c594b96677a5f699",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "sha256": {
+    "formal/SphereProofs/M107.lean": "0597e770fe83e5ce3a979fab83a99bac12494bcc681df74165a18b0aff7e1e50"
+  },
+  "base": "7f4b1474138e962ef84cc2cf29107e83a788f471",
+  "candidate": "15584340f280717e7a7ab545757f9bbcb00d1562",
+  "tasks": [
+    "M107"
+  ],
+  "parts": [],
+  "head": "02eae6f2f6f4b4e2b4ddbd682a01dbc07773199e",
+  "archive": {
+    "name": "lean-modules-50036783118-1",
+    "modules": {
+      "formal/SphereProofs/M107.lean": {
+        ".olean": "23787da94caecd37fcd5f204eb32d7156056b4e6cf3106684cea00428e4eedec",
+        ".sha256": "7299caa7846faac547da2d2ab7dc1483af3e564a0792beb909fdb09e4676ba12"
+      }
+    }
+  },
+  "axiomAllowlist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "elapsedSeconds": 13.99,
+  "maxChildKiB": 3627412
+}

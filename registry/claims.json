@@ -1,17 +1,7 @@
 {
-  "M107": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/7#issuecomment-7802180523",
-    "scope": "全题"
-  },
   "M108": {
     "owner": "ChouYuanjue",
     "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/8#issuecomment-7802153924",
-    "scope": "全题"
-  },
-  "M111": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/297#issuecomment-7802449832",
     "scope": "全题"
   },
   "M112": {
@@ -27,51 +17,6 @@
   "M130": {
     "owner": "ChouYuanjue",
     "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/19#issuecomment-7802153281",
-    "scope": "全题"
-  },
-  "M134": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/303#issuecomment-7802834765",
-    "scope": "全题"
-  },
-  "M137": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/306#issuecomment-7802141775",
-    "scope": "全题"
-  },
-  "M138": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/307#issuecomment-7802430335",
-    "scope": "全题"
-  },
-  "M139": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/308#issuecomment-7802143016",
-    "scope": "全题"
-  },
-  "M200": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/60#issuecomment-7802144516",
-    "scope": "全题"
-  },
-  "M201": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/61#issuecomment-7802422910",
-    "scope": "全题"
-  },
-  "M204": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/64#issuecomment-7802844568",
-    "scope": "全题"
-  },
-  "M209": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/69#issuecomment-7802423450",
-    "scope": "全题"
-  },
-  "M214": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/316#issuecomment-7802423947",
     "scope": "全题"
   },
   "M220": {
@@ -97,16 +42,6 @@
   "M310": {
     "owner": "ChouYuanjue",
     "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/82#issuecomment-7802838040",
-    "scope": "全题"
-  },
-  "M311": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/331#issuecomment-7802151835",
-    "scope": "全题"
-  },
-  "M313": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/333#issuecomment-7802152345",
     "scope": "全题"
   },
   "M317": {
@@ -164,11 +99,6 @@
     "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/128#issuecomment-7802177064",
     "scope": "全题"
   },
-  "M432": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/146#issuecomment-7802176031",
-    "scope": "全题"
-  },
   "M434": {
     "owner": "ChouYuanjue",
     "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/148#issuecomment-7802846542",
@@ -179,24 +109,9 @@
     "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/151#issuecomment-7802175575",
     "scope": "全题"
   },
-  "M441": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/155#issuecomment-7802176565",
-    "scope": "全题"
-  },
-  "M443": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/157#issuecomment-7802450861",
-    "scope": "全题"
-  },
   "M444": {
     "owner": "ChouYuanjue",
     "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/158#issuecomment-7802845441",
-    "scope": "全题"
-  },
-  "M446": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/160#issuecomment-7802844994",
     "scope": "全题"
   },
   "M450": {
@@ -207,16 +122,6 @@
   "M453": {
     "owner": "ChouYuanjue",
     "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/167#issuecomment-7802178006",
-    "scope": "全题"
-  },
-  "M454": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/168#issuecomment-7802178496",
-    "scope": "全题"
-  },
-  "M456": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/170#issuecomment-7802179006",
     "scope": "全题"
   },
   "M457": {
@@ -244,11 +149,6 @@
     "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/193#issuecomment-7802444291",
     "scope": "全题"
   },
-  "M521": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/194#issuecomment-7802164923",
-    "scope": "全题"
-  },
   "M522": {
     "owner": "ChouYuanjue",
     "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/195#issuecomment-7802828157",
@@ -272,21 +172,6 @@
   "M546": {
     "owner": "ChouYuanjue",
     "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/352#issuecomment-7802168341",
-    "scope": "全题"
-  },
-  "M551": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/218#issuecomment-7802828677",
-    "scope": "全题"
-  },
-  "M563": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/362#issuecomment-7802169301",
-    "scope": "全题"
-  },
-  "M569": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/225#issuecomment-7802441566",
     "scope": "全题"
   },
   "M571": {
@@ -319,24 +204,9 @@
     "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/264#issuecomment-7802451865",
     "scope": "全题"
   },
-  "M704": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/266#issuecomment-7802829917",
-    "scope": "全题"
-  },
-  "M705": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/267#issuecomment-7802171246",
-    "scope": "全题"
-  },
   "M706": {
     "owner": "ChouYuanjue",
     "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/268#issuecomment-7802830420",
-    "scope": "全题"
-  },
-  "M707": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/269#issuecomment-7802442099",
     "scope": "全题"
   },
   "M710": {
@@ -419,11 +289,6 @@
     "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/294#issuecomment-7802453792",
     "scope": "全题"
   },
-  "M803": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/385#issuecomment-7802134744",
-    "scope": "全题"
-  },
   "M804": {
     "owner": "ChouYuanjue",
     "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/386#issuecomment-7802132193",
@@ -432,11 +297,6 @@
   "M805": {
     "owner": "ChouYuanjue",
     "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/387#issuecomment-7802132938",
-    "scope": "全题"
-  },
-  "M807": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/389#issuecomment-7802431411",
     "scope": "全题"
   },
   "M811": {
@@ -459,16 +319,6 @@
     "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/404#issuecomment-7802432583",
     "scope": "全题"
   },
-  "M828": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/409#issuecomment-7802433159",
-    "scope": "全题"
-  },
-  "M852": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/413#issuecomment-7802433780",
-    "scope": "全题"
-  },
   "M854": {
     "owner": "ChouYuanjue",
     "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/415#issuecomment-7802835691",
@@ -487,11 +337,6 @@
   "M861": {
     "owner": "ChouYuanjue",
     "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/422#issuecomment-7802836326",
-    "scope": "全题"
-  },
-  "M865": {
-    "owner": "ChouYuanjue",
-    "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/426#issuecomment-7802134096",
     "scope": "全题"
   },
   "M872": {

@@ -1068,6 +1068,7 @@
         "SphereTasks.Part1A"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "按镜面固定点和半转点对数参数，再消去剩余的一维转动自由度。",
@@ -1114,7 +1115,7 @@
         "Cs": "SphereStatements.lean#L72",
         "C2": "SphereStatements.lean#L73"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM107 (hM102 : M102) : M107",
       "numeric": null
     },
@@ -1380,6 +1381,7 @@
         "SphereTasks.Part1C"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "补证单镜面三行的一般维数下界。这里只构造几何族，不要求由正谱实现。",
@@ -1433,7 +1435,7 @@
         "TypeDim": "SphereTasks/Part1C.lean#L7",
         "Cs": "SphereStatements.lean#L72"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM111 (hM101 : M101) (hM102 : M102) (hM107 : M107) : M111",
       "numeric": null
     },
@@ -2694,6 +2696,7 @@
         "SphereTasks.Part2"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "将应力迹压到核中一个方向，得到固定仿射依赖下的唯一性和置换判据。",
@@ -2738,7 +2741,7 @@
         "vGram": "SphereTasks/Part1B.lean#L71",
         "galeCost": "SphereTasks/Part1B.lean#L137"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM134 (hM201 : M201) (hM202 : M202) : M134",
       "numeric": null
     },
@@ -2902,6 +2905,7 @@
         "SphereTasks.Part1B"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "把中心化流形上的极小必要条件写成目标列和接触列的非负依赖。",
@@ -2944,7 +2948,7 @@
         "moment": "SphereTasks/Common.lean#L25",
         "contactWeights": "SphereTasks/Part1B.lean#L191"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM137 (hM136 : M136) : M137",
       "numeric": null
     },
@@ -2975,6 +2979,7 @@
         "SphereTasks.Part1B"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "利用八点商截面的十维上限和极小支撑，将正乘子限制在十一列内。",
@@ -3016,7 +3021,7 @@
         "Centered": "SphereTasks/Common.lean#L16",
         "contactWeights": "SphereTasks/Part1B.lean#L191"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM138 (hM130 : M130) (hM137 : M137) : M138",
       "numeric": null
     },
@@ -3044,6 +3049,7 @@
         "SphereTasks.Part1B"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "若异常上界成区间，沿可微选择逐条求导会违反乘子归一化。",
@@ -3086,7 +3092,7 @@
         "MaxLe": "SphereTasks/Common.lean#L21",
         "contactWeights": "SphereTasks/Part1B.lean#L191"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM139 (hM136 : M136) : M139",
       "numeric": null
     },
@@ -7381,6 +7387,7 @@
         "SphereTasks.Part2"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "把平移后的完全单调函数限制到等距网格，用非负差分构造单位区间的矩测度。",
@@ -7422,7 +7429,7 @@
       "definitions": {
         "Admissible": "SphereStatements.lean#L20"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM200 : M200",
       "numeric": null
     },
@@ -7491,6 +7498,7 @@
         "SphereTasks.Part2"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "拼合不同平移量的 Laplace 表示，再换元为内积正谱并处理逆向构造。",
@@ -7529,7 +7537,7 @@
         "PosMeasure": "SphereTasks/Part2.lean#L13",
         "Laplace": "SphereTasks/Part2.lean#L12"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM201 (hM200 : M200) (hM202 : M202) : M201",
       "numeric": null
     },
@@ -7760,6 +7768,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "用最大内积严格上界排除闭域极小者的重合边，完成互异域的存在性。",
@@ -7820,7 +7829,7 @@
         "Spectrum": "SphereTasks/Common.lean#L29",
         "dot": "SphereStatements.lean#L33"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM204 (hM201 : M201) (hM203 : M203) (hM410 : M410) (hM401 : M401) : M204",
       "numeric": null
     },
@@ -8149,6 +8158,7 @@
         "SphereTasks.Part2"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "归一化函数值和一阶导数，再由内积变量中的零点重数确定接触上界的方向。",
@@ -8195,7 +8205,7 @@
         "Contact": "SphereTasks/Part2.lean#L101",
         "Laplace": "SphereTasks/Part2.lean#L12"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM209 (hM206 : M206) (hM207 : M207) (hM208 : M208) (hM202 : M202) (hM205 : M205) : M209",
       "numeric": null
     },
@@ -8590,6 +8600,7 @@
         "SphereTasks.Part2"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "在稠密指数集中预留指定节点的正权，再以零点计数证明严格二阶接触。",
@@ -8631,7 +8642,7 @@
         "Contact": "SphereTasks/Part2.lean#L101",
         "mixture": "SphereTasks/Part2.lean#L98"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM214 (hM205 : M205) (hM206 : M206) (hM207 : M207) (hM208 : M208) : M214",
       "numeric": null
     },
@@ -10539,6 +10550,7 @@
         "SphereTasks.Part3"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "展开互补立方和，分拆置换负特征空间以转移半转和镜像。",
@@ -10581,7 +10593,7 @@
         "hasHalf7": "SphereTasks/Part3.lean#L121",
         "dGram": "SphereTasks/Part3.lean#L14"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM311 (hM303 : M303) (hM121 : M121) : M311",
       "numeric": null
     },
@@ -10694,6 +10706,7 @@
         "SphereTasks.Part3"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "从半转轨道提取三个高度，由双角三角形重构全等类。",
@@ -10734,7 +10747,7 @@
         "halfHeights": "SphereTasks/Part3.lean#L134",
         "shape": "SphereSpace.lean#L53"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM313 (hM303 : M303) : M313",
       "numeric": null
     },
@@ -16585,6 +16598,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "由三阶余项和混合二次型的端点最大值给角度变化下界。",
@@ -16631,7 +16645,7 @@
         "Sign": "SphereStatements.lean#L69",
         "angleDot": "SphereTasks/Part4.lean#L335"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM432 : M432",
       "numeric": null,
       "referenceCheck": "python -X utf8 -B ../论文全文/cert/check.py mirror"
@@ -17352,6 +17366,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "计数旋转轨道并比较相邻六边均值，限制可能的旋转阶数。",
@@ -17390,7 +17405,7 @@
         "Realizable": "SphereStatements.lean#L35",
         "rotOrder": "SphereTasks/Part4.lean#L418"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM441 (hM410 : M410) : M441",
       "numeric": null
     },
@@ -17508,6 +17523,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "逐一检查轨道数余数，为两种点数选择双环坐标。",
@@ -17566,7 +17582,7 @@
         "triangles7": "SphereTasks/Part3.lean#L175",
         "doubleSquares": "SphereTasks/Part4.lean#L421"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM443 (hM441 : M441) (hM437 : M437) : M443",
       "numeric": null
     },
@@ -17752,6 +17768,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "命题 6.4"
       ],
@@ -17792,7 +17809,7 @@
         "sqMin": "SphereTasks/Part3.lean#L428",
         "squareEnergy": "SphereTasks/Part4.lean#L56"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM446 (hM405 : M405) (hM406 : M406) (hM201 : M201) (hM202 : M202) : M446",
       "numeric": null
     },
@@ -18406,6 +18423,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "比较两区间的导数均值并消去最高内积，排除较大平方高度。",
@@ -18454,7 +18472,7 @@
         "s4Average": "SphereTasks/Part4.lean#L520",
         "s4Difference": "SphereTasks/Part4.lean#L538"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM454 : M454",
       "numeric": null
     },
@@ -18552,6 +18570,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "把角度参数推到两区间接合处，借截断一次积分得到严格正差。",
@@ -18598,7 +18617,7 @@
         "s4Param": "SphereTasks/Part4.lean#L522",
         "s4Difference": "SphereTasks/Part4.lean#L538"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM456 (hM455 : M455) : M456",
       "numeric": null
     },
@@ -21032,6 +21051,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "由两种高度导数求七点乘子，再核验所有正指数及无穷尾的正性。",
@@ -21083,7 +21103,7 @@
         "optSeven": "SphereTasks/Part5.lean#L210",
         "sevenForce": "SphereTasks/Part5.lean#L253"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM521 (hM517 : M517) (hM125 : M125) : M521",
       "numeric": {
         "group": "near",
@@ -23689,6 +23709,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "由反棱柱的同环相邻边对平方高度的导数非零取得秩一邻域。",
@@ -23732,7 +23753,7 @@
         "codeQ": "SphereTasks/Part5.lean#L198",
         "EdgeRank": "SphereTasks/Common.lean#L56"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM551 (hM534 : M534) : M551",
       "numeric": null
     },
@@ -24661,6 +24682,7 @@
         "SphereTasks.Part5"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "用前三阶矩平方项及第四矩扭角代价把全部小支撑最低者定位到同一极限。",
@@ -24703,7 +24725,7 @@
         "shape": "SphereSpace.lean#L53",
         "antiprism": "SphereTasks/Common.lean#L68"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM563 (hM121 : M121) (hM122 : M122) (hM333 : M333) (hM422 : M422) (hM561 : M561) : M563",
       "numeric": null
     },
@@ -25119,6 +25141,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "用等号构型的三阶张量估计最低者的二次矩，并借设计分类定位到双正方形。",
@@ -25162,7 +25185,7 @@
         "Squares": "SphereStatements.lean#L202",
         "shape": "SphereSpace.lean#L53"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM569 (hM121 : M121) (hM122 : M122) (hM124 : M124) (hM347 : M347) (hM351 : M351) : M569",
       "numeric": null
     },
@@ -30624,6 +30647,7 @@
         "SphereTasks.Part7"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 10.1"
       ],
@@ -30677,7 +30701,7 @@
         "shape": "SphereSpace.lean#L53",
         "signedHeights": "SphereTasks/Part7.lean#L20"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM704 (hM702 : M702) (hM703 : M703) (hM121 : M121) (hM122 : M122) (hM402 : M402) (hM416 : M416) : M704",
       "numeric": null
     },
@@ -30705,6 +30729,7 @@
         "SphereTasks.Part7"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "引理 10.3"
       ],
@@ -30760,7 +30785,7 @@
         "rimRadius": "SphereTasks/Part7.lean#L9",
         "planeForce": "SphereTasks/Part7.lean#L62"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM705 : M705",
       "numeric": null,
       "referenceCheck": "python -X utf8 -B ../论文全文/cert/lean/check_lean.py .lake/packages"
@@ -30875,6 +30900,7 @@
         "SphereTasks.Part7"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "选反比例缩放与共同平移，先判前两次力，再由单面力的严格单调性处理高次。",
@@ -30923,7 +30949,7 @@
         "signedHeights": "SphereTasks/Part7.lean#L20",
         "fourStationary": "SphereTasks/Part7.lean#L22"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM707 (hM701 : M701) (hM705 : M705) (hM401 : M401) : M707",
       "numeric": null
     },
@@ -33774,6 +33800,7 @@
         "SphereTasks.Part8AB"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "将球面低阶矩条件代入两节点三次求积，推导大内积出现重数的限制。",
@@ -33813,7 +33840,7 @@
         "countAtLeast": "SphereTasks/Part8AB.lean#L41",
         "shiftSum": "SphereTasks/Common.lean#L26"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM803 (hM121 : M121) (hM122 : M122) (hM407 : M407) : M803",
       "numeric": null
     },
@@ -34108,6 +34135,7 @@
         "SphereTasks.Part8E"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "推论 A.2"
       ],
@@ -34164,7 +34192,7 @@
         "mixedA": "SphereTasks/Part8AB.lean#L80",
         "P8bound": "SphereTasks/Part8AB.lean#L64"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM807 (hM804 : M804) (hM805 : M805) (hM806 : M806) (hM202 : M202) (hM829 : M829) : M807",
       "numeric": null
     },
@@ -35733,6 +35761,7 @@
         "SphereTasks.Part8AB"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "定理 B.4"
       ],
@@ -35777,7 +35806,7 @@
         "moment": "SphereTasks/Common.lean#L25",
         "AsZ": "SphereTasks/Part3.lean#L442"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM828 (hM827 : M827) (hM351 : M351) (hM122 : M122) : M828",
       "numeric": null
     },
@@ -36049,6 +36078,7 @@
         "SphereTasks.Part8C"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "对驻点方程作谱微分，由自伴算子的像和核证明投影不变及切空间交的满射性。",
@@ -36092,7 +36122,7 @@
         "gramEdges": "SphereTasks/Part8C.lean#L15",
         "gramTangent": "SphereTasks/Part8C.lean#L19"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM852 (hM125 : M125) (hM129 : M129) (hM130 : M130) : M852",
       "numeric": null
     },
@@ -37028,6 +37058,7 @@
         "SphereTasks.Part8C"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "把组指示矩阵和组内差矩阵分别作用于边微分，刻画联合秩取等与投影不变的等价性。",
@@ -37071,7 +37102,7 @@
         "edgeClasses": "SphereTasks/Part8C.lean#L25",
         "tangentRank7": "SphereTasks/Part8C.lean#L105"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM865 (hM129 : M129) : M865",
       "numeric": null
     },
