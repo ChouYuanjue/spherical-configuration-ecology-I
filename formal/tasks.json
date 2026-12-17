@@ -30331,6 +30331,7 @@
         "SphereTasks.Part7"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "列四高度的边重数和对角框架，配方分离两阶矩偏差并平方导出纬度下界。",
@@ -30369,7 +30370,7 @@
         "moment": "SphereTasks/Common.lean#L25",
         "rimRadius": "SphereTasks/Part7.lean#L9"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM701 : M701",
       "numeric": null
     },

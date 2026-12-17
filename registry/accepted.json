@@ -1511,6 +1511,15 @@
     "digest": "ef091a3cad1733739a5c8fbace364e10e95ccb022bdb749fd8ea6d7ab013f3a0",
     "author": "qq290637843"
   },
+  "M701": {
+    "scope": "merged",
+    "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/598",
+    "reviewer": "Phat-137",
+    "commit": "534e27eda985c30eba705211f400c56c3f9c8263",
+    "evidence": "audit/reports/534e27eda985c30eba705211f400c56c3f9c8263.json",
+    "digest": "3845d12c4aae934b5819c82752cd2871a57849dafce4e5d64e5cafc166945726",
+    "author": "dtq1997"
+  },
   "M703": {
     "scope": "merged",
     "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/593",

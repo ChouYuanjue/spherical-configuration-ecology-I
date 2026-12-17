@@ -9864,13 +9864,9 @@
       "kind": "普通",
       "coding": false,
       "external": false,
-      "state": "已认领",
+      "state": "已验收",
       "issue": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/263",
-      "claim": {
-        "owner": "dtq1997",
-        "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/263#issuecomment-7790598967",
-        "scope": "全题"
-      },
+      "claim": {},
       "inputs": [],
       "users": [
         "M703",
@@ -9881,8 +9877,17 @@
         "M825",
         "M827"
       ],
-      "review": {},
-      "card": "formal/任务卡/M701.md"
+      "review": {
+        "scope": "merged",
+        "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/598",
+        "reviewer": "Phat-137",
+        "commit": "534e27eda985c30eba705211f400c56c3f9c8263",
+        "evidence": "audit/reports/534e27eda985c30eba705211f400c56c3f9c8263.json",
+        "digest": "3845d12c4aae934b5819c82752cd2871a57849dafce4e5d64e5cafc166945726",
+        "author": "dtq1997"
+      },
+      "card": "formal/任务卡/M701.md",
+      "lines": 63
     },
     {
       "id": "M702",
