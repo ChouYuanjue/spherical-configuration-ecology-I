@@ -28574,6 +28574,7 @@
         "SphereTasks.Part6"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "分别判断两个指数的临界二次项符号，证明正号一侧双锥保持非退化极小。",
@@ -28623,7 +28624,7 @@
         "bipyramid": "SphereTasks/Common.lean#L71",
         "Nondegenerate": "SphereTasks/Common.lean#L51"
       },
-      "recognition": "已认领",
+      "recognition": "已验收",
       "signature": "theorem verifiedM616 (hM606 : M606) (hM610 : M610) (hM612 : M612) (hM613 : M613) : M616",
       "numeric": null
     },

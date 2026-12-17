@@ -285,11 +285,6 @@
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M615.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n由边中点反射去掉正弦项，求赤道两类边的二阶系数及其非零振幅。\n\n利用经过边中点的反射消去相位中的正弦分量，利用五次旋转统一同类边的系数。将先前求得的二阶稳定响应代入赤道内积，化出相邻边及相隔一顶点的边的两个振幅，核对各自符号及与零的间隔。cert/seven/splitting.py 提供复查。结论按实际边标号书写并保留相位变量。\n\n直接输入为 M613。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM615 (hM613 : M613) : M615\n```\n\n请交付 `formal/SphereProofs/M615.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M615`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
-    "id": "M616",
-    "title": "[M616] 临界二次项的两个符号与双锥稳定侧",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M616.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n分别判断两个指数的临界二次项符号，证明正号一侧双锥保持非退化极小。\n\n以有理指数展开包围两个正指数核在临界二次项上的贡献。指数二使径向导数从严格正值出发，连续性和四阶项保证约化最低点仍在原点。用逆平方核的全局能隙排除远处构型，得到双锥非退化的一侧。指数一的相反符号留作半转分岔的输入，两个扰动参数的作用和符号不能对调。\n\n直接输入为 M606、M610、M612、M613。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM616 (hM606 : M606) (hM610 : M610) (hM612 : M612) (hM613 : M613) : M616\n```\n\n请交付 `formal/SphereProofs/M616.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M616`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
     "id": "M617",
     "title": "[M617] 半转支的全局唯一性及完整群",
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M617.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n固定半径取角变量边界，再解唯一径向正根，由十个同轨角恢复完整半转群。\n\n对指数一的正扰动，十阶系数正迫使角向最低落在负端点，严格径向凸性给出趋向零的唯一正半径。核验径向和角向二阶项，再用稳定块的 Schur 补恢复完整切片上的正定性。由全局能隙排除其他最低者，用十个角同轨及稳定子作用确定完整群和轨道分拆，不应只给出半转子群的存在性。\n\n直接输入为 M606、M611、M612、M613、M614、M616。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM617 (hM606 : M606) (hM611 : M611) (hM612 : M612) (hM613 : M613) (hM614 : M614) (hM616 : M616) : M617\n```\n\n请交付 `formal/SphereProofs/M617.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M617`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"

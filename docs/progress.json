@@ -10368,13 +10368,9 @@
       "kind": "普通",
       "coding": false,
       "external": false,
-      "state": "已认领",
+      "state": "已验收",
       "issue": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/253",
-      "claim": {
-        "owner": "ChouYuanjue",
-        "comment": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/253#issuecomment-7804128261",
-        "scope": "全题"
-      },
+      "claim": {},
       "inputs": [
         "M606",
         "M610",
@@ -10385,8 +10381,17 @@
         "M617",
         "M621"
       ],
-      "review": {},
-      "card": "formal/任务卡/M616.md"
+      "review": {
+        "scope": "merged",
+        "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/780",
+        "reviewer": "Phat-137",
+        "commit": "ebe76695c0b1650b835b1a3d313e2b02a81148d0",
+        "evidence": "audit/reports/ebe76695c0b1650b835b1a3d313e2b02a81148d0.json",
+        "digest": "13c9661c3229fac0e2cb8dd669d6521563c2fdf1a919e60fb08c209958197ce3",
+        "author": "ChouYuanjue"
+      },
+      "card": "formal/任务卡/M616.md",
+      "lines": 1369
     },
     {
       "id": "M617",
