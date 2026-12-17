@@ -16772,6 +16772,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 6.1"
       ],
@@ -16827,7 +16828,7 @@
         "dot": "SphereStatements.lean#L33",
         "shape": "SphereSpace.lean#L53"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM434 (hM433 : M433) (hM407 : M407) (hM201 : M201) : M434",
       "numeric": null
     },
