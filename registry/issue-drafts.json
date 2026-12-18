@@ -25,11 +25,6 @@
     "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M506.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n从有限个相对闭集选持续最低的分支，给并列情形保留统一秩下界。\n\n先对全部最低轨道使用同一组新增指数，取共同邻域以保留每支的非零子式。各支持续取得最低值的参数集在正权重球内相对闭，有限并覆盖该球，至少一支在一个小开球上始终最低。固定其余权重，用局部逆函数得到在商距离中双向满足利普希茨估计的光滑参数片。秩下界必须对全部并列者成立，不能预先指定胜出分支。任意缩小参数球，靠近原轨道时原内积组只可能分裂，将新组按原值归并后非零子式仍保持，给出各点分组秩下界。\n\n直接输入为 M501、M502、M125、M129、M204、M203、M128。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM506 (hM501 : M501) (hM502 : M502) (hM125 : M125) (hM129 : M129) (hM204 : M204) (hM203 : M203) (hM128 : M128) : M506\n```\n\n请交付 `formal/SphereProofs/M506.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M506`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
-    "id": "M522",
-    "title": "[M522] 七点九条接触等式和间隙参数",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M522.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n沿补坐标插值恢复九个接触等式，再用上环间隙参数重建下环点。\n\n由编码唯一性和局部增长将可行点限制到与放宽量同阶的邻域。用九条独立接触的余量作为部分坐标，将余量改成零后，向三间隙相等的基准点插值恢复其余约束。正乘子产生的一阶收益超过补坐标方向的代价。逐个解下环点的两个等内积条件，得到方位中点和有理深度，余量为零时也允许。\n\n直接输入为 M518、M520、M521。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM522 (hM518 : M518) (hM520 : M520) (hM521 : M521) : M522\n```\n\n请交付 `formal/SphereProofs/M522.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M522`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
     "id": "M528",
     "title": "[M528] 七点两个不同极小类在有限指数处共存",
     "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M528.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n在随放宽量移动的指数区间比较两支能量，得到有限指数处真实共存。\n\n把原指数写为临界值加上放宽量的常数倍，选取临界差两侧的一段闭区间。对中心和顶点两种局部极小者分别核验严格条件并在区间上一致延拓。紧性排除第三类最低者，在端点传递严格能量次序后用介值定理求有限参数共存。两类使用同一个势和同一个指数，不能由极限模型等能直接推出。\n\n直接输入为 M507、M509、M512、M523、M524、M525、M526、M527。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM528 (hM507 : M507) (hM509 : M509) (hM512 : M512) (hM523 : M523) (hM524 : M524) (hM525 : M525) (hM526 : M526) (hM527 : M527) : M528\n```\n\n请交付 `formal/SphereProofs/M528.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M528`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
@@ -38,11 +33,6 @@
     "id": "M529",
     "title": "[M529] 七点两支的有限罚项与唯一性",
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M529.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n按活跃行数与核上曲率延拓两种七点最低类，确定临界等号归属。\n\n分别在中心的九条活跃边和镜面顶点的十一条活跃边上核对微分秩、正乘子及约束切向海森矩阵。固定原指数和罚项系数，先取充分小的放宽量，再取充分大的有限罚项指数。用紧性及局部唯一性得到唯一全局全等类，核实完整群及轨道分拆。纯临界值归入中心，不声称阈值对指数一致。\n\n直接输入为 M501、M507、M509、M512、M521、M526、M527。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM529 (hM501 : M501) (hM507 : M507) (hM509 : M509) (hM512 : M512) (hM521 : M521) (hM526 : M526) (hM527 : M527) : M529\n```\n\n请交付 `formal/SphereProofs/M529.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M529`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M537",
-    "title": "[M537] 八点约束极小者的八个等式与半转",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M537.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n先恢复八条同层接触，再平均奇方向，以半转对称化为三个实参数。\n\n先由八个步距二接触行独立及正乘子恢复八个等式，基准点用平方高度等于内积上界的反棱柱。将点与主轴半转像在等变坐标中平均，奇方向正曲率带来二次收益。恢复余下不等式只需二次位移，能量代价还多一个放宽量因子。再用半转点对的方位和高度乘积给出三个实坐标。包含临界原势。\n\n直接输入为 M519、M534、M535。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM537 (hM519 : M519) (hM534 : M534) (hM535 : M535) : M537\n```\n\n请交付 `formal/SphereProofs/M537.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M537`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
     "id": "M541",

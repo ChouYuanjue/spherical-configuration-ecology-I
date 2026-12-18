@@ -21187,6 +21187,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "沿补坐标插值恢复九个接触等式，再用上环间隙参数重建下环点。",
@@ -21237,7 +21238,7 @@
         "shape": "SphereSpace.lean#L53",
         "gapPoints": "SphereTasks/Part5.lean#L203"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM522 (hM518 : M518) (hM520 : M520) (hM521 : M521) : M522",
       "numeric": null
     },
@@ -22526,6 +22527,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "先恢复八条同层接触，再平均奇方向，以半转对称化为三个实参数。",
@@ -22588,7 +22590,7 @@
         "shape": "SphereSpace.lean#L53",
         "inHalf": "SphereTasks/Part5.lean#L369"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM537 (hM519 : M519) (hM534 : M534) (hM535 : M535) : M537",
       "numeric": null
     },
