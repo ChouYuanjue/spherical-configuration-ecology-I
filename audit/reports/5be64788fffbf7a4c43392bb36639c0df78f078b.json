@@ -1,0 +1,78 @@
+{
+  "started": "2026-12-17T19:24:55.516138+00:00",
+  "passed": true,
+  "incremental": false,
+  "interface": "f8ce42c86831b44abee0693f5d56cc02a50d804ab9849ea0c594b96677a5f699",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "sha256": {
+    "formal/SphereProofs/M816.lean": "4f1852fe27eb4129830ab5c7bbc48067c17cfba6a493075c527e948759be3b1d",
+    "formal/SphereWork/M816/Alg.lean": "5f9b410c9b2819650b93b33d8fcdb2ae291f711f1a82dbb3da4484a897b61999",
+    "formal/SphereWork/M816/Basic.lean": "2a30ce1d0c21f299e324196ec74a0e385ad36e14f068b14b3cfc060f66a76c10",
+    "formal/SphereWork/M816/Curve.lean": "0633aa93c29b84374bbef3929700a37ed3a50ae4ac1be4b18cffec56a9b22583",
+    "formal/SphereWork/M816/CurveDeriv.lean": "de8f67b00d2db3b7872167c9d08870f93f2dee023508454089314bfdf84b0958",
+    "formal/SphereWork/M816/Final.lean": "005cafdb4bede4df48105d1454b1d59074ed7f66aee5be47c42786590d4684c1",
+    "formal/SphereWork/M816/Refl.lean": "25b0fd0025217890a5aea607f873f25a7645067d2c8a7548d5171e20f01421f2",
+    "formal/SphereWork/M816/Relation.lean": "387a7217b383aa35629fdc842b2a0a8416d0d58aea8a8c944e50f87114f9a1d4",
+    "formal/SphereWork/M816/Setup.lean": "dc7c35f688aeec45d184aea610f76a4c40dd0bbf963e078a2988358f0f1cefac",
+    "formal/SphereWork/M816/Spec.lean": "6cf59d027285648c910bccb9dea4ea58d6bece8688411fe20b675b25b5b5badb"
+  },
+  "base": "492736033d4b7b66463a9b2956902e02038f170f",
+  "candidate": "5be64788fffbf7a4c43392bb36639c0df78f078b",
+  "tasks": [
+    "M816"
+  ],
+  "parts": [],
+  "head": "f7470e95c98c4c68cda83c539e21bb175b70e161",
+  "archive": {
+    "name": "lean-modules-50137495744-1",
+    "modules": {
+      "formal/SphereProofs/M816.lean": {
+        ".olean": "d4dcc2232a0dc5a0a4f7010645a589256dadd315d5df8b20b788192fbd0d5ed4",
+        ".sha256": "f540c1eed0e3a42308550dc27e28d257d4b1732e6492ee21d9f6bdc9533d51d0"
+      },
+      "formal/SphereWork/M816/Alg.lean": {
+        ".olean": "4fae5fc188be4f6ee08839c95dc18b2fe8c772cfc155368d24ca5fd7b7eb9fc5",
+        ".sha256": "7009baef5da1ee5ae0a55800d41f7d7107009bc103174b63b2492e4406383345"
+      },
+      "formal/SphereWork/M816/Basic.lean": {
+        ".olean": "a2b0db5ff8b7e2cd8ded44e7d2c79e7dab5eef4a73e701c6b5a58937a313a234",
+        ".sha256": "6bf26233107a9d9b1d758e61133833ae08452275a6e3b05b83a7cb98e9041f20"
+      },
+      "formal/SphereWork/M816/Curve.lean": {
+        ".olean": "aed4af78d044d89a412a71eda11291fe14df4b0b5f2d8e4f644a184ab33c5744",
+        ".sha256": "277caa10aa8f0e2a934ac00126292fb59d7c53ee9ea54480249bbfb2ba92724f"
+      },
+      "formal/SphereWork/M816/CurveDeriv.lean": {
+        ".olean": "e636d393458ef2aebad0f13657ba050e6954176051e1d92d37d1cbffcc7feec4",
+        ".sha256": "8b250e8e2a2b01f23e1cc63b9366a092a0d40e46fc94a22b9106e564ca0c0263"
+      },
+      "formal/SphereWork/M816/Final.lean": {
+        ".olean": "2848b309a4ec9dcc279ae64ffc24709873a7454bc81aaf42fe9e4192b0b54735",
+        ".sha256": "2ba4fb8678276fee9f7d4cb78d66172b62410bbebaae1a98a07dbc3ec999e234"
+      },
+      "formal/SphereWork/M816/Refl.lean": {
+        ".olean": "5e7abaa6713bb9095f9206d8524d84ab2063479a2632a6042a78d8c2bd8c6a7c",
+        ".sha256": "1dd03a814d8d4c8154f092fbd517806e5d4c423c84872a14c4464ae02fc29b1d"
+      },
+      "formal/SphereWork/M816/Relation.lean": {
+        ".olean": "68deb5f216f9b349b70fb6ec44f3adde303bcb1bdf1a068767a01db924cea863",
+        ".sha256": "9b17b264e0535ecce6a0d45be2fae00c7bfe2289a1b21b496a5367ded036f588"
+      },
+      "formal/SphereWork/M816/Setup.lean": {
+        ".olean": "e19b28fbbacca5d2a96b167873ddce297ad1aaf805b39e007042d501cef3718c",
+        ".sha256": "b588ce883f5704623b491051f5f357c809efa36f4e4eb822d4027c5a61e8f4e5"
+      },
+      "formal/SphereWork/M816/Spec.lean": {
+        ".olean": "cf76ecaf96d3a12be11ddd15daca06ce7c5d6fdfb85a2e7bd29e65e8d45dc9df",
+        ".sha256": "b56271273d1076d454669b229947261d8c7e1ceff5d9bc6f8447956b9e99740b"
+      }
+    }
+  },
+  "axiomAllowlist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "elapsedSeconds": 54.59,
+  "maxChildKiB": 3644640
+}

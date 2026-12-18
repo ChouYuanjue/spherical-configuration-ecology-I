@@ -15057,6 +15057,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "在最大内积对应边的邻边上保留方向项，逐阶验算三列下界。",
@@ -15106,7 +15107,7 @@
         "shiftSum": "SphereTasks/Common.lean#L26",
         "qEight": "SphereTasks/Part4.lean#L55"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM412 (hM408 : M408) (hM405 : M405) (hM121 : M121) (hM122 : M122) : M412",
       "numeric": {
         "group": "mirror",
@@ -17040,6 +17041,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 6.2"
       ],
@@ -17099,7 +17101,7 @@
         "qEight": "SphereTasks/Part4.lean#L55",
         "Realizable": "SphereStatements.lean#L35"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM437 (hM435 : M435) (hM436 : M436) (hM427 : M427) (hM405 : M405) (hM402 : M402) (hM121 : M121) (hM122 : M122) : M437",
       "numeric": null
     },
@@ -17299,6 +17301,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 6.3"
       ],
@@ -17359,7 +17362,7 @@
         "qEight": "SphereTasks/Part4.lean#L55",
         "Realizable": "SphereStatements.lean#L35"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM440 (hM438 : M438) (hM439 : M439) (hM427 : M427) (hM437 : M437) (hM411 : M411) (hM402 : M402) (hM405 : M405) : M440",
       "numeric": null
     },
@@ -18284,6 +18287,7 @@
         "SphereTasks.Part4"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "命题 6.5"
       ],
@@ -18343,7 +18347,7 @@
         "shape": "SphereSpace.lean#L53",
         "triangles7": "SphereTasks/Part3.lean#L175"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM452 (hM443 : M443) (hM444 : M444) (hM448 : M448) (hM449 : M449) (hM450 : M450) (hM451 : M451) (hM402 : M402) (hM401 : M401) (hM442 : M442) : M452",
       "numeric": null
     },
@@ -19822,6 +19826,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "用满秩子式和局部形状参数把单个最低者扩展为同类型相对开集。",
@@ -19872,7 +19877,7 @@
         "UpperDim": "SphereTasks/Common.lean#L63",
         "OpenPart": "SphereTasks/Common.lean#L59"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM505 (hM501 : M501) (hM504 : M504) (hM128 : M128) (hM129 : M129) (hM201 : M201) : M505",
       "numeric": null
     },
@@ -21368,6 +21373,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "在临界根窗比较纯谱与双原子混合的三次选择方向及权重。",
@@ -21420,7 +21426,7 @@
         "codeM": "SphereTasks/Part5.lean#L197",
         "sevenXi": "SphereTasks/Part5.lean#L280"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM524 (hM523 : M523) : M524",
       "numeric": {
         "group": "near",
@@ -21527,6 +21533,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "分别用正二次项和纯临界三次差证明中心是唯一约束最低类。",
@@ -21578,7 +21585,7 @@
         "shape": "SphereSpace.lean#L53",
         "gapLine": "SphereTasks/Part5.lean#L270"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM526 (hM522 : M522) (hM523 : M523) (hM524 : M524) (hM525 : M525) : M526",
       "numeric": null
     },
@@ -21612,6 +21619,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "在镜面顶点用两个真实余量作坐标，恢复两条额外接触并计算斜率。",
@@ -21672,7 +21680,7 @@
         "shape": "SphereSpace.lean#L53",
         "gapLine": "SphereTasks/Part5.lean#L270"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM527 (hM522 : M522) (hM523 : M523) (hM525 : M525) : M527",
       "numeric": null
     },
@@ -22615,6 +22623,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "联立两条近端等式求精确约束曲线，确定端点斜率和三种稳定群。",
@@ -22671,7 +22680,7 @@
         "capMin": "SphereTasks/Part5.lean#L238",
         "shape": "SphereSpace.lean#L53"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM538 (hM537 : M537) : M538",
       "numeric": null
     },
@@ -22709,6 +22718,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "由高度二次项及曲线平方参数的导数选择反棱柱或曲线左右端点。",
@@ -22766,7 +22776,7 @@
         "curveV": "SphereTasks/Part5.lean#L425",
         "antiprism": "SphereTasks/Common.lean#L68"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM539 (hM535 : M535) (hM536 : M536) (hM537 : M537) (hM538 : M538) : M539",
       "numeric": null
     },
@@ -22797,6 +22807,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "核对单原子及消去二次项的混合谱在首个临界值附近的四次曲率。",
@@ -22857,7 +22868,7 @@
         "mixW0": "SphereTasks/Part5.lean#L459",
         "eightAlpha": "SphereTasks/Part5.lean#L381"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM540 (hM536 : M536) (hM538 : M538) : M540",
       "numeric": {
         "group": "near",
@@ -23323,6 +23334,7 @@
         "SphereTasks.Part5"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "用二次项偏导确定临界面的移动速度，并核验消去扭转后的四次系数。",
@@ -23384,7 +23396,7 @@
         "codeQ": "SphereTasks/Part5.lean#L198",
         "quarticData": "SphereTasks/Part5.lean#L523"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM546 (hM536 : M536) : M546",
       "numeric": {
         "group": "near",
@@ -23674,6 +23686,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "对曲线左端、中点与右端分离远端弦和对内弦，分别检验四、七、四维秩。",
@@ -23725,7 +23738,7 @@
         "curveV": "SphereTasks/Part5.lean#L425",
         "D2": "SphereStatements.lean#L78"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM550 (hM538 : M538) : M550",
       "numeric": null
     },
@@ -26052,6 +26065,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "以组平均和组内差分解十二条活跃行，在十维中心化商截面确定秩九。",
@@ -26098,7 +26112,7 @@
         "activeAt": "SphereTasks/Part5.lean#L846",
         "centeredContactRank": "SphereTasks/Part5.lean#L849"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM580 (hM351 : M351) (hM572 : M572) (hM576 : M576) : M580",
       "numeric": null
     },
@@ -27985,6 +27999,7 @@
         "SphereTasks.Part6"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "以库仑势切片主元和碰撞一致发散，将唯一最低性延续到一附近的指数。",
@@ -28032,7 +28047,7 @@
         "bipyramid": "SphereTasks/Common.lean#L71",
         "Nondegenerate": "SphereTasks/Common.lean#L51"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM609 (hM608 : M608) (hM125 : M125) (hM130 : M130) : M609",
       "numeric": null,
       "referenceCheck": "python -X utf8 -B ../论文全文/cert/check.py seven"
@@ -28073,6 +28088,7 @@
         "SphereTasks.Part6"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "列出十一维旋转切片的基，计算临界谐波二次型并验证九个稳定主元为正。",
@@ -28118,7 +28134,7 @@
         "invOne": "SphereTasks/Part6.lean#L10",
         "inPentSlice": "SphereTasks/Part6.lean#L93"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM610 (hM125 : M125) (hM129 : M129) (hM130 : M130) : M610",
       "numeric": null,
       "referenceCheck": "python -X utf8 -B ../论文全文/cert/check.py seven"
@@ -28500,6 +28516,7 @@
         "SphereTasks.Part6"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "由边中点反射去掉正弦项，求赤道两类边的二阶系数及其非零振幅。",
@@ -28546,7 +28563,7 @@
         "pentRingIndex": "SphereTasks/Part6.lean#L179",
         "ringSecond": "SphereTasks/Part6.lean#L182"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM615 (hM613 : M613) : M615",
       "numeric": null,
       "referenceCheck": "python -X utf8 -B ../论文全文/cert/check.py seven"
@@ -29640,6 +29657,7 @@
         "SphereTasks.Part7"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "按对称元素素数阶分类，对单固定点反射在配对闭域重新取最低者，归并为两类。",
@@ -29686,7 +29704,7 @@
         "sevenHalf": "SphereTasks/Part6.lean#L302",
         "sevenThree": "SphereTasks/Part6.lean#L303"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM629 (hM628 : M628) (hM716 : M716) (hM444 : M444) (hM320 : M320) (hM401 : M401) : M629",
       "numeric": null
     },
@@ -32302,6 +32320,7 @@
         "SphereTasks.Part7"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "引理 10.11"
       ],
@@ -32361,7 +32380,7 @@
         "shiftSum": "SphereTasks/Common.lean#L26",
         "antiprism": "SphereTasks/Common.lean#L68"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM722 : M722",
       "numeric": null
     },
@@ -32746,6 +32765,7 @@
         "SphereTasks.Part7"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "引理 10.14"
       ],
@@ -32802,7 +32822,7 @@
         "adjacentFixed": "SphereTasks/Part7.lean#L317",
         "separatedFixed": "SphereTasks/Part7.lean#L325"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM727 (hM411 : M411) (hM415 : M415) : M727",
       "numeric": null
     },
@@ -34904,6 +34924,7 @@
         "SphereTasks.Part8AB"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "在中心化和等高条件下分析三对七点镜像的投影角，构造附加反射。",
@@ -34949,7 +34970,7 @@
         "dot": "SphereStatements.lean#L33",
         "Perpendicular": "SphereStatements.lean#L127"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM816 (hM201 : M201) (hM202 : M202) : M816",
       "numeric": null
     },
@@ -37004,6 +37025,7 @@
         "SphereTasks.Part8C"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "计算核压缩的维数，分别以匹配和奇阶正交矩阵的刚性排除仅有二维压缩的情况。",
@@ -37045,7 +37067,7 @@
         "edgeBilinear": "SphereTasks/Part8C.lean#L155",
         "blockRank7": "SphereTasks/Part8C.lean#L158"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM863 (hM634 : M634) (hM855 : M855) (hM857 : M857) (hM862 : M862) (hM633 : M633) (hM854 : M854) : M863",
       "numeric": null
     },

@@ -1,0 +1,53 @@
+{
+  "started": "2026-12-17T19:53:35.825503+00:00",
+  "passed": true,
+  "incremental": false,
+  "interface": "f8ce42c86831b44abee0693f5d56cc02a50d804ab9849ea0c594b96677a5f699",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "sha256": {
+    "formal/SphereProofs/M610.lean": "c228241cc3713ee6b334b40680dae6ca69ac69377e5bcb0837160ceabb41f9a6",
+    "formal/SphereWork/M610/Expand.lean": "858a523c0ee9c5f0489f979c1d56baf79bff10499f9db3d762a912132e7b9400",
+    "formal/SphereWork/M610/Final.lean": "2648c6ea63b084c47c1a01975779d6a92e84c03bb24e26d3431e6f4ee3981651",
+    "formal/SphereWork/M610/Ident.lean": "763294716355a57b5be9dfdf367a84b14466eddfc87488d3df80ffdeb8038585",
+    "formal/SphereWork/M610/Trig.lean": "6dd341f6377455263a77f3341724f9c8fd884d4330bc4bf38d6c2b7d1b2b0656"
+  },
+  "base": "492736033d4b7b66463a9b2956902e02038f170f",
+  "candidate": "0c2a6cc66e97261e7879243e1fdf242cf7cff642",
+  "tasks": [
+    "M610"
+  ],
+  "parts": [],
+  "head": "c17ccd4f2afcd0a98ca3e3fa584b050f70ced1eb",
+  "archive": {
+    "name": "lean-modules-50143173584-1",
+    "modules": {
+      "formal/SphereProofs/M610.lean": {
+        ".olean": "a008e1e74885f1e8b771fc853fb2acc9f45baffb8ea3d6fff621ccd459ce3fb2",
+        ".sha256": "67d02f9d1fae21918bb24d278378752e4ed25dea9b51c2fbe5e40b75c29c98de"
+      },
+      "formal/SphereWork/M610/Expand.lean": {
+        ".olean": "9499861d6c0c6a2ffa0d3326c473a3b5b2538673867d86d3dbad2fe09cfd2098",
+        ".sha256": "ec6568ccb127d0ac173c1101d375946f4c14a9d7d9acfbeb0f3bed4dd014fe2b"
+      },
+      "formal/SphereWork/M610/Final.lean": {
+        ".olean": "d3f9642c306f2c362ea99e9b5925db3f9b5a80881e35b59c1ff1c598c086160a",
+        ".sha256": "8a67b9caafdbfb7d3781a1bf25adfd8e78cb3823aefdb44d53412095e27cd9b8"
+      },
+      "formal/SphereWork/M610/Ident.lean": {
+        ".olean": "5a050f9667254874780ae96d5bb0e9914c299928434ef21f09ba6c108bbd64c1",
+        ".sha256": "ad9786a39fa5305f1ab008d06a67d5846dd045a7c278a4624a26359bdfef9cc2"
+      },
+      "formal/SphereWork/M610/Trig.lean": {
+        ".olean": "36c4cb3509e53c77a9b6ae9e9fd910e7220aa03f8c2fe8fe4b9e8f90effd9b83",
+        ".sha256": "97b691894fe31a4069bfb4b3cca7cdc24c70e42e97c75e0b8e544d844ff19e9c"
+      }
+    }
+  },
+  "axiomAllowlist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "elapsedSeconds": 40.94,
+  "maxChildKiB": 3776776
+}
