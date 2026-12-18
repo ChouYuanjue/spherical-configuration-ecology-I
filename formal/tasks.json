@@ -24979,6 +24979,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "先在七点设计约束内恢复参照代表，补充证明局部正曲率给出全局二次增长。",
@@ -25021,7 +25022,7 @@
         "reference7": "SphereStatements.lean#L244",
         "shape": "SphereSpace.lean#L53"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM566 (hM310 : M310) (hM320 : M320) (hM322 : M322) (hM325 : M325) (hM507 : M507) (hM509 : M509) (hM512 : M512) : M566",
       "numeric": null
     },

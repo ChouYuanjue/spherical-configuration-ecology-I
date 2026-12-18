@@ -1,0 +1,48 @@
+{
+  "started": "2026-12-18T06:56:29.980524+00:00",
+  "passed": true,
+  "incremental": false,
+  "interface": "f8ce42c86831b44abee0693f5d56cc02a50d804ab9849ea0c594b96677a5f699",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "sha256": {
+    "formal/SphereProofs/M566.lean": "172bf3f7e49e1e11f9234e5caffd0274b67c0476053bc42421bfa9d89f5091d5",
+    "formal/SphereWork/M566/Core.lean": "f323b2aa19f637f654fbef1cbb250f150c8e56be75b1299fa859d2d2a8ab6eef",
+    "formal/SphereWork/M566/Global.lean": "5084a9da061f0f110bd4c173092e45ff5d58f124fd34a440dc6718b42faf90b0",
+    "formal/SphereWork/M566/Local.lean": "f84bedcbb2abc5f34b140824f0ab9dfbc969828b5c5f6c438967baae24cd8ba2"
+  },
+  "base": "94b3d80f938e8294b3d8522ae0842bd9affa8354",
+  "candidate": "7a3e26649d0effcccd35e583ccc6c333b0e71f74",
+  "tasks": [
+    "M566"
+  ],
+  "parts": [],
+  "head": "31fb7352fd390b4bd38e633e49adb9381346818d",
+  "archive": {
+    "name": "lean-modules-50243829580-1",
+    "modules": {
+      "formal/SphereProofs/M566.lean": {
+        ".olean": "9f80bb5cb66382c7dcfc5be1143359f788afffab4d86f8f7145e2f6bfc588bed",
+        ".sha256": "0d7b055026920762ad83f77da4c59c78e489f2fcab86c6784d9227fb5c2abb54"
+      },
+      "formal/SphereWork/M566/Core.lean": {
+        ".olean": "00b427172bccdeb0afe1e1189e0395f09a0f096978fe679a6286ea507088de47",
+        ".sha256": "f7a8a091f246f7ba39b615e785b9c32f815482e8820fea4360371d77bbe3d1ea"
+      },
+      "formal/SphereWork/M566/Global.lean": {
+        ".olean": "cf6b07ce98df42d1dae4a514a4eb4d456316546035190a38fad40a6832f42c17",
+        ".sha256": "af41b9ac1f0da08f0040ec851f8b45683e588ffd179bafd7899bda993ac50c0f"
+      },
+      "formal/SphereWork/M566/Local.lean": {
+        ".olean": "7dee20e3ff2bbd1a3db9206699bc26caf9cb822e334a49c1b0e1706550b7691c",
+        ".sha256": "1d80366b20e6ca6d178f68b2669a56752d60dc6acab58770483063baa14f3eed"
+      }
+    }
+  },
+  "axiomAllowlist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "elapsedSeconds": 72.23,
+  "maxChildKiB": 3649312
+}
