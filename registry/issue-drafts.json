@@ -42,7 +42,7 @@
   {
     "id": "M542",
     "title": "[M542] 全空间活跃边乘子和核上的正曲率",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M542.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n由偶空间的两个或三个正乘子恢复全部活跃边，并检验核方向曲率。\n\n先在偶空间内对两条饱和约束解线性方程，逆矩阵的正对角及非负非对角给出严格正乘子。右端点多一条等式，沿曲线求导来决定第三乘子，再用交换对称补全。将乘子均分给半转互换的两条边，恢复奇方向驻点式。十二边核为曲线切线，十四边核在旋转商为零，反棱柱另用正曲率。\n\n直接输入为 M534、M535、M539、M541。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM542 (hM534 : M534) (hM535 : M535) (hM539 : M539) (hM541 : M541) : M542\n```\n\n请交付 `formal/SphereProofs/M542.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M542`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
+    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M542.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n由偶空间的两个或三个正乘子恢复全部活跃边，并检验核方向曲率。\n\n先在偶空间内对两条饱和约束解线性方程，逆矩阵的正对角及非负非对角给出严格正乘子。右端点多一条等式，沿曲线求导来决定第三乘子，再用交换对称补全。将乘子均分给半转互换的两条边，恢复奇方向驻点式。十二边核为曲线切线，十四边核在旋转商为零，反棱柱另用正曲率。\n\n直接输入为 M534、M535、M536、M539、M540、M541。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM542 (hM534 : M534) (hM535 : M535) (hM536 : M536) (hM539 : M539) (hM540 : M540) (hM541 : M541) : M542\n```\n\n请交付 `formal/SphereProofs/M542.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M542`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
     "id": "M545",

@@ -22417,6 +22417,7 @@
       "users": [
         "M539",
         "M540",
+        "M542",
         "M546",
         "M552",
         "M553",
@@ -22800,7 +22801,8 @@
       "line": 466,
       "result": "def M540 : Prop :=\n  -0.035411 < curveCoef 2 (1/10) ∧ curveCoef 2 (1/10) < -0.035410 ∧\n    0.35606 < curveCoef 4 (1/10) ∧ curveCoef 4 (1/10) < 0.35607 ∧\n    5107.71 < curveCoef 2 20 ∧ curveCoef 2 20 < 5107.72 ∧\n    34818.29 < curveCoef 4 20 ∧ curveCoef 4 20 < 34818.30 ∧\n    -3.77725 < curveCoef 4 eightT1 ∧ curveCoef 4 eightT1 < -3.77723 ∧\n    0 < mixW0 ∧ 0.59745 < curveCoef 4 (1/10) + mixW0 * curveCoef 4 20 ∧\n    eightAlpha (1/10) + mixW0 * eightAlpha 20 < -0.14286",
       "users": [
-        "M541"
+        "M541",
+        "M542"
       ],
       "provided": false,
       "proof": "SphereProofs/M540.lean",
@@ -22979,7 +22981,9 @@
       "inputs": [
         "M534",
         "M535",
+        "M536",
         "M539",
+        "M540",
         "M541"
       ],
       "tag": "普通",
@@ -22995,7 +22999,7 @@
       "proof": "SphereProofs/M542.lean",
       "name": "Sphere.Proofs.verifiedM542",
       "gate": "SphereChecks/M542.lean",
-      "type": "M534 → M535 → M539 → M541 → M542",
+      "type": "M534 → M535 → M536 → M539 → M540 → M541 → M542",
       "height": 15,
       "imports": [
         "SphereTasks.Part5"
@@ -23015,7 +23019,7 @@
         }
       ],
       "paperURL": "../论文全文/七点与八点球面完全单调能量的全局实现与几何分类.md#L4129",
-      "leanStrategy": "在两饱和面取等时先解偶坐标的乘子方程。关于 x,y 的雅可比趋于 $qK I$，非对角非正，二阶逆矩阵公式使乘子正。右端点再沿曲线求第三约束导数，极限为 $2qK$，故第三乘子正。按半转配对均分权重并把原八项恢复到 M535 的正极限。用 M534 的秩表把核限制到曲线方向或旋转；中点曲率取自 M541，端点由 M539 的严格符号确定。",
+      "leanStrategy": "用 M539 确定单指数极小者的位置，以其二次系数公式把曲线端点的判号归结为 M536 的 $\\Sigma(s)$ 符号。在左端点，$\\Sigma(s)>0$ 给出严格正的切向曲率。在右端点，$\\Sigma(s)<0$，而第三条约束沿曲线的导数趋于 $2qK>0$，故第三个乘子严格为正，再用交换对称得到第二个乘子。两端点的高度系数由 M536 的 $\\alpha(s)<0$ 判定。对混合势，结合 M540 的严格负界与 M541 的权重收敛，得到小放宽量下高度系数仍为负；中点切向曲率由 M541 给出。在两条近端约束饱和且 $v<V$ 时，利用高度系数的负号和关于 $x,y$ 的雅可比逆矩阵逐项非负、对角严格正，解出两个正乘子。按半转配对均分乘子，用 M535 恢复原八条边乘子的正性，用 M534 的秩表确定核。对反棱柱支，偶方向用 M536 的 $\\alpha(s)>0$ 和 M535 的扭转正曲率，奇方向用 M535 的奇方向正曲率。",
       "safeguard": "反棱柱支没有附加活跃边，需分别证明其五个自由方向上的正曲率，不能套用曲线的一维结论。",
       "declarations": [
         {
@@ -23048,7 +23052,7 @@
         "mixW": "SphereTasks/Part5.lean#L460"
       },
       "recognition": "待交付",
-      "signature": "theorem verifiedM542 (hM534 : M534) (hM535 : M535) (hM539 : M539) (hM541 : M541) : M542",
+      "signature": "theorem verifiedM542 (hM534 : M534) (hM535 : M535) (hM536 : M536) (hM539 : M539) (hM540 : M540) (hM541 : M541) : M542",
       "numeric": null
     },
     "M543": {

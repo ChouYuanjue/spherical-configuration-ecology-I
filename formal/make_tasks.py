@@ -34,7 +34,9 @@ def parse():
             k,title,where,pred,kind,note=map(str.strip,m[1].split('|'))
             deps=[] if pred=='-' else pred.split(',')
             # Preserve the order of every existing binder, including earlier additions.
-            deps=[x for x in added.get(k,[]) if x not in deps]+deps
+            extra=[x for x in added.get(k,[]) if x not in deps]
+            if extra:
+                deps=sorted(deps+extra) if deps==sorted(deps) else extra+deps
             check(k==m[3] and k not in db and len(set(deps))==len(deps), 'ID or repeated input: '+k)
             check(kind in ('普通','大数值','组合'), 'Bad tag '+k)
             check(not re.search(r'\bM\d{3}\b',m[2][8:]),'Nested task ID '+k)
