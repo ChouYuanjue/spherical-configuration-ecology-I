@@ -1,0 +1,113 @@
+{
+  "started": "2026-12-18T09:41:44.316083+00:00",
+  "passed": true,
+  "incremental": false,
+  "interface": "f8ce42c86831b44abee0693f5d56cc02a50d804ab9849ea0c594b96677a5f699",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "sha256": {
+    "formal/SphereProofs/M581.lean": "5da0832c2cf22c6fc76bb59bcb6568414cc0486261668788af2b678cf814bf8a",
+    "formal/SphereWork/M581/ArcEnergy.lean": "6fff2ed4ef35fdeaeaf28a66b551352ae80fe06d3e57dabcd025df9aaac5d738",
+    "formal/SphereWork/M581/ArcPositivity.lean": "0a5f8f81526c688bcf7fde7cf6833cb266bca85b9948d8b685f25858818513c2",
+    "formal/SphereWork/M581/AtomEstimates.lean": "cfe8daf5718eae5ba63c4ca3f54dd481ccc6d78513ef9940378e04810f9249d1",
+    "formal/SphereWork/M581/ConstraintMap.lean": "ac7d2588826348e375cb9ffe0703cd3359f6ff6e2ad829d24ff8f7f706725c18",
+    "formal/SphereWork/M581/ContactArc.lean": "d92063ec4ce1be2d6955e44ee6556ed9b71122e61c93aa0244f1c5783e080501",
+    "formal/SphereWork/M581/ContactForce.lean": "b6b0ea73abf56da5ba16d04ee306713306b1a43c36d0cae7d1885f707591c4af",
+    "formal/SphereWork/M581/Kernel.lean": "9492a5a21622aee8ce77d3e8f4f4ae0fb3d95f3a5d91a8720583a23b520dbb42",
+    "formal/SphereWork/M581/LinearRank.lean": "073c4e031e6a13e714e7ba8ca0890c5328fec4d2acec4e936ffbc25c1960f6d6",
+    "formal/SphereWork/M581/LogWitness.lean": "446b596144117b716b964acc8952dd3d5ad6a8bed822451439fea57ffe2f0d0d",
+    "formal/SphereWork/M581/MultiplierAlgebra.lean": "499a1fbafc765a8ba963c1013ae705ef31c1e5fc2a2a6c2732232e03f994e23f",
+    "formal/SphereWork/M581/OrbitAlignment.lean": "e7ac390b1b0b23b2477336bf3de1363c72033b80f4c3cd9635644910ccc1d7c3",
+    "formal/SphereWork/M581/OrbitGeometry.lean": "79e7dcc135a218c2d152f7fcdad48b6554b330da3c7fe32fb92882fb597ce3e2",
+    "formal/SphereWork/M581/PathCalculus.lean": "3d4084251613782cd8851071ca9deeaf4ee1f55e7d9f92d0ec65457aa2c7d299",
+    "formal/SphereWork/M581/PositiveWeights.lean": "7fa959daea172d3bde2b1da77cf40115f90260688efbd5c87c6183bd1a7b5afe",
+    "formal/SphereWork/M581/Quadratic.lean": "020e728c7fe121be83a5381a705fe823e59c007e1877ba68c8d6470286452067",
+    "formal/SphereWork/M581/Stationarity.lean": "25018250d82b73b9c02d0d9a36b6ab3c6bb0aebb07eda6e5480aa6c6815a129a"
+  },
+  "base": "a779144aa10e1c5d4093865b97e1ac3779ed93f8",
+  "candidate": "4b249da611fb77480d2159ffd07d198aaedd6218",
+  "tasks": [
+    "M581"
+  ],
+  "parts": [],
+  "head": "07876f22d05cd6fcdcd20843c20c9780725dd2b9",
+  "archive": {
+    "name": "lean-modules-50268364076-1",
+    "modules": {
+      "formal/SphereProofs/M581.lean": {
+        ".olean": "46b16985c664c9d4eb3393c2b7042603f7fcadd8d2afb80e4a0e7ca9f029e9e0",
+        ".sha256": "603a37e7ee0635659dec3a3c4db5e21aaab0f45b83084a0abf37d0e5fb78d75c"
+      },
+      "formal/SphereWork/M581/ArcEnergy.lean": {
+        ".olean": "73f51736882e404cb6ec426b864595a1c5ce7377bfa541ff18b1c06c1de4dad4",
+        ".sha256": "74a779a034cadbac40257da09713d6f42bb9b149578b64dd60686fb9bd7dc968"
+      },
+      "formal/SphereWork/M581/ArcPositivity.lean": {
+        ".olean": "f1421237bf726e3fe17717c770d213fc57556be06866481ff35f2220f728a15f",
+        ".sha256": "6171ffa79361206b2dafd1776c91066cebd21846d985be7f7529b5a2d9514006"
+      },
+      "formal/SphereWork/M581/AtomEstimates.lean": {
+        ".olean": "dd13ac565b3c7bcc0e9861bcfa8edf915d6f3ce33e35e26b577b3490417cf8f6",
+        ".sha256": "8fdb58830d1799b4809d09cf43ad8ec86333793b7890ca98826b76426bf29432"
+      },
+      "formal/SphereWork/M581/ConstraintMap.lean": {
+        ".olean": "90e7cbf031aebda0803152bb77bdd78013e6c6fa80f5314566fce7144ebc23c4",
+        ".sha256": "9a2765c01934a8f3d09973ce4cdca63a113719648ecffdddc5173b9738fcbaba"
+      },
+      "formal/SphereWork/M581/ContactArc.lean": {
+        ".olean": "a84221c6467e075bbb39df9af02b32eed46ca968c420ef0eb477468a54fa82e1",
+        ".sha256": "2877172c97f5bcc9d25682d13ff05ac35491c25330e27ce1b6ea9f2054119d87"
+      },
+      "formal/SphereWork/M581/ContactForce.lean": {
+        ".olean": "e40cb65bd06147229cd49b8fbc85771316faf07542c10aa16edf2924eb8c1394",
+        ".sha256": "e8b17837e1218c63eec2b1107281936ff01c8627770813e74aac47f2d5e154d8"
+      },
+      "formal/SphereWork/M581/Kernel.lean": {
+        ".olean": "6ce30f8bf843cc58b4ac456cfa82e2ab7369bf4f09718833284a2d1431bed713",
+        ".sha256": "9ae7a3ffd7691b63e65c8bc11563afcc227dfdc3d71924ef86fa77040b7a445c"
+      },
+      "formal/SphereWork/M581/LinearRank.lean": {
+        ".olean": "cc34abdeb658613b85cbfab01034c64f73e5cbf4324c76d1efec8de60d7eabea",
+        ".sha256": "99275589d754b440550e807f967b71cbac0c77f4e7dfc3a81dbe5ae762e7c5dd"
+      },
+      "formal/SphereWork/M581/LogWitness.lean": {
+        ".olean": "5e3d770d1f40589eb0cf463e3eb6184e68aedd9c22c2b354875337ab76531c71",
+        ".sha256": "325449ac4a52e04cbc5bb8b8198ae18fd696b41fe7ed3ad6a1a8af3137acf6cd"
+      },
+      "formal/SphereWork/M581/MultiplierAlgebra.lean": {
+        ".olean": "187b4e86be14763bbca5519e190f80456bcee6ec5f4dbfbb420f80526e4dd55e",
+        ".sha256": "5ed5e0c5be6826d0df81a0e41792a13036f12d469368bc59aba7e668a94d239a"
+      },
+      "formal/SphereWork/M581/OrbitAlignment.lean": {
+        ".olean": "64b74b513ba468c297b87294ae0d1e1342103c0a698be3b8fe20eca49c23053c",
+        ".sha256": "1b3f4d7ec78d1ad8372e2862aba0c21a34f10dc9bc5bd1c6a0f37d918532297f"
+      },
+      "formal/SphereWork/M581/OrbitGeometry.lean": {
+        ".olean": "a9b0d11e200a813f47c5dcfefe3936b6cc478a9c592628e485c8177b7ef910e4",
+        ".sha256": "da206de287e8a5e594546b64ba4525fd9642a937d958d4f49b4a592db8f35558"
+      },
+      "formal/SphereWork/M581/PathCalculus.lean": {
+        ".olean": "2160e880dbef4bec41caa5b636db1becafd098f3d3c40ce64730eeaab9c22a28",
+        ".sha256": "25e3737755d3cb263c919daf84cdb9e39a13a4317017ad1c8773414640e729ba"
+      },
+      "formal/SphereWork/M581/PositiveWeights.lean": {
+        ".olean": "c886fc35103a9ed3b16565d649bc78389f5bacfd581ba86caf84fb36e3627a22",
+        ".sha256": "0a7dd2dccd8de1e2e016841b23689230848a9b34dd933658c0223010b736eab0"
+      },
+      "formal/SphereWork/M581/Quadratic.lean": {
+        ".olean": "af98d89caf34f4356cb5e682126ca3374bc10a3f1660cd3577af2396c5b2d091",
+        ".sha256": "d73889b413f74fe6cf68a0198c652f4e52f5c78db82278f3c86b59fa181eb93b"
+      },
+      "formal/SphereWork/M581/Stationarity.lean": {
+        ".olean": "7ee4967b406a030bbbb1619b6997226ffd2955d2b5d29f36cd23aa520980ea67",
+        ".sha256": "d6842102c3aa7beab34c4bc4915fd3484f80c220fae31ac88056d7b8417111b2"
+      }
+    }
+  },
+  "axiomAllowlist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "elapsedSeconds": 63.54,
+  "maxChildKiB": 3655124
+}

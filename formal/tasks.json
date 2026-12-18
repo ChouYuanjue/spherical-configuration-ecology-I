@@ -19733,6 +19733,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "求权重到驻点的微分并用外部能隙保持唯一全局最低分支。",
@@ -19785,7 +19786,7 @@
         "withNodes": "SphereTasks/Part5.lean#L43",
         "onSlice": "SphereTasks/Part1B.lean#L99"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM504 (hM501 : M501) (hM502 : M502) (hM126 : M126) (hM204 : M204) (hM203 : M203) (hM128 : M128) : M504",
       "numeric": null
     },
@@ -19919,6 +19920,7 @@
         "SphereTasks.Part5"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "从有限个相对闭集选持续最低的分支，给并列情形保留统一秩下界。",
@@ -19978,7 +19980,7 @@
         "FiniteRealizable": "SphereStatements.lean#L43",
         "HasType": "SphereStatements.lean#L87"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM506 (hM501 : M501) (hM502 : M502) (hM125 : M125) (hM129 : M129) (hM204 : M204) (hM203 : M203) (hM128 : M128) : M506",
       "numeric": null
     },
@@ -22935,6 +22937,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "用曲线中点的两原子导数比选择正权，在平方参数上证明严格极小。",
@@ -22986,7 +22989,7 @@
         "shape": "SphereSpace.lean#L53",
         "alongCurve": "SphereTasks/Part5.lean#L430"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM541 (hM519 : M519) (hM534 : M534) (hM535 : M535) (hM537 : M537) (hM538 : M538) (hM539 : M539) (hM540 : M540) : M541",
       "numeric": null
     },
@@ -26192,6 +26195,7 @@
         "SphereTasks.CubeDeficit"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "沿三个缺额方向构造正乘子对数的共同原像，核上曲率来自角度曲线。",
@@ -26235,7 +26239,7 @@
         "centeredPositive": "SphereTasks/Part5.lean#L867",
         "leftAtom": "SphereTasks/Part5.lean#L854"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM581 (hM125 : M125) (hM576 : M576) (hM577 : M577) (hM580 : M580) : M581",
       "numeric": null
     },
@@ -28398,6 +28402,7 @@
         "SphereTasks.Part6"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "沿实轴计算四阶响应多项式，解二元稳定方程，读出径向二阶导。",
@@ -28448,7 +28453,7 @@
         "reducedPent": "SphereTasks/Part6.lean#L114",
         "radialDer": "SphereTasks/Part6.lean#L122"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM613 (hM610 : M610) (hM612 : M612) : M613",
       "numeric": null,
       "referenceCheck": "python -X utf8 -B ../论文全文/cert/check.py seven"
@@ -37305,6 +37310,7 @@
         "SphereTasks.Part8C"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "用极射坐标和两种重复边位置规范化，再用独立组内差方程给十四个候选集维数上界。",
@@ -37348,7 +37354,7 @@
         "shape": "SphereSpace.lean#L53",
         "chartSeven": "SphereTasks/Part8C.lean#L193"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM866 (hM855 : M855) (hM857 : M857) (hM858 : M858) (hM860 : M860) (hM861 : M861) (hM863 : M863) (hM864 : M864) (hM865 : M865) : M866",
       "numeric": null
     },
