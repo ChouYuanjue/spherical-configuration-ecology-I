@@ -23292,6 +23292,7 @@
         "SphereTasks.Part5"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "以奇方向驻点式控制法向和补方向，证明固定原势在临界情形仍有半转。",
@@ -23339,7 +23340,7 @@
         "codeQ": "SphereTasks/Part5.lean#L198",
         "HasHalfTurn": "SphereStatements.lean#L173"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM545 (hM507 : M507) (hM534 : M534) (hM535 : M535) (hM537 : M537) : M545",
       "numeric": null
     },
@@ -25703,6 +25704,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "控制海伦式中阈值替换误差，以三次乘积的极值选出标准化平方坐标方向。",
@@ -25746,7 +25748,7 @@
         "cubeA": "SphereTasks/Part5.lean#L783",
         "cubeD": "SphereTasks/Part5.lean#L784"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM575 (hM353 : M353) (hM569 : M569) (hM573 : M573) (hM574 : M574) : M575",
       "numeric": null
     },
@@ -25859,6 +25861,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "在接触等式曲线上比较三阶尺度的能量差，得到六倍角余弦和严格正曲率。",
@@ -25908,7 +25911,7 @@
         "dot": "SphereStatements.lean#L33",
         "thresholdPot": "SphereTasks/Part5.lean#L716"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM577 (hM124 : M124) (hM351 : M351) (hM575 : M575) (hM576 : M576) : M577",
       "numeric": null
     },
@@ -25944,6 +25947,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 8.4"
       ],
@@ -25998,7 +26002,7 @@
         "AsZ": "SphereTasks/Part3.lean#L442",
         "shape": "SphereSpace.lean#L53"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM578 (hM351 : M351) (hM356 : M356) (hM569 : M569) (hM576 : M576) (hM577 : M577) : M578",
       "numeric": null
     },
@@ -26275,6 +26279,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "固定小指数后加入第二个指数，在中心化截面解除内积上限并保留点群。",
@@ -26317,7 +26322,7 @@
         "HasType": "SphereStatements.lean#L87",
         "D2d": "SphereStatements.lean#L84"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM582 (hM501 : M501) (hM507 : M507) (hM512 : M512) (hM578 : M578) (hM580 : M580) (hM581 : M581) (hM583 : M583) : M582",
       "numeric": null
     },
@@ -26429,6 +26434,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 8.5"
       ],
@@ -26483,7 +26489,7 @@
         "attainedRank": "SphereTasks/Part5.lean#L242",
         "D2d": "SphereStatements.lean#L84"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM584 (hM122 : M122) (hM124 : M124) (hM501 : M501) (hM514 : M514) (hM582 : M582) (hM583 : M583) : M584",
       "numeric": null
     },
@@ -29309,6 +29315,7 @@
         "SphereTasks.Part6"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "只在五条相邻边使用指数切线，恢复固定邻域的四次下界并接上全局能隙。",
@@ -29347,7 +29354,7 @@
         "tunedPent": "SphereTasks/Part6.lean#L232",
         "bipyramid": "SphereTasks/Common.lean#L71"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM624 (hM606 : M606) (hM610 : M610) (hM613 : M613) (hM621 : M621) : M624",
       "numeric": null
     },
@@ -36867,6 +36874,7 @@
         "SphereTasks.Part8C"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "利用补图秩界化至九或十条重复边，再分类二维应力矩阵束的支撑并计数。",
@@ -36905,7 +36913,7 @@
         "persistentAt": "SphereTasks/Part8C.lean#L71",
         "repeatedEdges": "SphereTasks/Part8C.lean#L102"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM860 (hM856 : M856) (hM857 : M857) (hM858 : M858) (hM859 : M859) (hM852 : M852) (hM855 : M855) : M860",
       "numeric": null
     },

@@ -1,0 +1,78 @@
+{
+  "started": "2026-12-18T10:25:05.821401+00:00",
+  "passed": true,
+  "incremental": false,
+  "interface": "f8ce42c86831b44abee0693f5d56cc02a50d804ab9849ea0c594b96677a5f699",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "sha256": {
+    "formal/SphereProofs/M575.lean": "dd7f5a9931214d41a5939295d9807a8c7010b75375477e2561b83ae89c848376",
+    "formal/SphereWork/M575/Change.lean": "3e7c73ffc9838defd6a028ca0dcdeea27b33079c178c63abb92f25736e371ca1",
+    "formal/SphereWork/M575/Covariance.lean": "df3ffcec3669fa31946d9c1ab1a9c3d038d0ecd3528e2da62d6e2146aad611e6",
+    "formal/SphereWork/M575/Frame.lean": "db265aca84167df5f4f558de33a1057045a82b2011fd30833c2ac9441d2c98a4",
+    "formal/SphereWork/M575/Group.lean": "e8bd10b3dc18039cdb7fe42f7c724b0afa396e0986578e3369afb8ad964ef7b7",
+    "formal/SphereWork/M575/Heron.lean": "993b12aafa12b63d1af6b05e02f877f144da46e03ca4413d311c2c5869759100",
+    "formal/SphereWork/M575/Limit.lean": "3ec02fc3c7259a7653e941fd4bba13d40056f448934feeb374df6d17a4ab5a23",
+    "formal/SphereWork/M575/Orient.lean": "4c5b2339ee7cc9caffa52585f3717e2b235ca281a01d08c9a13759f3a7b1e9ae",
+    "formal/SphereWork/M575/Projection.lean": "ed68ca1541fd2ffd2aab766f4fa3f57166f477ba31b0b77cb0caa86ea32a88fa",
+    "formal/SphereWork/M575/Third.lean": "90bbc9a390d4b82b8da1bf284c6384a0a06dbf7375218470a67b6f8545ca664d"
+  },
+  "base": "49a0b18657115d659975d253bac5a0cf8c05683c",
+  "candidate": "1ce8ec90f0f9c182a3541e3205fce77332664070",
+  "tasks": [
+    "M575"
+  ],
+  "parts": [],
+  "head": "f5852fb6595cee779011681c21917ce7e0508f36",
+  "archive": {
+    "name": "lean-modules-50275503743-1",
+    "modules": {
+      "formal/SphereProofs/M575.lean": {
+        ".olean": "a02a38b0c05b0ec6c1204da2b5088841fb1b788271186845051f3fe715cf8e0b",
+        ".sha256": "97952a85d2ecde4b01c9de8c6ecd50c14b5afdc30ca75e5226d1c76c64d3705c"
+      },
+      "formal/SphereWork/M575/Change.lean": {
+        ".olean": "3b6824a4e7cf5bdef41a37c271105febccb2129d086a20448cd99359eda14e29",
+        ".sha256": "a7f0876976cf82583714044732f3c53f54c5b561a5598ac4697a164350a170b8"
+      },
+      "formal/SphereWork/M575/Covariance.lean": {
+        ".olean": "88aa816b3edd66060cf2091a78ba69d01f9d30ac3d4cec9f99c88ed0fd0872f4",
+        ".sha256": "2fa031e56609e13a0bb8e9755695787943e54a39d8106a947dd9ead6a9aa6435"
+      },
+      "formal/SphereWork/M575/Frame.lean": {
+        ".olean": "ae91451493c9c49e5d707a71f4f1ccbb9fcef391321cfb4d6a3f85b5f1aad8a4",
+        ".sha256": "f65925a64447fea13753639ba1292a50552fe6a893772fcd99eaa946c1114151"
+      },
+      "formal/SphereWork/M575/Group.lean": {
+        ".olean": "6a017ec0cdb96e3797c5fd04c5f6432c9ba9eccac6956cda47c5457518c665c4",
+        ".sha256": "c95e6386ded1160020b356c6914944f70d7be2076d1740b0ec08711dd061cde3"
+      },
+      "formal/SphereWork/M575/Heron.lean": {
+        ".olean": "dca71ae0b4e6cc101431d7aa04aacbef0a7f22b201dd1fa19bc0008d6df9945b",
+        ".sha256": "0269ec6430653da7ab42fef48e3ec255885b603207320b31f698da02efdcfcdd"
+      },
+      "formal/SphereWork/M575/Limit.lean": {
+        ".olean": "25cb268bb0e00d10b22021c0688d3dc71380920b1144ea5acb37883ca59e7a08",
+        ".sha256": "24a67726ab35a02715568e62f8930cc506dc1aed4b700709f1270850727802c4"
+      },
+      "formal/SphereWork/M575/Orient.lean": {
+        ".olean": "0b70e71fd3f80751e468ed36e5325706bca12654f13e386502901bb170d1283a",
+        ".sha256": "0a3e3c33b55e860e6ce99d1692a183275615beb4c81bda55e0662a456dd49dfc"
+      },
+      "formal/SphereWork/M575/Projection.lean": {
+        ".olean": "4c2f3a13d823bdb13c42829a3b2dab2ec96b22b6f82cc0cbea6e8eca677c3846",
+        ".sha256": "d28735c47aa51fa4caf3b802c17f7319324e265d41d8660a52d04fa9d6a3c338"
+      },
+      "formal/SphereWork/M575/Third.lean": {
+        ".olean": "1ed7e92c2509215c7c4713d0480c202a23cbe160904b946bc03780423576abbc",
+        ".sha256": "fc5e6aea8cb9e5e5b21280f60208fba0ae1cf1a688fb52c5f8e30a1007e7549e"
+      }
+    }
+  },
+  "axiomAllowlist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "elapsedSeconds": 49.45,
+  "maxChildKiB": 3650748
+}

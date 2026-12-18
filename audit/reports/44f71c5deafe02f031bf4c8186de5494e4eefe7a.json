@@ -1,0 +1,53 @@
+{
+  "started": "2026-12-18T10:08:23.756907+00:00",
+  "passed": true,
+  "incremental": false,
+  "interface": "f8ce42c86831b44abee0693f5d56cc02a50d804ab9849ea0c594b96677a5f699",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "sha256": {
+    "formal/SphereProofs/M578.lean": "0215ca6b5aa4b6c2d97bc58a7b6b30c1ec9192024f379608cf94a0c857347870",
+    "formal/SphereWork/M578/Contact.lean": "02cca1859641e97f0c0a3564924c350e1c9146f0c9e4dc736fb2441bb6455ccc",
+    "formal/SphereWork/M578/Curve.lean": "674359b27858d9d1fdc085b3fdbe4a98687c308f38930df3831f6e814ecffa67",
+    "formal/SphereWork/M578/Direction.lean": "a3dad2d44b9d5e22f34ccf4153bfc7f442c040bf095f4a98624e42b6e328e3bc",
+    "formal/SphereWork/M578/Energy.lean": "785d5846aef18af33c372abb2f5c189a8a30b1cd7d2eb816a10ace9bfc3f5655"
+  },
+  "base": "49a0b18657115d659975d253bac5a0cf8c05683c",
+  "candidate": "44f71c5deafe02f031bf4c8186de5494e4eefe7a",
+  "tasks": [
+    "M578"
+  ],
+  "parts": [],
+  "head": "36933d3dcf02b625625b4670dfcf0b3a5de22280",
+  "archive": {
+    "name": "lean-modules-50272718423-1",
+    "modules": {
+      "formal/SphereProofs/M578.lean": {
+        ".olean": "c06e558cdeb5fdb33c89790f3b0db0fa4c23f3df1f09731dbaeee8c5d594fbe9",
+        ".sha256": "b002b5ad986cc6528e163e11bea7ea9e90a431ffe242cf0d9d2c0981b7b7256d"
+      },
+      "formal/SphereWork/M578/Contact.lean": {
+        ".olean": "c47f3744597f46a3905fde1d478dcdbb7d2c00499a99e876a41c34cddb1d8dbe",
+        ".sha256": "39ab2bae2303eca6cb7cca097d5d047df1db7a24aad98d9a5187fed69dd4986e"
+      },
+      "formal/SphereWork/M578/Curve.lean": {
+        ".olean": "ab3bf989088475d58077ff6fd5cdf8b9a5145b56c973ca089a5987c2993a1bc0",
+        ".sha256": "fc33c06222185c3506bcc145a10e90fe905b9bd3ad5571163286bdfcb9bbf01e"
+      },
+      "formal/SphereWork/M578/Direction.lean": {
+        ".olean": "d99fa724776ab7972ae61bc9ace31fb4b5a1814a620299600e1132d5a5b518c7",
+        ".sha256": "fdad1778e50039d547c5b814b99833b41526892aff209adca802184e6ba6da7e"
+      },
+      "formal/SphereWork/M578/Energy.lean": {
+        ".olean": "ab7de7c3ddd89536b8724a0b255746f0e528e3c00eaab9266f1b21d1d8d4cfbd",
+        ".sha256": "46e51932e51962fcb4516f7a37ed039c1fb6ef6ed1e4f0afc7fbb8e9840874ea"
+      }
+    }
+  },
+  "axiomAllowlist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "elapsedSeconds": 26.29,
+  "maxChildKiB": 3650064
+}
