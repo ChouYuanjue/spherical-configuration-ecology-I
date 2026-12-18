@@ -22,6 +22,8 @@ def put(rel, text, verify=False):
     path.parent.mkdir(parents=True,exist_ok=True)
     with path.open('w',encoding='utf8',newline='\n') as f: f.write(text)
 def parse():
+    # Add reviewed prerequisites without changing the shared Lean definitions.
+    added=json.loads(read(ROOT.parent/'audit/added-inputs.json'))
     db={}
     for file in SOURCES:
         t=read(file)
@@ -31,6 +33,8 @@ def parse():
         for m in matches:
             k,title,where,pred,kind,note=map(str.strip,m[1].split('|'))
             deps=[] if pred=='-' else pred.split(',')
+            # Preserve the order of every existing binder, including earlier additions.
+            deps=[x for x in added.get(k,[]) if x not in deps]+deps
             check(k==m[3] and k not in db and len(set(deps))==len(deps), 'ID or repeated input: '+k)
             check(kind in ('普通','大数值','组合'), 'Bad tag '+k)
             check(not re.search(r'\bM\d{3}\b',m[2][8:]),'Nested task ID '+k)

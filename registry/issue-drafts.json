@@ -37,7 +37,7 @@
   {
     "id": "M541",
     "title": "[M541] 两个原子在曲线内部选取手性半转构型",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M541.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n用曲线中点的两原子导数比选择正权，在平方参数上证明严格极小。\n\n在端点参数一半处调节两原子的权重，使曲线能量一阶导数恰为零。两导数以相同的一次因子消失，除去因子后分母趋于严格正的二次系数。证明权重收敛且最终为正，曲线归约在极限权重附近一致有效。以参数平方计，整个区间上的二阶导数严格为正，故所得内部点唯一且沿曲线非退化。\n\n直接输入为 M537、M538、M539、M540。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM541 (hM537 : M537) (hM538 : M538) (hM539 : M539) (hM540 : M540) : M541\n```\n\n请交付 `formal/SphereProofs/M541.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M541`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
+    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M541.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n用曲线中点的两原子导数比选择正权，在平方参数上证明严格极小。\n\n在端点参数一半处调节两原子的权重，使曲线能量一阶导数恰为零。两导数以相同的一次因子消失，除去因子后分母趋于严格正的二次系数。证明权重收敛且最终为正，曲线归约在极限权重附近一致有效。以参数平方计，整个区间上的二阶导数严格为正，故所得内部点唯一且沿曲线非退化。\n\n直接输入为 M519、M534、M535、M537、M538、M539、M540。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM541 (hM519 : M519) (hM534 : M534) (hM535 : M535) (hM537 : M537) (hM538 : M538) (hM539 : M539) (hM540 : M540) : M541\n```\n\n请交付 `formal/SphereProofs/M541.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M541`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
     "id": "M542",

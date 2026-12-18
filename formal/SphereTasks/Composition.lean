@@ -343,7 +343,7 @@ abbrev GoalM537 : Prop := M519 → M534 → M535 → M537
 abbrev GoalM538 : Prop := M537 → M538
 abbrev GoalM539 : Prop := M535 → M536 → M537 → M538 → M539
 abbrev GoalM540 : Prop := M536 → M538 → M540
-abbrev GoalM541 : Prop := M537 → M538 → M539 → M540 → M541
+abbrev GoalM541 : Prop := M519 → M534 → M535 → M537 → M538 → M539 → M540 → M541
 abbrev GoalM542 : Prop := M534 → M535 → M539 → M541 → M542
 abbrev GoalM543 : Prop := M501 → M507 → M509 → M512 → M534 → M538 → M539 → M542 → M543
 abbrev GoalM544 : Prop := M501 → M507 → M509 → M512 → M534 → M538 → M541 → M542 → M544
@@ -1232,7 +1232,7 @@ theorem buildM539 (p : Core) : M539 :=
 theorem buildM540 (p : Core) : M540 :=
   p.m540 (buildM536 p) (buildM538 p)
 theorem buildM541 (p : Core) : M541 :=
-  p.m541 (buildM537 p) (buildM538 p) (buildM539 p) (buildM540 p)
+  p.m541 (buildM519 p) (buildM534 p) (buildM535 p) (buildM537 p) (buildM538 p) (buildM539 p) (buildM540 p)
 theorem buildM542 (p : Core) : M542 :=
   p.m542 (buildM534 p) (buildM535 p) (buildM539 p) (buildM541 p)
 theorem buildM543 (p : Core) : M543 :=
