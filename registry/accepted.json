@@ -2590,6 +2590,15 @@
     "digest": "3154e4f125fd75cb3dfbef0cbf8ced5176065aa1cea3c96ee5c850da5b99e650",
     "author": "ChouYuanjue"
   },
+  "M564": {
+    "scope": "merged",
+    "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/853",
+    "reviewer": "Phat-137",
+    "commit": "8c83102c38deb79253b3a9fe4949f71f35b5ff0f",
+    "evidence": "audit/reports/8c83102c38deb79253b3a9fe4949f71f35b5ff0f.json",
+    "digest": "72d26759164239c1dcd368500f99afffa8da64ea743123e292d821e486962a93",
+    "author": "inertia42"
+  },
   "M565": {
     "scope": "merged",
     "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/645",
@@ -2945,6 +2954,24 @@
     "evidence": "audit/reports/b1f37db1382468974cf73b1322df7b16fd9c5b09.json",
     "digest": "d67b2b2600d66de1a9477c9fd9e68ffb32f40a59952e7fe1b4f883e5cf808466",
     "author": "ChouYuanjue"
+  },
+  "M622": {
+    "scope": "merged",
+    "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/852",
+    "reviewer": "Phat-137",
+    "commit": "e45b3ce495b4fa8dbfbfd125cedf346ae02510e0",
+    "evidence": "audit/reports/e45b3ce495b4fa8dbfbfd125cedf346ae02510e0.json",
+    "digest": "ebc37a720a2d93778ecee20dc0404d9f4709ac515f1e00a5b83f84f9946d2504",
+    "author": "inertia42"
+  },
+  "M623": {
+    "scope": "merged",
+    "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/855",
+    "reviewer": "Phat-137",
+    "commit": "57c6915ac23c23aeb8bf7ceb20011a9a31fed144",
+    "evidence": "audit/reports/57c6915ac23c23aeb8bf7ceb20011a9a31fed144.json",
+    "digest": "d887e71f54859ca1ddaad534f488495aa8253dcd05262307d1df12a5a9ea6bde",
+    "author": "inertia42"
   },
   "M624": {
     "scope": "merged",
@@ -3380,6 +3407,15 @@
     "digest": "da6d7f6a4356eb975ff7971fb3f4098d08cf0aa3986a6e83acfe12135420daf8",
     "author": "ChouYuanjue"
   },
+  "M815": {
+    "scope": "merged",
+    "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/857",
+    "reviewer": "Phat-137",
+    "commit": "8bbb7626591713f7e16c1f523afd5a254b922615",
+    "evidence": "audit/reports/8bbb7626591713f7e16c1f523afd5a254b922615.json",
+    "digest": "f5895f433495206d75b7feca57fe23065963cbd055344e828703f9b8feed7814",
+    "author": "Fytc"
+  },
   "M816": {
     "scope": "merged",
     "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/804",
@@ -3397,6 +3433,15 @@
     "evidence": "audit/reports/6b39da393adc0acf1d4742fe67b24560c604d904.json",
     "digest": "c4262243ccfcde9fcac522d52757a5d8ae258a395d7ef393c91876e9a3a64ff4",
     "author": "qq290637843"
+  },
+  "M818": {
+    "scope": "merged",
+    "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/854",
+    "reviewer": "Phat-137",
+    "commit": "8204abda09940ee847f4a276fc965f33029fc4f7",
+    "evidence": "audit/reports/8204abda09940ee847f4a276fc965f33029fc4f7.json",
+    "digest": "8ac9224b65cbee57306021daf0a116f9e109263a04a1dd94967a1140d0c66a3b",
+    "author": "Fytc"
   },
   "M819": {
     "scope": "merged",
@@ -3569,6 +3614,15 @@
     "digest": "b2254d74a4d343c33c7b0823de9b864193f9fc7b369a66deb1d9a12f5e53d12e",
     "author": "ChouYuanjue"
   },
+  "M858": {
+    "scope": "merged",
+    "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/856",
+    "reviewer": "Phat-137",
+    "commit": "1f46008de5d5efa62010d81ee53f01d99a2496f6",
+    "evidence": "audit/reports/1f46008de5d5efa62010d81ee53f01d99a2496f6.json",
+    "digest": "c1310c501cc1cc6a7f9d4da2d091c5eef4e130037d9569064de03177916ddce2",
+    "author": "Fytc"
+  },
   "M859": {
     "scope": "merged",
     "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/728",
@@ -3613,6 +3667,15 @@
     "evidence": "audit/reports/cd9d556fc9bf6ca1606bc1b58433e478e5882ceb.json",
     "digest": "267bcb0412a87ecc79fb02045adeb2e73f23296b31ece8faba9c63b675004d24",
     "author": "qq290637843"
+  },
+  "M864": {
+    "scope": "merged",
+    "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/851",
+    "reviewer": "Phat-137",
+    "commit": "ea82a4b6b87ff87655b50b1f25c16717dcc89a43",
+    "evidence": "audit/reports/ea82a4b6b87ff87655b50b1f25c16717dcc89a43.json",
+    "digest": "0257c8d7b744d1d4a04a2bb68e088c68a2704085bb9750fe403ff1d9b17e11d9",
+    "author": "Fytc"
   },
   "M865": {
     "scope": "merged",

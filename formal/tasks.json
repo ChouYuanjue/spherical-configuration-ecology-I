@@ -24865,6 +24865,7 @@
         "SphereTasks.Part5"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "定理 8.2"
       ],
@@ -24908,7 +24909,7 @@
         "HasType": "SphereStatements.lean#L87",
         "D4d": "SphereStatements.lean#L82"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM564 (hM332 : M332) (hM422 : M422) (hM204 : M204) (hM501 : M501) (hM514 : M514) (hM561 : M561) (hM562 : M562) (hM563 : M563) (hM201 : M201) : M564",
       "numeric": null
     },
@@ -29154,6 +29155,7 @@
         "SphereTasks.Part6"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "在缩放坐标消去稳定量，提取十阶相位及参数导数，控制环边二阶误差。",
@@ -29205,7 +29207,7 @@
         "pentRingIndex": "SphereTasks/Part6.lean#L179",
         "ringSecond": "SphereTasks/Part6.lean#L182"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM622 (hM610 : M610) (hM612 : M612) (hM614 : M614) (hM615 : M615) (hM621 : M621) : M622",
       "numeric": null
     },
@@ -29240,6 +29242,7 @@
         "SphereTasks.Part6"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "由相位系数过零和二十阶谐波增长，验证两个独立不变量中的二阶型正定。",
@@ -29282,7 +29285,7 @@
         "tunedPent": "SphereTasks/Part6.lean#L232",
         "pentOmega": "SphereTasks/Part6.lean#L243"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM623 (hM610 : M610) (hM621 : M621) (hM615 : M615) (hM622 : M622) (hM613 : M613) (hM612 : M612) : M623",
       "numeric": null
     },
@@ -34913,6 +34916,7 @@
         "SphereTasks.Part8AB"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "将设计弧上的严格比较传至两种有限矩罚项，借局部唯一性证明第二镜面保持。",
@@ -34963,7 +34967,7 @@
         "HasType": "SphereStatements.lean#L87",
         "C2v": "SphereStatements.lean#L74"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM815 (hM320 : M320) (hM811 : M811) (hM814 : M814) (hM513 : M513) (hM514 : M514) (hM110 : M110) (hM201 : M201) (hM202 : M202) : M815",
       "numeric": null
     },
@@ -35144,6 +35148,7 @@
         "SphereTasks.Part8AB"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "在正方反棱柱的半转奇子空间上分解二次型，逐项验证所需的正性。",
@@ -35194,7 +35199,7 @@
         "Rotational": "SphereTasks/Common.lean#L39",
         "secondVar": "SphereTasks/Common.lean#L45"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM818 (hM125 : M125) (hM446 : M446) (hM201 : M201) (hM202 : M202) : M818",
       "numeric": null,
       "referenceCheck": "python -X utf8 -B ../论文全文/cert/check.py design"
@@ -36721,6 +36726,7 @@
         "SphereTasks.Part8C"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "按割点分解应力并相对旋转两侧，由跨边导数为零排除断开和只共享一个顶点。",
@@ -36768,7 +36774,7 @@
         "repeatedEdges": "SphereTasks/Part8C.lean#L102",
         "noCutVertex": "SphereTasks/Part8C.lean#L125"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM858 (hM852 : M852) (hM854 : M854) (hM855 : M855) (hM856 : M856) : M858",
       "numeric": null
     },
@@ -37171,6 +37177,7 @@
         "SphereTasks.Part8C"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "在三维压缩下按特征值重数估计列秩，并沿秩三曲面求导强化外积满秩情形。",
@@ -37206,7 +37213,7 @@
         "tangentRank7": "SphereTasks/Part8C.lean#L105",
         "outerRank": "SphereTasks/Part8C.lean#L92"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM864 (hM862 : M862) (hM863 : M863) (hM855 : M855) (hM854 : M854) : M864",
       "numeric": null
     },
