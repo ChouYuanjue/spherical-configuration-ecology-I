@@ -11555,6 +11555,7 @@
         "SphereTasks.Part3"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "列出六类图的根盒并按行矩收紧，证明唯一性邻域覆盖。",
@@ -11603,7 +11604,7 @@
         "qRef": "SphereTasks/Part3.lean#L192",
         "nearRef": "SphereTasks/Part3.lean#L222"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM324 (hM321 : M321) (hM302 : M302) (hM320 : M320) : M324",
       "numeric": {
         "group": "seven",
@@ -23634,6 +23635,7 @@
         "SphereTasks.Part5"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "从缩放约束和四次极限的严格极小者恢复真实正乘子与有限罚项分支。",
@@ -23692,7 +23694,7 @@
         "phaseType": "SphereTasks/Part5.lean#L578",
         "phasePoint": "SphereTasks/Part5.lean#L556"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM549 (hM507 : M507) (hM509 : M509) (hM512 : M512) (hM519 : M519) (hM534 : M534) (hM535 : M535) (hM536 : M536) (hM537 : M537) (hM546 : M546) (hM547 : M547) (hM548 : M548) : M549",
       "numeric": null
     },
@@ -29395,6 +29397,7 @@
         "SphereTasks.Part6"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "反解两个扰动参数把驻点移入可行域内部，用余弦相位差分离二十一条边。",
@@ -29436,7 +29439,7 @@
         "Nondegenerate": "SphereTasks/Common.lean#L51",
         "InnerValues": "SphereStatements.lean#L188"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM625 (hM611 : M611) (hM615 : M615) (hM621 : M621) (hM622 : M622) (hM623 : M623) (hM624 : M624) (hM610 : M610) (hM612 : M612) (hM613 : M613) : M625",
       "numeric": null
     },
