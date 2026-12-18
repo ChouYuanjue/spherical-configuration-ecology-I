@@ -45,16 +45,6 @@
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M542.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n由偶空间的两个或三个正乘子恢复全部活跃边，并检验核方向曲率。\n\n先在偶空间内对两条饱和约束解线性方程，逆矩阵的正对角及非负非对角给出严格正乘子。右端点多一条等式，沿曲线求导来决定第三乘子，再用交换对称补全。将乘子均分给半转互换的两条边，恢复奇方向驻点式。十二边核为曲线切线，十四边核在旋转商为零，反棱柱另用正曲率。\n\n直接输入为 M534、M535、M539、M541。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM542 (hM534 : M534) (hM535 : M535) (hM539 : M539) (hM541 : M541) : M542\n```\n\n请交付 `formal/SphereProofs/M542.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M542`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
-    "id": "M543",
-    "title": "[M543] 八点单指数的有限罚项延拓",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M543.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n对八点三个非临界区间分别应用罚项判据，保留唯一最低类和群类型。\n\n根据活跃接触矩阵的秩选用满行或满列秩的相容性结论。先固定正原指数及罚项常数，再固定小放宽量，最后增加罚项指数。以全局紧性、局部唯一性和稳定子保持把三种不同约束极小者延拓为唯一非退化的全局最低全等类。排除两个临界等号，不把平方高度或约束等式原封不动带到有限参数。\n\n直接输入为 M501、M507、M509、M512、M534、M538、M539、M542。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM543 (hM501 : M501) (hM507 : M507) (hM509 : M509) (hM512 : M512) (hM534 : M534) (hM538 : M538) (hM539 : M539) (hM542 : M542) : M543\n```\n\n请交付 `formal/SphereProofs/M543.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M543`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M544",
-    "title": "[M544] 八点三指数手性半转的全局实现",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M544.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n将曲线内部最低点延拓到三指数势，得到完整群恰为手性半转的实例。\n\n将曲线内部唯一最低点代入全空间接触微分。十二条活跃边满行秩，商下仅余一个曲线方向，曲率由调权后的严格凸性给出。固定放宽量和相应正权重后再取充分大有限罚项指数。证明得到的势恰可由三项正指数和常数写出，且完整点群只含主轴半转，尚不由三原子本身断言七维开集。\n\n直接输入为 M501、M507、M509、M512、M534、M538、M541、M542。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM544 (hM501 : M501) (hM507 : M507) (hM509 : M509) (hM512 : M512) (hM534 : M534) (hM538 : M538) (hM541 : M541) (hM542 : M542) : M544\n```\n\n请交付 `formal/SphereProofs/M544.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M544`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
     "id": "M545",
     "title": "[M545] 退化二阶系数下仍保留半转",
     "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M545.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n以奇方向驻点式控制法向和补方向，证明固定原势在临界情形仍有半转。\n\n当二阶系数退化而端点选择不能使用时，只要求保留半转。把驻点方程投向严格可行的基准点，先控制步距一边的罚项力总量，再由法向方程控制步距二边的各自权重。沿构型与半转像的连线，用奇方向正曲率及指数单调性吸收误差，迫使反对称分量为零。阈值随固定原势与放宽量变化。\n\n直接输入为 M507、M534、M535、M537。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM545 (hM507 : M507) (hM534 : M534) (hM535 : M535) (hM537 : M537) : M545\n```\n\n请交付 `formal/SphereProofs/M545.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M545`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
@@ -78,11 +68,6 @@
     "id": "M573",
     "title": "[M573] 立方体附近变形的两个尺度",
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M573.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n通过组内最大值控制非固定偏移，重新选择分层轴排除超出平方根的尺度。\n\n通过极分解选择靠近立方体的中心化截面代表。按奇偶组取带符号坐标平均并归一化，作为固定构型的投影。由组内差控制非固定偏移。若两组平方坐标之差大于平方根尺度，归一化后只可能有一分量为零，其余相反。这对应两层反向转动，重新套用层内吸收估计产生矛盾。结论对所有极小者一致。\n\n直接输入为 M570、M571、M572。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM573 (hM570 : M570) (hM571 : M571) (hM572 : M572) : M573\n```\n\n请交付 `formal/SphereProofs/M573.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M573`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M574",
-    "title": "[M574] 二阶比较消去非固定方向",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M574.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n将构型投到零和四点组上比较二阶矩，再由退化三角形等号消去一阶横向量。\n\n在有界的缩放坐标中取收敛子列。把构型投到奇偶两组各自中心化的固定子空间，内积上界仅多出非固定偏移的二次量。由四点组的矩下界及原能量上界，缩放后的三项平方和必须等于六，非对角框架变化消失。利用退化三角形的等号确定至少两组缺额为高阶量，再用联合秩令非固定偏移小于一阶。\n\n直接输入为 M356、M569、M572、M573。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM574 (hM356 : M356) (hM569 : M569) (hM572 : M572) (hM573 : M573) : M574\n```\n\n请交付 `formal/SphereProofs/M574.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M574`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
     "id": "M575",
@@ -153,11 +138,6 @@
     "id": "M617",
     "title": "[M617] 半转支的全局唯一性及完整群",
     "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M617.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n固定半径取角变量边界，再解唯一径向正根，由十个同轨角恢复完整半转群。\n\n对指数一的正扰动，十阶系数正迫使角向最低落在负端点，严格径向凸性给出趋向零的唯一正半径。核验径向和角向二阶项，再用稳定块的 Schur 补恢复完整切片上的正定性。由全局能隙排除其他最低者，用十个角同轨及稳定子作用确定完整群和轨道分拆，不应只给出半转子群的存在性。\n\n直接输入为 M606、M611、M612、M613、M614、M616。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM617 (hM606 : M606) (hM611 : M611) (hM612 : M612) (hM613 : M613) (hM614 : M614) (hM616 : M616) : M617\n```\n\n请交付 `formal/SphereProofs/M617.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M617`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M618",
-    "title": "[M618] 半转支的十二种内积与五个独立方向",
-    "body": "**主线 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M618.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n按跨极边的一阶项和赤道边的二阶项数出十二组，得到五个独立权重方向。\n\n把十条极点至赤道边按一阶分裂分成五个双边组，两组赤道内积各在二阶分成三组，另加单独一条极边。严格首项差排除足够小参数下的偶然等距。核对十二个内积组恰好是三个固定边和九个二边轨道，在轴固定的局部坐标中得到五个独立的权重微分方向，最后用全等不变性传递。\n\n直接输入为 M615、M617、M503、M606、M612、M610。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM618 (hM615 : M615) (hM617 : M617) (hM503 : M503) (hM606 : M606) (hM612 : M612) (hM610 : M610) : M618\n```\n\n请交付 `formal/SphereProofs/M618.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M618`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
     "id": "M622",
@@ -258,11 +238,6 @@
     "id": "M818",
     "title": "[M818] 正方反棱柱半转奇方向的曲率",
     "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M818.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n在正方反棱柱的半转奇子空间上分解二次型，逐项验证所需的正性。\n\n按八个方位重排共同定义中的两层标号，计算大圆二阶型的奇 Fourier 块。使用族内驻点等式消去一次力项，将旋转方向剔除。小次数可参考原文的有限有理区间计算，大次数用统一矩阵下界。当前命题只要求半转奇速度上的严格正定，不要求所有偶方向正定。\n\n直接输入为 M125、M446、M201、M202。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM818 (hM125 : M125) (hM446 : M446) (hM201 : M201) (hM202 : M202) : M818\n```\n\n请交付 `formal/SphereProofs/M818.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M818`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
-  },
-  {
-    "id": "M819",
-    "title": "[M819] 正方反棱柱邻域的驻点保留主轴半转",
-    "body": "**全文补充 · 普通**　[任务卡](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/formal/任务卡/M819.md) · [贡献指南](https://github.com/Phat-137/spherical-configuration-ecology-I/blob/main/CONTRIBUTING.md)\n\n用奇变量方程的局部唯一性完成定理 B.2，核对保留的是原主轴的半转置换。\n\n对半转等变截面上的奇变量方程使用隐函数定理。偶参数变化时奇变量为零恒给一解，局部唯一性强制保留半转。按固定标号置换刻画原主轴，不只要求某一未知半转。另用极限镜面的固定点数排除四个二点轨道。势的二阶邻域仅需控制实际内积所在紧区间。\n\n直接输入为 M818、M130、M446、M201。可独立证明，无须等待上游交付。\n\n```lean\ntheorem verifiedM819 (hM818 : M818) (hM130 : M130) (hM446 : M446) (hM201 : M201) : M819\n```\n\n请交付 `formal/SphereProofs/M819.lean`，在仓库根目录运行 `python -X utf8 -B scripts/check_submission.py --ids M819`。\n\n请核对留言和未合并 PR，回复认领范围、分区边界、模型精确版本、思考强度及协作者。人工完成可注明人工。仅交分区时请用 Refs 引用本 Issue。"
   },
   {
     "id": "M858",

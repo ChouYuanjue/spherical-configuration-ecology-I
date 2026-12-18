@@ -23086,6 +23086,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 8.1"
       ],
@@ -23144,7 +23145,7 @@
         "C2v": "SphereStatements.lean#L74",
         "D4d": "SphereStatements.lean#L82"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM543 (hM501 : M501) (hM507 : M507) (hM509 : M509) (hM512 : M512) (hM534 : M534) (hM538 : M538) (hM539 : M539) (hM542 : M542) : M543",
       "numeric": null
     },
@@ -23181,6 +23182,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [
         "定理 8.1"
       ],
@@ -23234,7 +23236,7 @@
         "HasType": "SphereStatements.lean#L87",
         "C2": "SphereStatements.lean#L73"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM544 (hM501 : M501) (hM507 : M507) (hM509 : M509) (hM512 : M512) (hM534 : M534) (hM538 : M538) (hM541 : M541) (hM542 : M542) : M544",
       "numeric": null
     },
@@ -25588,6 +25590,7 @@
         "SphereTasks.Part5"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "将构型投到零和四点组上比较二阶矩，再由退化三角形等号消去一阶横向量。",
@@ -25630,7 +25633,7 @@
         "parityProjection": "SphereTasks/Part5.lean#L785",
         "cubeA": "SphereTasks/Part5.lean#L783"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM574 (hM356 : M356) (hM569 : M569) (hM572 : M572) (hM573 : M573) : M574",
       "numeric": null
     },
@@ -28775,6 +28778,7 @@
         "SphereTasks.Part6"
       ],
       "main": true,
+      "accepted": true,
       "paperNames": [],
       "notes": [],
       "sourceStep": "按跨极边的一阶项和赤道边的二阶项数出十二组，得到五个独立权重方向。",
@@ -28824,7 +28828,7 @@
         "InnerValues": "SphereStatements.lean#L188",
         "EdgeRank": "SphereTasks/Common.lean#L56"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM618 (hM615 : M615) (hM617 : M617) (hM503 : M503) (hM606 : M606) (hM612 : M612) (hM610 : M610) : M618",
       "numeric": null
     },
@@ -35169,6 +35173,7 @@
         "SphereTasks.Part8AB"
       ],
       "main": false,
+      "accepted": true,
       "paperNames": [
         "定理 B.2"
       ],
@@ -35225,7 +35230,7 @@
         "HasType": "SphereStatements.lean#L87",
         "C2v": "SphereStatements.lean#L74"
       },
-      "recognition": "待交付",
+      "recognition": "已验收",
       "signature": "theorem verifiedM819 (hM818 : M818) (hM130 : M130) (hM446 : M446) (hM201 : M201) : M819",
       "numeric": null
     },

@@ -8688,7 +8688,7 @@
       "kind": "普通",
       "coding": false,
       "external": false,
-      "state": "可认领",
+      "state": "已验收",
       "issue": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/215",
       "claim": {},
       "inputs": [
@@ -8706,8 +8706,17 @@
         "M553",
         "M554"
       ],
-      "review": {},
-      "card": "formal/任务卡/M543.md"
+      "review": {
+        "scope": "merged",
+        "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/831",
+        "reviewer": "Phat-137",
+        "commit": "d86f66f1279e80945cb7a6b88b67bc83d097c2f9",
+        "evidence": "audit/reports/d86f66f1279e80945cb7a6b88b67bc83d097c2f9.json",
+        "digest": "9d0d55497f8d76fb677a540c1c782a54f4b341d72314db7034819f00bbc83cf7",
+        "author": "Fenyutanchan"
+      },
+      "card": "formal/任务卡/M543.md",
+      "lines": 4562
     },
     {
       "id": "M544",
@@ -8717,7 +8726,7 @@
       "kind": "普通",
       "coding": false,
       "external": false,
-      "state": "可认领",
+      "state": "已验收",
       "issue": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/216",
       "claim": {},
       "inputs": [
@@ -8733,8 +8742,17 @@
       "users": [
         "M555"
       ],
-      "review": {},
-      "card": "formal/任务卡/M544.md"
+      "review": {
+        "scope": "merged",
+        "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/832",
+        "reviewer": "Phat-137",
+        "commit": "878ba48d62bcf065274a8d81e48b5e596b3839d2",
+        "evidence": "audit/reports/878ba48d62bcf065274a8d81e48b5e596b3839d2.json",
+        "digest": "1c24ef313ad0556541af52d0a44572b66c12475c92b60e3f1f8980af4bb76b4d",
+        "author": "Fenyutanchan"
+      },
+      "card": "formal/任务卡/M544.md",
+      "lines": 4282
     },
     {
       "id": "M545",
@@ -9611,7 +9629,7 @@
       "kind": "普通",
       "coding": false,
       "external": false,
-      "state": "可认领",
+      "state": "已验收",
       "issue": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/230",
       "claim": {},
       "inputs": [
@@ -9623,8 +9641,17 @@
       "users": [
         "M575"
       ],
-      "review": {},
-      "card": "formal/任务卡/M574.md"
+      "review": {
+        "scope": "merged",
+        "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/835",
+        "reviewer": "Phat-137",
+        "commit": "44460a10479030d1fbe79f4b5794b614cb96e69c",
+        "evidence": "audit/reports/44460a10479030d1fbe79f4b5794b614cb96e69c.json",
+        "digest": "7e3f85d454baebdbfb188d5d0e04c62b8fddc9cdea012e27db7e6070d5d9b2b2",
+        "author": "rofmulc18k"
+      },
+      "card": "formal/任务卡/M574.md",
+      "lines": 9249
     },
     {
       "id": "M575",
@@ -10676,7 +10703,7 @@
       "kind": "普通",
       "coding": false,
       "external": false,
-      "state": "可认领",
+      "state": "已验收",
       "issue": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/255",
       "claim": {},
       "inputs": [
@@ -10690,8 +10717,17 @@
       "users": [
         "M619"
       ],
-      "review": {},
-      "card": "formal/任务卡/M618.md"
+      "review": {
+        "scope": "merged",
+        "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/834",
+        "reviewer": "Phat-137",
+        "commit": "46a61f4e549f27edfe8c505b8f702f85b62d1920",
+        "evidence": "audit/reports/46a61f4e549f27edfe8c505b8f702f85b62d1920.json",
+        "digest": "1c51e021ad41129b18b552c6814a9c367d123be97240636de5db5829ae44aa85",
+        "author": "inertia42"
+      },
+      "card": "formal/任务卡/M618.md",
+      "lines": 3164
     },
     {
       "id": "M619",
@@ -12750,7 +12786,7 @@
       "kind": "普通",
       "coding": false,
       "external": false,
-      "state": "可认领",
+      "state": "已验收",
       "issue": "https://github.com/Phat-137/spherical-configuration-ecology-I/issues/400",
       "claim": {},
       "inputs": [
@@ -12760,8 +12796,17 @@
         "M201"
       ],
       "users": [],
-      "review": {},
-      "card": "formal/任务卡/M819.md"
+      "review": {
+        "scope": "merged",
+        "pr": "https://github.com/Phat-137/spherical-configuration-ecology-I/pull/830",
+        "reviewer": "Phat-137",
+        "commit": "9dfc13134373f21780f6395f1e115d4ad9f43019",
+        "evidence": "audit/reports/9dfc13134373f21780f6395f1e115d4ad9f43019.json",
+        "digest": "97352a32ab801c77c0bbcd7586277afa57cfbadfb13bf2c43cccdac304d6ce09",
+        "author": "Fytc"
+      },
+      "card": "formal/任务卡/M819.md",
+      "lines": 4893
     },
     {
       "id": "M820",

@@ -1,0 +1,148 @@
+{
+  "started": "2026-12-18T08:11:13.767973+00:00",
+  "passed": true,
+  "incremental": false,
+  "interface": "f8ce42c86831b44abee0693f5d56cc02a50d804ab9849ea0c594b96677a5f699",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "sha256": {
+    "formal/SphereProofs/M543.lean": "9d0d55497f8d76fb677a540c1c782a54f4b341d72314db7034819f00bbc83cf7",
+    "formal/SphereWork/M543/Anti.lean": "65a8f713f62b3ad0f9d0a051ff42045fd54a7f4849991aeafd4b8ebe4c90f967",
+    "formal/SphereWork/M543/Bases.lean": "c38ccda43e820c26491dd0d016a11652cc9c8d47abf8767d7be2911940c81e7d",
+    "formal/SphereWork/M543/Cases.lean": "b1d72f9c642667805ebdf2adea96e7be665c9c167c2e056c1c565da0cf123c3e",
+    "formal/SphereWork/M543/Contacts.lean": "8dd4d10883698754bab29e62fffd73e3b780844aaa65a32c3e7bf5a2747331f7",
+    "formal/SphereWork/M543/Curve.lean": "32425d12acdb48097ac9ca8696b6098c457ac37ae612937110c31c5f72e84d76",
+    "formal/SphereWork/M543/Deriv.lean": "dea156224b221a7fecaca14fd03a4ffc39bab0b87e779a92f7aa199c58098f0a",
+    "formal/SphereWork/M543/Facts.lean": "40cca7f085e60854de68f825715c18364f0cdfd1731764e25b27655a7d8fb793",
+    "formal/SphereWork/M543/Final.lean": "b004da826f90bd3ddf0cfb4f39158fc48b64f20d0c1adc65901052231944a412",
+    "formal/SphereWork/M543/Generic.lean": "e9d4df74650a301298e4a122a03ee38a9cd488395c8b3391b17d824299c345b4",
+    "formal/SphereWork/M543/Global.lean": "238a2ac659f4709a4fcf0076710c5fcd46d866add6e4a99dacdfcccb669b738a",
+    "formal/SphereWork/M543/Multiplier.lean": "38223e9dc2524261c82b9e70d73182846229ee85d1f883ddc265577a86e61c55",
+    "formal/SphereWork/M543/Near.lean": "f7c9a895d163e955ea1673d432ad07e59523f180ed1d8695620f0f3fd8d7e9ba",
+    "formal/SphereWork/M543/Nondeg.lean": "98762f8f323e04fea895df8a04236d30027fb8245a34beca7a4c9d836f155082",
+    "formal/SphereWork/M543/Penalty.lean": "63ff469ee0389dc586b21d3d6a06dde9326ee3066b610943e57353b8e07bba72",
+    "formal/SphereWork/M543/PenaltyOK.lean": "982fe302293f231f88e07badb0f0021102cd8e621631dbd54d654bb78227f062",
+    "formal/SphereWork/M543/Rank.lean": "a752d668cda6bc7c0565e7cee74a36d30f858cee827822d7839328418cff6e86",
+    "formal/SphereWork/M543/RankM534.lean": "c88dc7ca0fcd2e53262820bbf233e25af11a07e346f8b0363e1cbbf0386ddb22",
+    "formal/SphereWork/M543/Ring.lean": "2b465e6a00d6c2262982797c0f3a4b3e11753f3d01113529f4b1411dd9db1b60",
+    "formal/SphereWork/M543/RingGood.lean": "c1ea0b4ea4043a79edad3b359248bcfcd9b8d0e085101fdf3e69e333e03c6bf0",
+    "formal/SphereWork/M543/Slice.lean": "cf6b5301f6b0e50a202950c16ccce857f2bca64b619aa391b264eff4871c8d11",
+    "formal/SphereWork/M543/Smooth.lean": "1732b6e5aceef8f6bbac13f69f0b48693fffd0221c68e499569da98510170e8f",
+    "formal/SphereWork/M543/Sym.lean": "490bcdfecab7201e673186a166796b45de83853bc4aa106f3ea5910ca697b2f4",
+    "formal/SphereWork/M543/Trans.lean": "2a8533b2d5f34ec836a91fc7e55258a741e8c463cc8ef54d8e86d2bd65366d12"
+  },
+  "base": "153f82e21820a962d031f0a10b03593914427b90",
+  "candidate": "d86f66f1279e80945cb7a6b88b67bc83d097c2f9",
+  "tasks": [
+    "M543"
+  ],
+  "parts": [],
+  "head": "ebf00608d0db1d65f8e16d9ac4f9f5de7b9fdd97",
+  "archive": {
+    "name": "lean-modules-50254260425-1",
+    "modules": {
+      "formal/SphereProofs/M543.lean": {
+        ".olean": "b4b7277fe158f0ff56566af84967fcc8f87c417024539d8727ad33964df0333a",
+        ".sha256": "f6811d99613054d6bde124cfed5a99bb20effe9a443f4dabdb8c3d3d577865c2"
+      },
+      "formal/SphereWork/M543/Anti.lean": {
+        ".olean": "677062f98fc3b471ccccf950c3659e09ca52d2030c288ae7fdda28af93826b56",
+        ".sha256": "3593ef667568c2c326599bb1422f10b6792736901c794634fda28688e7e2ecc2"
+      },
+      "formal/SphereWork/M543/Bases.lean": {
+        ".olean": "561f156ec9042dfb44f31197483933611897f96767009d49fe7c1b22d2d1c02e",
+        ".sha256": "095f5fc217668cfdea4f609ce96c7978564bca0b6a0e0ecd13738ad741ad294f"
+      },
+      "formal/SphereWork/M543/Cases.lean": {
+        ".olean": "d1f13d34a142d321f925f5d475b7ed142aaa38f5c12c2c968b9e36083727bb12",
+        ".sha256": "4c13c5dc9ab562654781dc420b3d77c0bea3d782d82c3dd9872ebf5e18d10857"
+      },
+      "formal/SphereWork/M543/Contacts.lean": {
+        ".olean": "9f80e4e1dbeb2f4f3f7a7cbfdf7510bc3bdf61c1fa3f0f5b4cba5ddc9cf82bbe",
+        ".sha256": "412fd1ea94bb1e62d768e979d83e0ae664beb674c8a8a29227db3c4d63e9547a"
+      },
+      "formal/SphereWork/M543/Curve.lean": {
+        ".olean": "e21c078dc2563360f2e23ebdc70e988d577bc3a23deaee537177e45eba3d31c2",
+        ".sha256": "453c8f7676cc03834e288e09298f4c5ec96cc7f46a7ea8e14b1ca022333cf1ee"
+      },
+      "formal/SphereWork/M543/Deriv.lean": {
+        ".olean": "2e55f185344e349d6be42f54f6b161ab872495967112fd359f4c610195e96c91",
+        ".sha256": "d49d2068fae77f9dcd0a68f60ad62d996315d3f74374e61f93c8e73705b513e4"
+      },
+      "formal/SphereWork/M543/Facts.lean": {
+        ".olean": "96d8d8aee9c00b1114243e94700a87299e1685a64084bdbe9c805c22cbd820a7",
+        ".sha256": "f88b8cd39b33115e90cba79811df63438bff9e541cca4ad2ce5195e64e3e82bc"
+      },
+      "formal/SphereWork/M543/Final.lean": {
+        ".olean": "188acda6e7dae6a5b04df91277c5e403a3161a2e1c9542126057dce17379df8f",
+        ".sha256": "52e4c0da35234b7f9c03ba6263575cc7f925fb2f1b34bcf4475b0262cb4c1045"
+      },
+      "formal/SphereWork/M543/Generic.lean": {
+        ".olean": "f32da705e9cb93424e2c2248b6ff2cfd2a8800b53f0c44f086d4de8f07ae56fb",
+        ".sha256": "ee04a6081af6e27e83c3314b424c63291c73bbd914da000bddf1e91c87606121"
+      },
+      "formal/SphereWork/M543/Global.lean": {
+        ".olean": "0a5ad149aeffd2bb5de87be64aea9a933ec77a66cdf255de6a21794d04ee3be9",
+        ".sha256": "69e93b58c330ea2aff000c6f3e0a436c83103034351ff40b124ea17e21afe414"
+      },
+      "formal/SphereWork/M543/Multiplier.lean": {
+        ".olean": "bf2c36c1ba88583f97852bdedaebff73a23f80c9123d451c866abffef5bf00a8",
+        ".sha256": "967e7f90c1975e1cb484163a358fd6ca5ef0263a88081780aab15729fa2909ec"
+      },
+      "formal/SphereWork/M543/Near.lean": {
+        ".olean": "38aa66d3b8640b06c25f197e3dd4d683e0d8e1d9a6526cdb7e35db7f37f07e18",
+        ".sha256": "0ce3d7186d3a510e012f502fb8821afe3e39aedaa9dc059bd1a8afbeb229c998"
+      },
+      "formal/SphereWork/M543/Nondeg.lean": {
+        ".olean": "39a440d77a81b1283c6efc4073c857dd59e81b403c1bc91648fec5d2991b395d",
+        ".sha256": "9fff1a49e230ce19cee89c6aee68f348d1c453834322a09149f8cad14d0f95e8"
+      },
+      "formal/SphereWork/M543/Penalty.lean": {
+        ".olean": "94463d24ba81ab1c8c34d29d1f170475342ff85d198198bba8544a16b4e31ab4",
+        ".sha256": "f39f4fb9e2d397c98d76b0610e2ca07e6c08be93c3e5bc49bdcd6d797aa5425a"
+      },
+      "formal/SphereWork/M543/PenaltyOK.lean": {
+        ".olean": "c389a9348a985ab58748fcbbfd6c511ebb302ae4a2ab3659d8c56fc33d999e25",
+        ".sha256": "33bd8af61bebeb21b5226356141ef54cc52c2255da95e36ff8c829d87487024d"
+      },
+      "formal/SphereWork/M543/Rank.lean": {
+        ".olean": "8143eb3516ae3f5c3d7b865a05bf48ddb1f050d572fc303f43dcc00262150132",
+        ".sha256": "c682651f7b43ccdf22f717dd0895f0696658ef6f523737337809b4e021d6d24c"
+      },
+      "formal/SphereWork/M543/RankM534.lean": {
+        ".olean": "c9b6b734bc40be5f302e4ca3079e6a1df3fe78cbef9c98e5aae4413e6c6bea34",
+        ".sha256": "212d820117c1f948b6bea29aa1b847b5847a01980bc387072fb903615560dbcc"
+      },
+      "formal/SphereWork/M543/Ring.lean": {
+        ".olean": "1f93e91363121e8430574c0952522da474bafbe540112923b4bd4ad97ff5ad43",
+        ".sha256": "9eed6a5afcc8b1fb20269674b4db55531d1951b8e5ccffe993a706d53a025718"
+      },
+      "formal/SphereWork/M543/RingGood.lean": {
+        ".olean": "2fddf05101673e81b4ac35e99cc83622156ce7e049de92b85e85fdd7ccb0a31c",
+        ".sha256": "65e563d09d9b170b5a096caf23d02fccc941f5cf5ae0c4439d7d2ab7eac05a14"
+      },
+      "formal/SphereWork/M543/Slice.lean": {
+        ".olean": "1329bcaa229ce5173e535d9e6905ba8025a4e5ba5a8ebdb7aea403b3033da13c",
+        ".sha256": "8aa65ad26fa2b3aad9a85783f526a8ca7643dde05a2d39bfaea2172b8caa5ecc"
+      },
+      "formal/SphereWork/M543/Smooth.lean": {
+        ".olean": "d7debf6c7128bca5534e1e7f2ac82301f612f97a198bd9d00d0d2c9f435ec5d5",
+        ".sha256": "ce371c27d46aa96f498a5c1024a04153cb71e627f9f4d236845aa1c5d45e4c99"
+      },
+      "formal/SphereWork/M543/Sym.lean": {
+        ".olean": "52f8d28755b442de1cb0cef03c6664e4061c536bdf75a833a18f7b14229275d6",
+        ".sha256": "547de45152ba403af46fa0effd12670c9938f09e8519c386bd7094b3bd25393f"
+      },
+      "formal/SphereWork/M543/Trans.lean": {
+        ".olean": "0230b711ca1d2d7106dd2e5fe62dafe6f9f47642040329b8322449605ac4fd0d",
+        ".sha256": "5953d835b4dfcc8c9baa796c117268e9d35a13a9bef87d2d198a5d21f1cdb8a6"
+      }
+    }
+  },
+  "axiomAllowlist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "elapsedSeconds": 75.22,
+  "maxChildKiB": 3680920
+}
