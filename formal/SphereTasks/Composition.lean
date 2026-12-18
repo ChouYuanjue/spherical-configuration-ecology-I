@@ -50,6 +50,7 @@ import SphereProofs.M901
 import SphereProofs.M902
 import SphereProofs.M903
 import SphereProofs.M904
+import SphereTasks.CubeDeficit
 
 namespace Sphere.Tasks
 open MeasureTheory
@@ -330,8 +331,8 @@ abbrev GoalM524 : Prop := M523 → M524
 abbrev GoalM525 : Prop := M525
 abbrev GoalM526 : Prop := M522 → M523 → M524 → M525 → M526
 abbrev GoalM527 : Prop := M522 → M523 → M525 → M527
-abbrev GoalM528 : Prop := M507 → M509 → M512 → M523 → M524 → M525 → M526 → M527 → M528
-abbrev GoalM529 : Prop := M501 → M507 → M509 → M512 → M521 → M526 → M527 → M529
+abbrev GoalM528 : Prop := M507 → M509 → M512 → M518 → M520 → M521 → M523 → M524 → M525 → M526 → M527 → M528
+abbrev GoalM529 : Prop := M501 → M507 → M509 → M512 → M521 → M523 → M524 → M526 → M527 → M529
 abbrev GoalM530 : Prop := M526 → M529 → M523 → M530
 abbrev GoalM531 : Prop := M527 → M529 → M531
 abbrev GoalM532 : Prop := M109 → M505 → M523 → M530 → M532
@@ -344,14 +345,14 @@ abbrev GoalM538 : Prop := M537 → M538
 abbrev GoalM539 : Prop := M535 → M536 → M537 → M538 → M539
 abbrev GoalM540 : Prop := M536 → M538 → M540
 abbrev GoalM541 : Prop := M519 → M534 → M535 → M537 → M538 → M539 → M540 → M541
-abbrev GoalM542 : Prop := M534 → M535 → M536 → M539 → M540 → M541 → M542
+abbrev GoalM542 : Prop := M534 → M535 → M536 → M538 → M539 → M540 → M541 → M542
 abbrev GoalM543 : Prop := M501 → M507 → M509 → M512 → M534 → M538 → M539 → M542 → M543
 abbrev GoalM544 : Prop := M501 → M507 → M509 → M512 → M534 → M538 → M541 → M542 → M544
 abbrev GoalM545 : Prop := M507 → M534 → M535 → M537 → M545
 abbrev GoalM546 : Prop := M536 → M546
 abbrev GoalM547 : Prop := M535 → M547
 abbrev GoalM548 : Prop := M548
-abbrev GoalM549 : Prop := M507 → M509 → M512 → M534 → M535 → M537 → M546 → M547 → M548 → M549
+abbrev GoalM549 : Prop := M507 → M509 → M512 → M519 → M534 → M535 → M536 → M537 → M546 → M547 → M548 → M549
 abbrev GoalM550 : Prop := M538 → M550
 abbrev GoalM551 : Prop := M534 → M551
 abbrev GoalM552 : Prop := M109 → M505 → M507 → M536 → M539 → M543 → M551 → M552
@@ -367,7 +368,7 @@ abbrev GoalM560 : Prop := M201 → M556 → M558 → M559 → M560
 abbrev GoalM561 : Prop := M124 → M202 → M561
 abbrev GoalM562 : Prop := M125 → M562
 abbrev GoalM563 : Prop := M121 → M122 → M333 → M422 → M561 → M563
-abbrev GoalM564 : Prop := M204 → M501 → M514 → M561 → M562 → M563 → M201 → M564
+abbrev GoalM564 : Prop := M332 → M422 → M204 → M501 → M514 → M561 → M562 → M563 → M201 → M564
 abbrev GoalM565 : Prop := M556 → M564 → M565
 abbrev GoalM566 : Prop := M310 → M320 → M322 → M325 → M507 → M509 → M512 → M566
 abbrev GoalM567 : Prop := M122 → M124 → M309 → M320 → M501 → M514 → M566 → M567
@@ -377,7 +378,7 @@ abbrev GoalM569 : Prop := M121 → M122 → M124 → M347 → M351 → M569
 abbrev GoalM570 : Prop := M122 → M570
 abbrev GoalM571 : Prop := M569 → M570 → M571
 abbrev GoalM572 : Prop := M129 → M572
-abbrev GoalM573 : Prop := M570 → M571 → M572 → M573
+abbrev GoalM573 : Prop := M122 → M569 → M570 → M571 → M572 → M573
 abbrev GoalM574 : Prop := M356 → M569 → M572 → M573 → M574
 abbrev GoalM575 : Prop := M353 → M569 → M573 → M574 → M575
 abbrev GoalM576 : Prop := M572 → M575 → M576
@@ -429,8 +430,8 @@ abbrev GoalM619 : Prop := M617 → M618 → M212 → M128 → M203 → M201 → 
 abbrev GoalM620 : Prop := M619 → M505 → M107 → M620
 example : GoalM620 := @Sphere.Proofs.verifiedM620
 abbrev GoalM621 : Prop := M610 → M616 → M621
-abbrev GoalM622 : Prop := M612 → M614 → M615 → M621 → M622
-abbrev GoalM623 : Prop := M622 → M613 → M612 → M623
+abbrev GoalM622 : Prop := M610 → M612 → M614 → M615 → M621 → M622
+abbrev GoalM623 : Prop := M610 → M621 → M615 → M622 → M613 → M612 → M623
 abbrev GoalM624 : Prop := M606 → M610 → M613 → M621 → M624
 abbrev GoalM625 : Prop := M611 → M615 → M621 → M622 → M623 → M624 → M610 → M612 → M613 → M625
 abbrev GoalM626 : Prop := M625 → M212 → M503 → M128 → M203 → M201 → M211 → M626
@@ -500,7 +501,7 @@ abbrev GoalM811 : Prop := M101 → M320 → M811
 abbrev GoalM812 : Prop := M811 → M812
 abbrev GoalM813 : Prop := M811 → M813
 abbrev GoalM814 : Prop := M811 → M812 → M813 → M403 → M121 → M122 → M814
-abbrev GoalM815 : Prop := M811 → M814 → M513 → M514 → M110 → M201 → M202 → M815
+abbrev GoalM815 : Prop := M320 → M811 → M814 → M513 → M514 → M110 → M201 → M202 → M815
 abbrev GoalM816 : Prop := M201 → M202 → M816
 abbrev GoalM817 : Prop := M817
 abbrev GoalM818 : Prop := M125 → M446 → M201 → M202 → M818
@@ -1196,7 +1197,7 @@ theorem buildM512 (p : Core) : M512 :=
 theorem buildM527 (p : Core) : M527 :=
   p.m527 (buildM522 p) (buildM523 p) (buildM525 p)
 theorem buildM529 (p : Core) : M529 :=
-  p.m529 (buildM501 p) (buildM507 p) (buildM509 p) (buildM512 p) (buildM521 p) (buildM526 p) (buildM527 p)
+  p.m529 (buildM501 p) (buildM507 p) (buildM509 p) (buildM512 p) (buildM521 p) (buildM523 p) (buildM524 p) (buildM526 p) (buildM527 p)
 theorem buildM530 (p : Core) : M530 :=
   p.m530 (buildM526 p) (buildM529 p) (buildM523 p)
 theorem buildM532 (p : Core) : M532 :=
@@ -1234,7 +1235,7 @@ theorem buildM540 (p : Core) : M540 :=
 theorem buildM541 (p : Core) : M541 :=
   p.m541 (buildM519 p) (buildM534 p) (buildM535 p) (buildM537 p) (buildM538 p) (buildM539 p) (buildM540 p)
 theorem buildM542 (p : Core) : M542 :=
-  p.m542 (buildM534 p) (buildM535 p) (buildM536 p) (buildM539 p) (buildM540 p) (buildM541 p)
+  p.m542 (buildM534 p) (buildM535 p) (buildM536 p) (buildM538 p) (buildM539 p) (buildM540 p) (buildM541 p)
 theorem buildM543 (p : Core) : M543 :=
   p.m543 (buildM501 p) (buildM507 p) (buildM509 p) (buildM512 p) (buildM534 p) (buildM538 p) (buildM539 p) (buildM542 p)
 theorem buildM551 (p : Core) : M551 :=
@@ -1342,7 +1343,7 @@ theorem buildM570 (p : Core) : M570 :=
 theorem buildM571 (p : Core) : M571 :=
   p.m571 (buildM569 p) (buildM570 p)
 theorem buildM573 (p : Core) : M573 :=
-  p.m573 (buildM570 p) (buildM571 p) (buildM572 p)
+  p.m573 (buildM122 p) (buildM569 p) (buildM570 p) (buildM571 p) (buildM572 p)
 theorem buildM574 (p : Core) : M574 :=
   p.m574 (buildM356 p) (buildM569 p) (buildM572 p) (buildM573 p)
 theorem buildM575 (p : Core) : M575 :=
@@ -1420,9 +1421,9 @@ theorem buildM620 (p : Core) : M620 :=
 theorem buildM621 (p : Core) : M621 :=
   p.m621 (buildM610 p) (buildM616 p)
 theorem buildM622 (p : Core) : M622 :=
-  p.m622 (buildM612 p) (buildM614 p) (buildM615 p) (buildM621 p)
+  p.m622 (buildM610 p) (buildM612 p) (buildM614 p) (buildM615 p) (buildM621 p)
 theorem buildM623 (p : Core) : M623 :=
-  p.m623 (buildM622 p) (buildM613 p) (buildM612 p)
+  p.m623 (buildM610 p) (buildM621 p) (buildM615 p) (buildM622 p) (buildM613 p) (buildM612 p)
 theorem buildM624 (p : Core) : M624 :=
   p.m624 (buildM606 p) (buildM610 p) (buildM613 p) (buildM621 p)
 theorem buildM625 (p : Core) : M625 :=
@@ -1752,7 +1753,7 @@ theorem buildM515 (p : Portfolio) : M515 :=
 theorem buildM516 (p : Portfolio) : M516 :=
   p.m516 (buildM515 p)
 theorem buildM528 (p : Portfolio) : M528 :=
-  p.m528 (buildM507 p.core) (buildM509 p.core) (buildM512 p.core) (buildM523 p.core) (buildM524 p.core) (buildM525 p.core) (buildM526 p.core) (buildM527 p.core)
+  p.m528 (buildM507 p.core) (buildM509 p.core) (buildM512 p.core) (buildM518 p.core) (buildM520 p.core) (buildM521 p.core) (buildM523 p.core) (buildM524 p.core) (buildM525 p.core) (buildM526 p.core) (buildM527 p.core)
 theorem buildM545 (p : Portfolio) : M545 :=
   p.m545 (buildM507 p.core) (buildM534 p.core) (buildM535 p.core) (buildM537 p.core)
 theorem buildM546 (p : Portfolio) : M546 :=
@@ -1762,7 +1763,7 @@ theorem buildM547 (p : Portfolio) : M547 :=
 theorem buildM548 (p : Portfolio) : M548 :=
   p.m548
 theorem buildM549 (p : Portfolio) : M549 :=
-  p.m549 (buildM507 p.core) (buildM509 p.core) (buildM512 p.core) (buildM534 p.core) (buildM535 p.core) (buildM537 p.core) (buildM546 p) (buildM547 p) (buildM548 p)
+  p.m549 (buildM507 p.core) (buildM509 p.core) (buildM512 p.core) (buildM519 p.core) (buildM534 p.core) (buildM535 p.core) (buildM536 p.core) (buildM537 p.core) (buildM546 p) (buildM547 p) (buildM548 p)
 theorem buildM556 (p : Portfolio) : M556 :=
   p.m556 (buildM205 p.core) (buildM446 p.core)
 theorem buildM592 (p : Portfolio) : M592 :=
@@ -1788,7 +1789,7 @@ theorem buildM562 (p : Portfolio) : M562 :=
 theorem buildM563 (p : Portfolio) : M563 :=
   p.m563 (buildM121 p.core) (buildM122 p.core) (buildM333 p.core) (buildM422 p.core) (buildM561 p)
 theorem buildM564 (p : Portfolio) : M564 :=
-  p.m564 (buildM204 p.core) (buildM501 p.core) (buildM514 p.core) (buildM561 p) (buildM562 p) (buildM563 p) (buildM201 p.core)
+  p.m564 (buildM332 p.core) (buildM422 p.core) (buildM204 p.core) (buildM501 p.core) (buildM514 p.core) (buildM561 p) (buildM562 p) (buildM563 p) (buildM201 p.core)
 theorem buildM565 (p : Portfolio) : M565 :=
   p.m565 (buildM556 p) (buildM564 p)
 theorem buildM579 (p : Portfolio) : M579 :=
@@ -1852,7 +1853,7 @@ theorem buildM813 (p : Portfolio) : M813 :=
 theorem buildM814 (p : Portfolio) : M814 :=
   p.m814 (buildM811 p) (buildM812 p) (buildM813 p) (buildM403 p) (buildM121 p.core) (buildM122 p.core)
 theorem buildM815 (p : Portfolio) : M815 :=
-  p.m815 (buildM811 p) (buildM814 p) (buildM513 p.core) (buildM514 p.core) (buildM110 p.core) (buildM201 p.core) (buildM202 p.core)
+  p.m815 (buildM320 p.core) (buildM811 p) (buildM814 p) (buildM513 p.core) (buildM514 p.core) (buildM110 p.core) (buildM201 p.core) (buildM202 p.core)
 theorem buildM816 (p : Portfolio) : M816 :=
   p.m816 (buildM201 p.core) (buildM202 p.core)
 theorem buildM817 (p : Portfolio) : M817 :=

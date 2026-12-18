@@ -90,6 +90,8 @@ def render(db,order,verify):
                 a.append(f'|`h{x} : {x}`|[{z["title"]}](../{path(z["module"])}#L{z["line"]})|')
             a+=['','每个输入均为该题的结论。证明中通过显式形参使用，不导入上游证明。','']
         a+=formalize(i)
+        if k in ('M576','M581'):
+            a+=['[共享引理 CubeDeficit](../SphereTasks/CubeDeficit.lean) · [论文 §8.12.5](../../论文全文/七点与八点球面完全单调能量的全局实现与几何分类.md#L4552) · [乘子公式](../../论文全文/七点与八点球面完全单调能量的全局实现与几何分类.md#L4598)','']
         if i['notes']: a+=['**与原文的关系**　'+' '.join(i['notes']),'']
         if k in coding:
             a+=contract_details(i)

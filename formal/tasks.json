@@ -1744,6 +1744,7 @@
         "M567",
         "M569",
         "M570",
+        "M573",
         "M579",
         "M584",
         "M704",
@@ -11228,7 +11229,8 @@
         "M629",
         "M712",
         "M717",
-        "M811"
+        "M811",
+        "M815"
       ],
       "provided": false,
       "proof": "SphereProofs/M320.lean",
@@ -12168,7 +12170,8 @@
       "result": "def M332 : Prop :=\n  ∀ X : Points 8, Configuration X → Squares X → Design3 X ∧ MaxEq X (1/3)",
       "users": [
         "M333",
-        "M347"
+        "M347",
+        "M564"
       ],
       "provided": false,
       "proof": "SphereProofs/M332.lean",
@@ -15853,7 +15856,8 @@
       "users": [
         "M423",
         "M425",
-        "M563"
+        "M563",
+        "M564"
       ],
       "provided": false,
       "proof": "SphereProofs/M422.lean",
@@ -20806,7 +20810,8 @@
       "line": 225,
       "result": "def M518 : Prop :=\n  MaxEq optSeven codeM ∧ Configuration optSeven ∧\n    ∀ X : Points 7, Configuration X → codeM ≤ maxDot X ∧\n      (maxDot X = codeM ↔ shape X = shape optSeven)",
       "users": [
-        "M522"
+        "M522",
+        "M528"
       ],
       "provided": true,
       "proof": "SphereProofs/M518.lean",
@@ -20908,6 +20913,7 @@
         "M534",
         "M537",
         "M541",
+        "M549",
         "M558"
       ],
       "provided": true,
@@ -21002,7 +21008,8 @@
       "line": 249,
       "result": "def M520 : Prop :=\n  (∀ v, Tangent optSeven v → contactD optSeven codeM v → Rotational optSeven v) ∧\n    codeGrowth optSeven codeM",
       "users": [
-        "M522"
+        "M522",
+        "M528"
       ],
       "provided": false,
       "proof": "SphereProofs/M520.lean",
@@ -21085,6 +21092,7 @@
       "result": "def M521 : Prop :=\n  ∀ s : ℝ, 0 < s → ∃ a b : ℝ, 0 < a ∧ 0 < b ∧\n    ∀ v, Tangent optSeven v → sevenForce s v a b = 0",
       "users": [
         "M522",
+        "M528",
         "M529"
       ],
       "provided": false,
@@ -21261,6 +21269,7 @@
         "M526",
         "M527",
         "M528",
+        "M529",
         "M530",
         "M532",
         "M533"
@@ -21363,7 +21372,8 @@
       "result": "def M524 : Prop :=\n  let a := sevenThreshold\n  let w := -(sevenCoef 2 (1/10) codeM) / sevenCoef 2 20 codeM\n  15.24681 < Real.exp (-codeM*a)*sevenXi a ∧ Real.exp (-codeM*a)*sevenXi a < 15.24685 ∧\n    0 < w ∧ sevenCoef 2 (1/10) codeM + w * sevenCoef 2 20 codeM = 0 ∧\n    Real.exp (-codeM/10) * (sevenXi (1/10) + w * sevenXi 20) < -97.8574",
       "users": [
         "M526",
-        "M528"
+        "M528",
+        "M529"
       ],
       "provided": false,
       "proof": "SphereProofs/M524.lean",
@@ -21695,6 +21705,9 @@
         "M507",
         "M509",
         "M512",
+        "M518",
+        "M520",
+        "M521",
         "M523",
         "M524",
         "M525",
@@ -21711,7 +21724,7 @@
       "proof": "SphereProofs/M528.lean",
       "name": "Sphere.Proofs.verifiedM528",
       "gate": "SphereChecks/M528.lean",
-      "type": "M507 → M509 → M512 → M523 → M524 → M525 → M526 → M527 → M528",
+      "type": "M507 → M509 → M512 → M518 → M520 → M521 → M523 → M524 → M525 → M526 → M527 → M528",
       "height": 11,
       "imports": [
         "SphereTasks.Part5"
@@ -21735,7 +21748,7 @@
         }
       ],
       "paperURL": "../论文全文/七点与八点球面完全单调能量的全局实现与几何分类.md#L3935",
-      "leanStrategy": "置 $s=s_7+\\rho\\delta$，两候选能量差除以 $L^2\\delta^3$ 后趋向 $\\Xi+\\rho A_s$。由 M523、M524 选其零点左右两个固定参数，使中心及顶点都保留严格局部条件。对闭区间利用 M509、M512 延拓两支，以 M507 的变参数紧性论证排除第三支。固定充分大 H 后，两端次序仍相反，连续能量差取零。用群的阶不同证明两个全等类确实不同。",
+      "leanStrategy": "对紧区间内变化的指数，用 M518 的唯一等号定位，用 M520 的线性增长控制位移，再在临界指数处取 M521 的正乘子，以连续性保持邻近参数的严格估计。M526、M527 的固定指数阈值不能直接取作一致阈值。置 $s=s_7+\\rho\\delta$，两候选能量差除以 $L^2\\delta^3$ 后趋向 $\\Xi+\\rho A_s$。由 M523、M524 选其零点左右两个固定参数，使中心及顶点都保留严格局部条件。固定放宽量后，对收敛参数列比较罚项极小值，将 M507 的极限比较推广到一致收敛的原势。将 M509、M512 的局部论证带参数进行，用紧性取得共同阈值并排除第三支。固定充分大 H 后，两端次序仍相反，连续能量差取零。用群的阶不同证明两个全等类确实不同。",
       "safeguard": "M507、M512 分别写在固定数据上，应用到整段参数时需重证一致邻域与阈值，不能交换极限量词。",
       "declarations": [
         {
@@ -21767,7 +21780,7 @@
         "Cs": "SphereStatements.lean#L72"
       },
       "recognition": "待交付",
-      "signature": "theorem verifiedM528 (hM507 : M507) (hM509 : M509) (hM512 : M512) (hM523 : M523) (hM524 : M524) (hM525 : M525) (hM526 : M526) (hM527 : M527) : M528",
+      "signature": "theorem verifiedM528 (hM507 : M507) (hM509 : M509) (hM512 : M512) (hM518 : M518) (hM520 : M520) (hM521 : M521) (hM523 : M523) (hM524 : M524) (hM525 : M525) (hM526 : M526) (hM527 : M527) : M528",
       "numeric": null
     },
     "M529": {
@@ -21781,6 +21794,8 @@
         "M509",
         "M512",
         "M521",
+        "M523",
+        "M524",
         "M526",
         "M527"
       ],
@@ -21797,7 +21812,7 @@
       "proof": "SphereProofs/M529.lean",
       "name": "Sphere.Proofs.verifiedM529",
       "gate": "SphereChecks/M529.lean",
-      "type": "M501 → M507 → M509 → M512 → M521 → M526 → M527 → M529",
+      "type": "M501 → M507 → M509 → M512 → M521 → M523 → M524 → M526 → M527 → M529",
       "height": 11,
       "imports": [
         "SphereTasks.Part5"
@@ -21829,7 +21844,7 @@
         }
       ],
       "paperURL": "../论文全文/七点与八点球面完全单调能量的全局实现与几何分类.md#L3798",
-      "leanStrategy": "按 M526、M527 分别选定中心与镜面顶点。中心活跃矩阵有九个独立行，核上正曲率来自二次或临界三次缩放。顶点再有两行独立，新增乘子在固定正放宽量时严格为正。M521 保持前九项正，M509 取得罚项相容方向。对每个固定放宽量依次用 M507、M512 确定唯一全局类，再由 M501 及局部唯一性辨认原有稳定群。",
+      "leanStrategy": "由 M523 区分二次系数的正负及零点，临界点再用 M524 的正下界判定三次选择。极小点位置本身不给出严格曲率。按 M526、M527 分别选定中心与镜面顶点。中心活跃矩阵有九个独立行，核上正曲率来自二次或临界三次缩放。顶点再有两行独立，新增乘子在固定正放宽量时严格为正。M521 保持前九项正，M509 取得罚项相容方向。对每个固定放宽量依次用 M507、M512 确定唯一全局类，再由 M501 及局部唯一性辨认原有稳定群。",
       "safeguard": "中心与顶点的活跃行数不同，纯临界指数由中心分支处理，结论并无跨指数的一致参数阈值。",
       "declarations": [
         {
@@ -21860,7 +21875,7 @@
         "C3v": "SphereStatements.lean#L76"
       },
       "recognition": "待交付",
-      "signature": "theorem verifiedM529 (hM501 : M501) (hM507 : M507) (hM509 : M509) (hM512 : M512) (hM521 : M521) (hM526 : M526) (hM527 : M527) : M529",
+      "signature": "theorem verifiedM529 (hM501 : M501) (hM507 : M507) (hM509 : M509) (hM512 : M512) (hM521 : M521) (hM523 : M523) (hM524 : M524) (hM526 : M526) (hM527 : M527) : M529",
       "numeric": null
     },
     "M530": {
@@ -22419,6 +22434,7 @@
         "M540",
         "M542",
         "M546",
+        "M549",
         "M552",
         "M553",
         "M554"
@@ -22615,6 +22631,7 @@
         "M539",
         "M540",
         "M541",
+        "M542",
         "M543",
         "M544",
         "M550"
@@ -22982,6 +22999,7 @@
         "M534",
         "M535",
         "M536",
+        "M538",
         "M539",
         "M540",
         "M541"
@@ -22999,7 +23017,7 @@
       "proof": "SphereProofs/M542.lean",
       "name": "Sphere.Proofs.verifiedM542",
       "gate": "SphereChecks/M542.lean",
-      "type": "M534 → M535 → M536 → M539 → M540 → M541 → M542",
+      "type": "M534 → M535 → M536 → M538 → M539 → M540 → M541 → M542",
       "height": 15,
       "imports": [
         "SphereTasks.Part5"
@@ -23019,7 +23037,7 @@
         }
       ],
       "paperURL": "../论文全文/七点与八点球面完全单调能量的全局实现与几何分类.md#L4129",
-      "leanStrategy": "用 M539 确定单指数极小者的位置，以其二次系数公式把曲线端点的判号归结为 M536 的 $\\Sigma(s)$ 符号。在左端点，$\\Sigma(s)>0$ 给出严格正的切向曲率。在右端点，$\\Sigma(s)<0$，而第三条约束沿曲线的导数趋于 $2qK>0$，故第三个乘子严格为正，再用交换对称得到第二个乘子。两端点的高度系数由 M536 的 $\\alpha(s)<0$ 判定。对混合势，结合 M540 的严格负界与 M541 的权重收敛，得到小放宽量下高度系数仍为负；中点切向曲率由 M541 给出。在两条近端约束饱和且 $v<V$ 时，利用高度系数的负号和关于 $x,y$ 的雅可比逆矩阵逐项非负、对角严格正，解出两个正乘子。按半转配对均分乘子，用 M535 恢复原八条边乘子的正性，用 M534 的秩表确定核。对反棱柱支，偶方向用 M536 的 $\\alpha(s)>0$ 和 M535 的扭转正曲率，奇方向用 M535 的奇方向正曲率。",
+      "leanStrategy": "先用 M538 的前两项取得 $V/\\delta$ 的极限、$V>0$、端点 $U=V$ 和整段构型的可行性，再代入分类等价式。用 M539 确定单指数极小者的位置，以其二次系数公式把曲线端点的判号归结为 M536 的 $\\Sigma(s)$ 符号。在左端点，$\\Sigma(s)>0$ 给出严格正的切向曲率。在右端点，$\\Sigma(s)<0$，而第三条约束沿曲线的导数趋于 $2qK>0$，故第三个乘子严格为正，再用交换对称得到第二个乘子。两端点的高度系数由 M536 的 $\\alpha(s)<0$ 判定。对混合势，结合 M540 的严格负界与 M541 的权重收敛，得到小放宽量下高度系数仍为负；中点切向曲率由 M541 给出。在两条近端约束饱和且 $v<V$ 时，利用高度系数的负号和关于 $x,y$ 的雅可比逆矩阵逐项非负、对角严格正，解出两个正乘子。按半转配对均分乘子，用 M535 恢复原八条边乘子的正性，用 M534 的秩表确定核。对反棱柱支，偶方向用 M536 的 $\\alpha(s)>0$ 和 M535 的扭转正曲率，奇方向用 M535 的奇方向正曲率。",
       "safeguard": "反棱柱支没有附加活跃边，需分别证明其五个自由方向上的正曲率，不能套用曲线的一维结论。",
       "declarations": [
         {
@@ -23052,7 +23070,7 @@
         "mixW": "SphereTasks/Part5.lean#L460"
       },
       "recognition": "待交付",
-      "signature": "theorem verifiedM542 (hM534 : M534) (hM535 : M535) (hM536 : M536) (hM539 : M539) (hM540 : M540) (hM541 : M541) : M542",
+      "signature": "theorem verifiedM542 (hM534 : M534) (hM535 : M535) (hM536 : M536) (hM538 : M538) (hM539 : M539) (hM540 : M540) (hM541 : M541) : M542",
       "numeric": null
     },
     "M543": {
@@ -23587,8 +23605,10 @@
         "M507",
         "M509",
         "M512",
+        "M519",
         "M534",
         "M535",
+        "M536",
         "M537",
         "M546",
         "M547",
@@ -23604,7 +23624,7 @@
       "proof": "SphereProofs/M549.lean",
       "name": "Sphere.Proofs.verifiedM549",
       "gate": "SphereChecks/M549.lean",
-      "type": "M507 → M509 → M512 → M534 → M535 → M537 → M546 → M547 → M548 → M549",
+      "type": "M507 → M509 → M512 → M519 → M534 → M535 → M536 → M537 → M546 → M547 → M548 → M549",
       "height": 13,
       "imports": [
         "SphereTasks.Part5"
@@ -23632,7 +23652,7 @@
         }
       ],
       "paperURL": "../论文全文/七点与八点球面完全单调能量的全局实现与几何分类.md#L4195",
-      "leanStrategy": "在 M546 的纯根附近用隐函数定理，M547 的混合情形直接解权重，达到 $A(M)=2\\ell(L_8\\delta)^2$。先由扭角正曲率证明其量级是平方，再除以四次尺度，完成平方后应用 M548。把每个边界方向换成真实余量，向内导数正使其饱和；内部自由变量的极限曲率正。M534 的秩表与 M535 的奇块保证全空间正定，M509 和 M512 再恢复有限罚项。",
+      "leanStrategy": "用 M519 定位变谱极小者，结合 M534、M535 对小扰动保持局部估计。由 M536 得到 $T_2>0$、$\\alpha(T_2)=0$ 和 $\\alpha(5)>0$，换算到 scaledAtom 时保留正比例因子。在 M546 的纯根附近用隐函数定理，M547 的混合情形直接解权重，达到 $A(M)=2\\ell(L_8\\delta)^2$。先由扭角正曲率证明其量级是平方，再除以四次尺度，完成平方后应用 M548。把每个边界方向换成真实余量，向内导数正使其饱和；内部自由变量的极限曲率正。M534 的秩表与 M535 的奇块保证全空间正定，M509 和 M512 再恢复有限罚项。",
       "safeguard": "只在 strictPhase 的严格不等式内断言群类型。混合情形要另验调整后仍是严格正谱，不能仅检查权重趋零。",
       "declarations": [
         {
@@ -23669,7 +23689,7 @@
         "phasePoint": "SphereTasks/Part5.lean#L556"
       },
       "recognition": "待交付",
-      "signature": "theorem verifiedM549 (hM507 : M507) (hM509 : M509) (hM512 : M512) (hM534 : M534) (hM535 : M535) (hM537 : M537) (hM546 : M546) (hM547 : M547) (hM548 : M548) : M549",
+      "signature": "theorem verifiedM549 (hM507 : M507) (hM509 : M509) (hM512 : M512) (hM519 : M519) (hM534 : M534) (hM535 : M535) (hM536 : M536) (hM537 : M537) (hM546 : M546) (hM547 : M547) (hM548 : M548) : M549",
       "numeric": null
     },
     "M550": {
@@ -24810,6 +24830,8 @@
       "part": 5,
       "location": "8.10，定理 8.2 前半",
       "inputs": [
+        "M332",
+        "M422",
         "M204",
         "M501",
         "M514",
@@ -24830,10 +24852,12 @@
       "proof": "SphereProofs/M564.lean",
       "name": "Sphere.Proofs.verifiedM564",
       "gate": "SphereChecks/M564.lean",
-      "type": "M204 → M501 → M514 → M561 → M562 → M563 → M201 → M564",
+      "type": "M332 → M422 → M204 → M501 → M514 → M561 → M562 → M563 → M201 → M564",
       "height": 6,
       "imports": [
         "SphereTasks.Part2",
+        "SphereTasks.Part3",
+        "SphereTasks.Part4",
         "SphereTasks.Part5"
       ],
       "main": false,
@@ -24853,7 +24877,7 @@
         }
       ],
       "paperURL": "../论文全文/七点与八点球面完全单调能量的全局实现与几何分类.md#L4354",
-      "leanStrategy": "由有界正支撑给出 PosMeasure，用 M201 得到 Spectrum 后再应用 M204。反设存在支撑上端趋零的反例列，M204 给出各最低者，M563 定位到同一几何类。按 M562 依次取八个强罚项坐标、四个三阶补充坐标及真实扭角。将能量除以 $a_4$，取 $D=\\mathrm{diag}(a_1/a_4,a_2/a_4)$、$b=a_3/a_4$，由 M561 验证 b 发散且各 b/D 趋零。双正方形线上三阶张量恒零，第四矩曲率正，应用 M514 再用对称性恢复反棱柱。",
+      "leanStrategy": "M332 给双正方形的三设计性质。M422 的扭角差为 $4(1-h)^4\\cos^2(2\\theta)$，在 $\\theta=\\pi/4$ 二阶导为 $32(1-h)^4$。由有界正支撑给出 PosMeasure，用 M201 得到 Spectrum 后再应用 M204。反设存在支撑上端趋零的反例列，M204 给出各最低者，M563 定位到同一几何类。按 M562 依次取八个强罚项坐标、四个三阶补充坐标及真实扭角。将能量除以 $a_4$，取 $D=\\mathrm{diag}(a_1/a_4,a_2/a_4)$、$b=a_3/a_4$，由 M561 验证 b 发散且各 b/D 趋零。双正方形线上三阶张量恒零，第四矩曲率正，应用 M514 再用对称性恢复反棱柱。",
       "safeguard": "M514 只排除两列不同的相邻驻点，存在性和全局定位需另用输入。唯一性与非退化性均须统一于全部谱。",
       "declarations": [
         {
@@ -24881,7 +24905,7 @@
         "D4d": "SphereStatements.lean#L82"
       },
       "recognition": "待交付",
-      "signature": "theorem verifiedM564 (hM204 : M204) (hM501 : M501) (hM514 : M514) (hM561 : M561) (hM562 : M562) (hM563 : M563) (hM201 : M201) : M564",
+      "signature": "theorem verifiedM564 (hM332 : M332) (hM422 : M422) (hM204 : M204) (hM501 : M501) (hM514 : M514) (hM561 : M561) (hM562 : M562) (hM563 : M563) (hM201 : M201) : M564",
       "numeric": null
     },
     "M565": {
@@ -25201,6 +25225,7 @@
       "result": "def M569 : Prop :=\n  ∀ s, smallPath s → ∀ η : ℝ, 0 < η → ∀ᶠ ε in 𝓝[>] (0 : ℝ),\n    let q := 1/3-ε\n    (∃ X, centerCapMin (s ε) q X) ∧ ∀ X, centerCapMin (s ε) q X →\n      moment X 2 ≤ 20/3 + boundZ q + η*ε^3 ∧\n        ∃ Y : Points 8, Configuration Y ∧ Squares Y ∧ dist (shape X) (shape Y) < η",
       "users": [
         "M571",
+        "M573",
         "M574",
         "M575",
         "M578"
@@ -25494,6 +25519,8 @@
       "part": 5,
       "location": "8.12.3，中间尺度",
       "inputs": [
+        "M122",
+        "M569",
         "M570",
         "M571",
         "M572"
@@ -25511,9 +25538,10 @@
       "proof": "SphereProofs/M573.lean",
       "name": "Sphere.Proofs.verifiedM573",
       "gate": "SphereChecks/M573.lean",
-      "type": "M570 → M571 → M572 → M573",
+      "type": "M122 → M569 → M570 → M571 → M572 → M573",
       "height": 8,
       "imports": [
+        "SphereTasks.Part1B",
         "SphereTasks.Part5"
       ],
       "main": true,
@@ -25531,7 +25559,7 @@
         }
       ],
       "paperURL": "../论文全文/七点与八点球面完全单调能量的全局实现与几何分类.md#L4503",
-      "leanStrategy": "先借 M571 和极分解取近立方体的截面代表。证明 parityProjection 为光滑等变的局部收缩，组内平均与投影值相差二次量。由 M572 的行差控制非固定分量 y。反设 $\\rho=\\Vert d\\Vert$ 满足 $\\rho^2/\\epsilon\\to\\infty$，则 $y=O(\\rho^2),a=o(\\rho^2)$。接触缺额推出极限三分量平方满足三角不等式，零和迫使一项为零。按该轴重分层，扭角与 $\\rho$ 同阶而 Q 和 s 更小，M570 再次给出矛盾。",
+      "leanStrategy": "先在 M569 取固定正误差系数，用 M122 把二阶矩上界转为框架偏差平方的二阶上界。换到 M571 的代表后保持该界，因此 $D=O(\\epsilon)$。先借 M571 和极分解取近立方体的截面代表。证明 parityProjection 为光滑等变的局部收缩，组内平均与投影值相差二次量。由 M572 的行差控制非固定分量 y。反设 $\\rho=\\Vert d\\Vert$ 满足 $\\rho^2/\\epsilon\\to\\infty$，则 $y=O(\\rho^2),a=o(\\rho^2)$。接触缺额推出极限三分量平方满足三角不等式，零和迫使一项为零。按该轴重分层，扭角与 $\\rho$ 同阶而 Q 和 s 更小，M570 再次给出矛盾。",
       "safeguard": "paritySq 的分母要在近立方体处先证严格正，且应证明该显式投影与原稿局部横向坐标距离可比。",
       "declarations": [
         {
@@ -25561,7 +25589,7 @@
         "parityProjection": "SphereTasks/Part5.lean#L785"
       },
       "recognition": "待交付",
-      "signature": "theorem verifiedM573 (hM570 : M570) (hM571 : M571) (hM572 : M572) : M573",
+      "signature": "theorem verifiedM573 (hM122 : M122) (hM569 : M569) (hM570 : M570) (hM571 : M571) (hM572 : M572) : M573",
       "numeric": null
     },
     "M574": {
@@ -25746,7 +25774,8 @@
       "type": "M572 → M575 → M576",
       "height": 11,
       "imports": [
-        "SphereTasks.Part5"
+        "SphereTasks.Part5",
+        "SphereTasks.CubeDeficit"
       ],
       "main": true,
       "paperNames": [],
@@ -25763,7 +25792,7 @@
         }
       ],
       "paperURL": "../论文全文/七点与八点球面完全单调能量的全局实现与几何分类.md#L4553",
-      "leanStrategy": "写 $d=\\sqrt\\epsilon\\,\\rho n$，固定 n 并以三组缺额除以 $\\epsilon$ 作为新变量。极限反解 $\\rho^2=8+(8/3)\\sum\\sigma_i$ 保证可逆性，M575 给目标方向。缩放能量对各缺额的偏导趋于 16、16、64。由 M572 控制负缺额总量至多 $C\\Vert y\\Vert^2/\\epsilon$，正负合计至少 $c\\Vert y\\Vert/\\epsilon$。积分到零缺额带来的收益严格超过投影代价，推出 y 和每个缺额均为零。",
+      "leanStrategy": "写 $d=\\sqrt\\epsilon\\,\\rho n$，固定 n 并以三组缺额除以 $\\epsilon$ 作为新变量。极限反解 $\\rho^2=8+(8/3)\\sum\\sigma_i$ 保证可逆性，M575 给目标方向。由逆式和能量展开证明缩放能量的三个偏导在放宽量、方向和缺额的联合极限趋于 CubeDeficit.limitEnergy 的对应导数。CubeDeficit.limit_deriv 给出 16、16、64，CubeDeficit.uniform_bounds 统一给出严格下界 8 和上界 72。由 M572 控制负缺额总量至多 $C\\Vert y\\Vert^2/\\epsilon$，正负合计至少 $c\\Vert y\\Vert/\\epsilon$。积分到零缺额带来的收益严格超过投影代价，推出 y 和每个缺额均为零。",
       "safeguard": "端点要逐一核验十二条边等号，其余十六条边由固定间隔保证可行。线段中间不必是允许的竞争者。",
       "declarations": [
         {
@@ -26159,7 +26188,8 @@
       "height": 13,
       "imports": [
         "SphereTasks.Part1B",
-        "SphereTasks.Part5"
+        "SphereTasks.Part5",
+        "SphereTasks.CubeDeficit"
       ],
       "main": true,
       "paperNames": [],
@@ -26176,8 +26206,8 @@
         }
       ],
       "paperURL": "../论文全文/七点与八点球面完全单调能量的全局实现与几何分类.md#L4598",
-      "leanStrategy": "对小指数 $s=\\epsilon^{7/4}$，先证明 $s^2/\\epsilon^3=\\sqrt\\epsilon$。在中心化截面上，leftAtom 和阈值势只差常数。由 M576 缺额导数定义 $\\mu_i=g_{\\sigma_i}/(4\\epsilon)>0$，取缺额方向 $-\\log\\mu_i/\\epsilon$，其他方向为零，得到题面指数形式的统一见证 y。利用偶变号群消去横向导数及质心乘子。由 M580、M577 把核上二阶变分化为正角曲率。",
-      "safeguard": "同一条 y 要同时产生十二个指数权。沿中心化约束计算的二次型还需证明未遗漏质心乘子的二阶项。",
+      "leanStrategy": "可直接在两组高度坐标中求水平、竖直边权，估计指数余项证明两权均正，再解出同时实现两种对数权重的切速度。也可按论文使用缺额坐标。对小指数 $s=\\epsilon^{7/4}$，先证明 $s^2/\\epsilon^3=\\sqrt\\epsilon$。在中心化截面上，leftAtom 和阈值势只差常数。在 Z 处独立证明缩放偏导收敛，应用 CubeDeficit.uniform_bounds。设 D 为原偏导除以放宽量的平方，由 CubeDeficit.multiplier 得 $\\mu_i=g_{\\sigma_i}/(4\\epsilon)>0$，取缺额方向 $-\\log\\mu_i/\\epsilon$，其他方向为零，得到题面指数形式的统一见证 y。利用偶变号群消去横向导数及质心乘子。由 M580、M577 把核上二阶变分化为正角曲率。",
+      "safeguard": "M576 仅交付接触与方向，不含偏导收敛。同一条 y 要同时产生十二个指数权。沿中心化约束计算的二次型还需证明未遗漏质心乘子的二阶项。",
       "declarations": [
         {
           "name": "Real.exp_log",
@@ -28090,6 +28120,8 @@
         "M616",
         "M618",
         "M621",
+        "M622",
+        "M623",
         "M624",
         "M625"
       ],
@@ -28520,6 +28552,7 @@
       "users": [
         "M618",
         "M622",
+        "M623",
         "M625"
       ],
       "provided": false,
@@ -29020,6 +29053,7 @@
       "result": "def M621 : Prop :=\n  ∃ L₀ C : ℝ, 0 < L₀ ∧ 0 < C ∧ ∀ L : ℝ, L₀ < L →\n    criticalD (steepPent L) < 0 ∧ ∀ c : ℝ, 0 < c →\n      0 < balancePent L c ∧ balancePent L c ≤ C*c/L^4 ∧\n      ∀ η : ℝ, criticalD (tunedPent L c η) = η*criticalD (expPot 2)",
       "users": [
         "M622",
+        "M623",
         "M624",
         "M625"
       ],
@@ -29084,6 +29118,7 @@
       "part": 6,
       "location": "9.4.1–9.4.2",
       "inputs": [
+        "M610",
         "M612",
         "M614",
         "M615",
@@ -29102,7 +29137,7 @@
       "proof": "SphereProofs/M622.lean",
       "name": "Sphere.Proofs.verifiedM622",
       "gate": "SphereChecks/M622.lean",
-      "type": "M612 → M614 → M615 → M621 → M622",
+      "type": "M610 → M612 → M614 → M615 → M621 → M622",
       "height": 7,
       "imports": [
         "SphereTasks.Part6"
@@ -29130,7 +29165,7 @@
         }
       ],
       "paperURL": "../论文全文/七点与八点球面完全单调能量的全局实现与几何分类.md#L4993",
-      "leanStrategy": "由 M614、M615 确定 $c_0>0$。取 $h=L^{-1/2}$，临界坐标 $h\\xi$，稳定变量 $w_b+h^8u$，基础核含 M621 的平衡项。将稳定方程除以 $h^8$，由 M612 的稳定块可逆性取得光滑有界解。约化能量差除以 $h^{10}$ 后连同参数导数趋于 $c\\sum e^{T_i}$，取五相位和得十阶系数。沿 $\\phi=\\pi/20$ 还原二阶导，误差为 $O(h^8/h^2)$。对十条环边和 c 紧区间取共同阈值。",
+      "leanStrategy": "用 M610 取得基础核在稳定块上的严格正定，有限维单位球紧性给统一正下界，连续性使其对小扰动保持。由 M614、M615 确定 $c_0>0$。取 $h=L^{-1/2}$，临界坐标 $h\\xi$，稳定变量 $w_b+h^8u$，基础核含 M621 的平衡项。将稳定方程除以 $h^8$，将上述正定性用于 M612 的解析约化，另对缩放方程作隐函数求解，取得光滑有界解。约化能量差除以 $h^{10}$ 后连同参数导数趋于 $c\\sum e^{T_i}$，取五相位和得十阶系数。沿 $\\phi=\\pi/20$ 还原二阶导，误差为 $O(h^8/h^2)$。对十条环边和 c 紧区间取共同阈值。",
       "safeguard": "指数和极限须带参数导数，点态收敛不足。二阶导的参照数是两倍 ringSecond，须与相位计算使用同一个 W。",
       "declarations": [
         {
@@ -29160,7 +29195,7 @@
         "ringSecond": "SphereTasks/Part6.lean#L182"
       },
       "recognition": "待交付",
-      "signature": "theorem verifiedM622 (hM612 : M612) (hM614 : M614) (hM615 : M615) (hM621 : M621) : M622",
+      "signature": "theorem verifiedM622 (hM610 : M610) (hM612 : M612) (hM614 : M614) (hM615 : M615) (hM621 : M621) : M622",
       "numeric": null
     },
     "M623": {
@@ -29169,6 +29204,9 @@
       "part": 6,
       "location": "9.4.2",
       "inputs": [
+        "M610",
+        "M621",
+        "M615",
         "M622",
         "M613",
         "M612"
@@ -29185,7 +29223,7 @@
       "proof": "SphereProofs/M623.lean",
       "name": "Sphere.Proofs.verifiedM623",
       "gate": "SphereChecks/M623.lean",
-      "type": "M622 → M613 → M612 → M623",
+      "type": "M610 → M621 → M615 → M622 → M613 → M612 → M623",
       "height": 8,
       "imports": [
         "SphereTasks.Part6"
@@ -29205,7 +29243,7 @@
         }
       ],
       "paperURL": "../论文全文/七点与八点球面完全单调能量的全局实现与几何分类.md#L5014",
-      "leanStrategy": "以 M622 的误差小于端点余量及负斜率模长的一半为准，介值定理给 $c_L$，并由线性近似得 $c_L\\to c_0$。重用缩放证明到二十阶，每个 d 次系数带 $L^{d/2-5}$。因 $V^2=r^{20}(1+\\cos20\\phi)/2$，二十次余弦系数是相位二阶导的四分之一。由此得 $\\Phi_{VV}/L^5\\to4c_0\\omega$，而混合导为 $O(L)$，径向二阶导由 M613 趋于正数，遂得行列式正。",
+      "leanStrategy": "用 M610 的稳定块正定和 M621 的平衡恒等式、权重上界重新缩放。由 M615 取得任意相位的环边二阶项，单一角度的估计不足以取最高谐波。以 M622 的误差小于端点余量及负斜率模长的一半为准，介值定理给 $c_L$，并由线性近似得 $c_L\\to c_0$。重用缩放证明到二十阶，每个 d 次系数带 $L^{d/2-5}$。因 $V^2=r^{20}(1+\\cos20\\phi)/2$，二十次余弦系数是相位二阶导的四分之一。由此得 $\\Phi_{VV}/L^5\\to4c_0\\omega$，而混合导为 $O(L)$，径向二阶导由 M613 趋于正数，遂得行列式正。",
       "safeguard": "M622 的一阶极限不能直接推出二十阶估计。须证明解析解局部唯一，使其相位导数与 B 在一个邻域一致。",
       "declarations": [
         {
@@ -29234,7 +29272,7 @@
         "pentOmega": "SphereTasks/Part6.lean#L243"
       },
       "recognition": "待交付",
-      "signature": "theorem verifiedM623 (hM622 : M622) (hM613 : M613) (hM612 : M612) : M623",
+      "signature": "theorem verifiedM623 (hM610 : M610) (hM621 : M621) (hM615 : M615) (hM622 : M622) (hM613 : M613) (hM612 : M612) : M623",
       "numeric": null
     },
     "M624": {
@@ -34834,6 +34872,7 @@
       "part": 8,
       "location": "B.2",
       "inputs": [
+        "M320",
         "M811",
         "M814",
         "M513",
@@ -34852,11 +34891,12 @@
       "proof": "SphereProofs/M815.lean",
       "name": "Sphere.Proofs.verifiedM815",
       "gate": "SphereChecks/M815.lean",
-      "type": "M811 → M814 → M513 → M514 → M110 → M201 → M202 → M815",
+      "type": "M320 → M811 → M814 → M513 → M514 → M110 → M201 → M202 → M815",
       "height": 4,
       "imports": [
         "SphereTasks.Part1A",
         "SphereTasks.Part2",
+        "SphereTasks.Part3",
         "SphereTasks.Part5",
         "SphereTasks.Part8AB"
       ],
@@ -34883,7 +34923,7 @@
         }
       ],
       "paperURL": "../论文全文/七点与八点球面完全单调能量的全局实现与几何分类.md#L9159",
-      "leanStrategy": "用有限指数表达式连续延拓至碰撞。若不存在统一阈值，取两罚系数均超过 $j$ 的反例列并固定配对置换。与参照相比得矩误差趋零，极限由投影式恢复为 M811 的互异代表，M814 迫使弧参数为零。以平移均值、中心化二阶矩的三个分量和相位作坐标，罚项定理给局部唯一性。另一反射保持配对，故仍为对称。对全部其余置换取 Gram 差的正下界，排除更大群后才能用 M110。",
+      "leanStrategy": "M811 将零端点识别为 reference7 的全等类，再用 M320 得到其完整群及轨道大小。用有限指数表达式连续延拓至碰撞。若不存在统一阈值，取两罚系数均超过 $j$ 的反例列并固定配对置换。与参照相比得矩误差趋零，极限由投影式恢复为 M811 的互异代表，M814 迫使弧参数为零。以平移均值、中心化二阶矩的三个分量和相位作坐标，罚项定理给局部唯一性。另一反射保持配对，故仍为对称。对全部其余置换取 Gram 差的正下界，排除更大群后才能用 M110。",
       "safeguard": "两系数无比例限制。极限互异要用带配对标号的闭域证明，不能直接对可能碰撞的极限套用 M811。",
       "declarations": [
         {
@@ -34912,7 +34952,7 @@
         "C2v": "SphereStatements.lean#L74"
       },
       "recognition": "待交付",
-      "signature": "theorem verifiedM815 (hM811 : M811) (hM814 : M814) (hM513 : M513) (hM514 : M514) (hM110 : M110) (hM201 : M201) (hM202 : M202) : M815",
+      "signature": "theorem verifiedM815 (hM320 : M320) (hM811 : M811) (hM814 : M814) (hM513 : M513) (hM514 : M514) (hM110 : M110) (hM201 : M201) (hM202 : M202) : M815",
       "numeric": null
     },
     "M816": {

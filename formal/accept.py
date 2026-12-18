@@ -41,6 +41,8 @@ def inspect_proof(i,partition=None):
           'Expected an explicit theorem '+(partition or i['id']))
     ok={'SphereSpace','SphereStatements','SphereFinite','SphereAudit','SphereAssembly','SphereTasks.Common'}
     ok.update('SphereTasks.'+s.stem for s in SOURCES)
+    if i['id'] in ('M576','M581'):
+        ok.add('SphereTasks.CubeDeficit')
     checked=set()
     def visit(path):
         check(path.is_file(),'Missing local helper: '+str(path))
@@ -103,6 +105,7 @@ def contracts(db,env,rebuild=False):
     src+=dry_finish(db,True)+dry_finish(db,False)
     audited=['Sphere.Tasks.main','Sphere.Tasks.full','Sphere.PreviewMain.finalMain',
              'Sphere.PreviewFull.finalMain','Sphere.PreviewFull.finalFull']
+    audited += ['Sphere.Tasks.CubeDeficit.'+n for n in ('limit_deriv','uniform_bounds','multiplier')]
     for name in audited: src+='#print axioms '+name+'\n'
     run(src,env,[db[k]['name'] for k in BUILT]+audited)
     print(len(db),'个验收类型与组合一致。待交付项只验证条件类型。')

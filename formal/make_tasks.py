@@ -57,6 +57,8 @@ def parse():
             db[i]['users'].append(k)
         item['height']=max((db[i]['height']+1 for i in item['inputs']),default=0)
         item['imports']=sorted(set(db[i]['module'] for i in [k,*item['inputs']]))
+        if k in ('M576','M581'):
+            item['imports'].append('SphereTasks.CubeDeficit')
         order.append(k)
     for k in TOP: visit(k,[])
     core=set(order)
@@ -92,6 +94,7 @@ def compose(db,order):
         if k in BUILT and set(db[k]['inputs'])<=closed:
             closed.add(k)
     lines=['import SphereTasks.'+p.stem for p in SOURCES]+['import SphereProofs.'+k for k in sorted(BUILT)]
+    lines.append('import SphereTasks.CubeDeficit')
     lines+=['','namespace Sphere.Tasks','open MeasureTheory','','set_option maxHeartbeats 4000000','set_option maxRecDepth 4096','']
     for k,i in db.items():
         lines.append("abbrev Goal"+k+" : Prop := "+i['type'])

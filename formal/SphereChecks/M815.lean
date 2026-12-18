@@ -1,17 +1,20 @@
 import Lean
 import SphereTasks.Part1A
 import SphereTasks.Part2
+import SphereTasks.Part3
 import SphereTasks.Part5
 import SphereTasks.Part8AB
 import SphereProofs.M815
 
 open Sphere.Tasks
 
-example : M811 → M814 → M513 → M514 → M110 → M201 → M202 → M815 := @Sphere.Proofs.verifiedM815
+example : M320 → M811 → M814 → M513 → M514 → M110 → M201 → M202 → M815 := @Sphere.Proofs.verifiedM815
 #print axioms Sphere.Proofs.verifiedM815
 run_cmd do
     let some (.thmInfo decl) := (← Lean.getEnv).find? `Sphere.Proofs.verifiedM815 | throwError "not a theorem Sphere.Proofs.verifiedM815"
     let t := decl.type
+    let .forallE _ d t .default := t | throwError "expected explicit binder M320"
+    unless d.isConstOf `Sphere.Tasks.M320 do throwError "wrong parameter M320"
     let .forallE _ d t .default := t | throwError "expected explicit binder M811"
     unless d.isConstOf `Sphere.Tasks.M811 do throwError "wrong parameter M811"
     let .forallE _ d t .default := t | throwError "expected explicit binder M814"

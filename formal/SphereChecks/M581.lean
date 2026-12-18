@@ -1,6 +1,7 @@
 import Lean
 import SphereTasks.Part1B
 import SphereTasks.Part5
+import SphereTasks.CubeDeficit
 import SphereProofs.M581
 
 open Sphere.Tasks

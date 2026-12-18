@@ -4,7 +4,7 @@ import SphereProofs.M542
 
 open Sphere.Tasks
 
-example : M534 → M535 → M536 → M539 → M540 → M541 → M542 := @Sphere.Proofs.verifiedM542
+example : M534 → M535 → M536 → M538 → M539 → M540 → M541 → M542 := @Sphere.Proofs.verifiedM542
 #print axioms Sphere.Proofs.verifiedM542
 run_cmd do
     let some (.thmInfo decl) := (← Lean.getEnv).find? `Sphere.Proofs.verifiedM542 | throwError "not a theorem Sphere.Proofs.verifiedM542"
@@ -15,6 +15,8 @@ run_cmd do
     unless d.isConstOf `Sphere.Tasks.M535 do throwError "wrong parameter M535"
     let .forallE _ d t .default := t | throwError "expected explicit binder M536"
     unless d.isConstOf `Sphere.Tasks.M536 do throwError "wrong parameter M536"
+    let .forallE _ d t .default := t | throwError "expected explicit binder M538"
+    unless d.isConstOf `Sphere.Tasks.M538 do throwError "wrong parameter M538"
     let .forallE _ d t .default := t | throwError "expected explicit binder M539"
     unless d.isConstOf `Sphere.Tasks.M539 do throwError "wrong parameter M539"
     let .forallE _ d t .default := t | throwError "expected explicit binder M540"
